@@ -1,0 +1,6 @@
+v1
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/stream_input/batch_001.csv","timestamp":1797458559908,"batchId":0}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/stream_input/batch_002.csv","timestamp":1797458559910,"batchId":0}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/stream_input/batch_003.csv","timestamp":1797458559912,"batchId":0}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/stream_input/batch_004.csv","timestamp":1797458559913,"batchId":0}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/stream_input/batch_005.csv","timestamp":1797458559915,"batchId":0}

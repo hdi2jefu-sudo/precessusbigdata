@@ -1,0 +1,101 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_00001;ALLAYMOUNE;ا لليمون;7 AV PASTEUR HAY ALLAYMOUNE RABAT AGDAL;رقم 7 شارع باستور حي الليمون الرباط اكدال;0660480671;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00002;EL AHBASSE;الأحباس المختلطة;RUE EL KINDI HAY AL AHBASS AVENUE HASSAN 2;زنقة الكندي شارع الحسن الثاني حي الأحباس;0679798598;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00003;ELMANDARE ALJAMILE;المنظر الجميل;RUE INTSRABI AGDAL RABAT;زنقة انتسرابي أكدال الرباط;0679798614;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00004;OTMANE BNO AFFANE;عثمان بن عفان;SECTEUR 21 RUE AL YANBOUT READ AGDAL;قطاع 21 زنقة الينبوت حي الرياض الرباط;0679798601;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00005;ZIRARA;زرارة;HAY EL GUICHE LAODAYA READ AGDAL;كيش الوداية;060-19-12-54;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00006;KHALID BNO EL WALIDE;خالد بن الوليد;SECTEUR 6 RUE ARACHISE HAY RIAD READ AGDAL;مدرسة خالد بن الوليد سكتور 6 حي الرياض الرباط;0660191255;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00007;ZOUBIR BNO AL AWAM;الزبير بن العوام;SECTEUR 16 HAY RIAD RABAT;قطاع16 شارع محمد اليزيدي حي الرياض;0660191256;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00008;ALAZHAR;الأزهر;RUE SAFROU HASSAN;زنقة صفرو حسان;0679798596;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00009;ABDELMOUMENE;عبدالمومن;RUE LAKSSIBA HASSAN;زنقة القصيبة حسان;0679798591;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00010;ATTAWHID;التوحيد;98 RUE OUKASSA BAB EL MALLAH HASSAN;98 زنقة وقاصة الملاح;0679798594;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00011;EL MOUHAMMADIA;المحمدية;RUE ESSUIKA HASSAN;;;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00012;SIDI AKKARI;سيدي العكاري;RUE SIDI AKKARI MEDINA KADDIMA;زنقة سيدي العكاري المدينة العتيقة;;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00013;MOULAY RACHID;مولاي رشيد;AV SIDI FATEH Rue taht el hammam Rabat;زنقة تحت الحمام سيدي فاتح;0679798599;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00014;LOUDAYA;الاوداية;CHARIA BAB LAALOU LOUDAYA HASSAN;شارع لعلو الاوداية الرباط;0679798592;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00015;HASSANE BNO TABIT;حسان بن ثابت;avenue medv rue 26 Legza;شارع محمد الخامس، زنقة 26 الجزاء;0660191267;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00016;AHMED CHERKAOUI;أحمد الشرقاوي;AV LA RISISTANCE ELMOHITE HASSAN;شارع المقاومة حي المحيط حسان;0679798593;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00017;SAHATE CHOUHADA;ساحة الشهداء;AV ABDELKRIM KHATABI LOCEON HASSAN;شارع عبد الكريم الخطابي المحيط حسان;0660480442;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00018;HADJ KADDOUR KRIEM;الحاج قدور كريم;15 RUE DAKAR AV GRAND MAGREB HASSAN;15زنقة دكار شارع المغرب الكبير حسان;0660479516;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00019;AL HADAIK;الحدائق;2 RUE BRASIL DIOUR DJAMAA HASSAN;2 زنقة البرازيل ديور الجامع حسان;0679798595;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00020;EL KHANSAE;الخنساء;RUE LIRAK DIOUR DJAMAA HASSAN;;;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00021;ELCADI AYYAD;القاضي عياض;RUE TONCAN AV HASSAN 2 HASSAN;زنقة طنكان شارع الحسن الثاني حسان;0679798597;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00022;ALLAL BEN ABDELLAH;علال بن عبد الله;AV ZARKTOUNI EL AKARI HASSANE;شارع محمد الزرقطوني القبيبات العكاري;0679798602;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00023;BAB TAMESNA;باب تامسنا;RUE IBN AICHA EL AKKARI HASSANE;زنقة بن عائشة ساحة تامسنا العكاري;0679798611;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00024;ANNASR;النصر;RUE IBN AICHA BAB TAMESNA HASSANE;زنقة ابن عائشة ساحة باب تامسنا;0679798612;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00025;DRISS BAHRAOUI;إدريس البحراوي;RUE BEN OTMANE MEKNASSI AKKARI;زنقة بن عثمان المكناسي العكاري;0660191268;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00026;ZINEB NAFZAOUIA;زينب النفزاوية;RUE CAPITIN OUARAB ELAKARI HASSANE;زنقة كابتن واعراب العكاري;0660191269;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00027;MASIRA LKHADRA AKKARI;المسيرة الخضراء العكاري;AV SIDI MED BENABDELLAH AKKARI HASSANE;شارع سيدي محمد بنعبد الله العكاري- حسان;0660480261;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00028;allal karrakchou;علال كراكشو;AV PRINCE SIDI MOHAMMED;شارع الأمير سيدي محمد;0660191270;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00029;DAR ASSALAM ALHASSANIA;دار السلام الحسنية;AV MOHAMMED VI KM 75 SOUISSI;شارع محمد السادس كلم 7,5 السويسي;0679798583;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00030;ABDERRAHMAN BNO AOUF;عبد الرحمان بن عوف;ROUTE AYNE KHALUYA DAR ESSALAME YOUSSOUFIA;طريق عين خلوية دار السلام اليوسفية;0660191271;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00031;MOHAMED BELHASSAN ELOUAZZANI;محمد بلحسن الوزاني;HAY NAHDA 1 COMPLEMENTAIRE;حي النهضة 1 إضافي;0660191258;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00032;SIX NOVEMBRE;السادس نونبر;HAY NAHDA YOUssouFIA;حي النهضة اليوسفية;0660191259;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00033;ALLAMA ABDELLAH ALJIRARI;العلامة عبد الله الجراري;HAY NAHDA YOUSSOUFIA;حي النهضة اليوسفية;0660191260;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00034;AHMED EL KACIMI;أحمد القاسمي;TAKADOUME YOUSSOUFIA;التقدم اليوسفية;0679798590;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00035;abdelhadi boutaleb;عبد الهادي بوطالب;AV HOUMANE ELFATOIKI BLOC8 TAKADOUME YOUSSOUFIA;شارع حمان الفطواكي بلوك 8 التقدم اليوسفية;0679798589;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00036;EL MASSIRA;المسيرة;DOUAR EHAJA HAY ELFARAH TAKADOUME YOUSSOUFIA;حي الفرح، التقدم، جماعة اليوسفية;0679798619;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00037;LHASSAN ELYOUSSI;الحسن اليوسي;QUARTIER INDUSTRIEL OILJA YOUSSOUFIA;الحي الصناعي الولجة اليوسفية;0660480138;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00038;IDRISS AL AWWAL;إدريس الأول;HAY LINBIAAT YOUSSOUFIA;حي الإنبعاث اليوسفية;0679798617;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00039;AHMED RACHIDI;احمد الراشدي;HAY AL INBIAAT YOUSSOUFIA;حي الإنبعاث اليوسفية;0660480292;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00040;ELFARABI;الفارابي;hay abi regrague el youssoufia;حي اأبي رقراق اليوسفية;0679798616;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00041;alalama MOHAMMED BEN SLIMANE JAZOULI;ا لعلامة محمد بن سليمان الجزولي;CHARIE OULED SBAA RUE 82 HAY bouregreg;شارع اولاد السبع زنقة 82 حى أبي رقراق;0660191261;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00042;DRISS BAHRAOUI YOUSSOUFIA;إدريس البحراوي اليوسفية;HAY EL YOUSSOUFIA YOUSSOUFIA;حي اليوسفية اليوسفية;0679798618;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00043;ALINBIAAT;الانبعاث;CITE EL YOUSSOUFIA OUEST;حي اليوسفية الغربية;0679798620;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00044;IMAM MALIK;الإمام مالك;AV HOUMANE EL FATOIKI YOUSSOUFIA;شارع حمان الفطواكي اليوسفية مابيلا الرباط;0660191262;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00045;BANI MARINE;بني مرين;HAY EL OUFIR YOUSSOUFIA;;- - -;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00046;11 JANVIER;11 يناير;CHARIA TADLA MABELA YOUSOUFIA;شارع تادلة، حي الطائرات الرباط;0679798615;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00047;ALMOURABITINE;المرابطين;RUE EZYAYDA AVIATION EL YOUSSOUFIA;زنقة الزيايدة / الطائرات - مقاطعة اليوسفية;0660191263;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00048;OMAR BEN ABDELAZIZ;عمر بن عبد العزيز;HAY EL IDARI YOUSSOUFIA;الحي الإداري اليوسفية;0679798621;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00049;AL IMAN GHAZALI;ألإمام الغزالي;HAY NAHDA 3 YOUSSOUFIA;زنقة بني واريث حي النهضة 3 اليوسفية;0679798623;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00050;LISSANE EDDINE BNO LKHATIB;لسان الدين بن الخطيب;HAY NAHDA 2 QUARTIER INDUSTRIEL YOUSSOUIFIA;حي النهضة 2 الحي الصناعي اليوسفية;0660191265;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00051;ANNOUR ALMOUHAMMADI;النور المحمدي;AV MED BENABDELLAH CYM YAACOUB ELMANSOUR;شارع سيدي محمد بن عبدالله يعقوب المنصور;0679798624;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00052;YAACOUB ALMANSOUR;يعقوب المنصور;AV MED BEN ABDELLAH CYM YAACOUB ELMANSOUR;شارع محمد بن عبد الله،الأحباس،حي يعقوب المنصور;0679798603;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00053;OKBA BNO NAFIEA;عقبة بن نافع;AV MED BEN ABDELLAH CYM YAACOUB ELMANSOUR;شارع سيدي محمد بنعبد الله ، يعقوب المنصور;0679798606;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00054;ABDELMALEK SAADI;عبد المالك السعدي;RUE RAHMA 301 HAY RAJAA FI ALLA YAACOUB ELMANSOUR;زنقة الرحمة 301 حي الرجاء في الله، يعقوب المنصور;0679798604;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00055;FATIMA AZZAHRA;فاطمة الزهراء;RUE ARRAHMA 301HAY RAJAA FIALLAH YAACOUB ELMANSOUR;زنقة الرحمة 301 حي الرجاء في الله يعقوب المنصور;0679798605;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00056;YOUSSEF BEN TACHFINE;يوسف بن تاشفين;AV ANNOUR CITE YAACOUB ELMANSOUR;شارع النور حي يقوب المنصور;0679798608;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00057;DAKHLA;الداخلة;boulevard sidi mohammed ben abdellah CYM;شارع سيدي محمد بن عبدالله يعقوب المنصور;0660191273;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00058;SOUKINA BINT ELHOUSSAIN;سكينة بنت الحسين;DAOIR GARAA CYM YAACOUB ELMANSOUR;دوار الكرعة يعقوب المنصور;0679798607;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00059;AL IMAM ALI;الإمام علي;DouaR alGARAA CYM YAACOUB ELMANSOUR;ذوار الكرعة حي يعقوب المنصور;0679798609;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00060;ENNACHIA ALMOUHAMMADIA;الناشئة المحمدية;HAY BOUHLAL ARRONDISSEMENT 5 YAACOUB ELMANSOUR;حي بوهلال الدائرة 5 يعقوب المنصور;0679798613;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00061;BOUHLAL;بوهلال;AV BOUHLAL YAACOUB ELMANSOUR;حي بوهلال حي يعقوب المنصور;0660191274;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00062;ABDELLAH BNO YASSINE;عبد الله بن ياسين;BOUHLAL YAACOUB ELMANSOUR;بوهلال يعقوب المنصور;0679798622;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00063;AHMED ELHANSALI;أحمد الحنصالي;BOUHLAL YAACOUB ELMANSOUR;بوهلال يعقوب المنصور;0679798610;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00064;MOHAMMED EL KHAMISS;محمد الخامس;CYM LAKOISSE YAACOUB ELMANSOUR;الاقواس يعقوب المنصور;0679798584;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00065;MOHAMED BEN YOUSSEF;محمد بن يوسف;AV LA MARCHE EL KOUASS CYM;شارع المسيرة الاقواس ي م;0660191275;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00066;ALAMAL;الأمل;J 5 AMAL1 YACACOUB ELMANSOUR;ج 5 امل 1ح ي م;0679798582;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00067;AMMAR BNOU YASSIR;عمار بن ياسر;avenue chbanat c ym;شارع الشبانات يعقوب المنصور;0660191276;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00068;MOHAMED RAZI;محمد الرازي;AV EL IJTIHAD YAACOUB ELMANSOUR;شارع ا لاجتهاد الاقواس ي م;0679798585;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00069;ELMAGHREB ELARABI;المغرب العربي;avenue el massira bittat cym rabat;شارع المسيرة البيتات ح.ي.م - الرباط;0660480283;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00070;OUED ELMAKHAZIN;وادي المخازن;AL AKOIS Amal 0 hay YAACOUB ELMANSOUR;الأقواس أمل0 حي يعقوب المنصور;0679798586;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00071;ELAHD ELJADID;العهد الجديد;AVENUE EL MASSIRA AMAL 3 YAACOUB ELMANSOUR;شارع المسيرة امل 3 حي يعقوب المنصور;0660191277;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00072;HASSAN ELMARRAKCHI;الحسن المراكشي;AV EL MAJDE YAACOUB MANSOUR;شارع المجد يعقوب المنصور;0679798581;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00073;MOUKHTAR JAZOULIT;المختار جزوليت;HAY EL FATH AL MASSIRA YAACOUB ELMANSOUR;حي الفتح المسيرة يعقوب المنصور;0660191278;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00074;ESSMARA;اسمارة;HAY EL MASSIRA YAACOUB ELMANSOUR;حي المسيرة يعقوب المنصور;0660191279;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00075;FAKIH MOHAMMED GHAZI;الفقيه محمد غازي;AMAL 4 SUPL YAACOUB ELMANSOUR;امل 4 اضافي ح ي م;0660191280;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00076;MOKHTAR ESSOUSSI;المختار السوسي;HAY EL MANZAH YAACOUB ELMANSOUR;حي المنزه يعقوب المنصور;0660191281;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00077;CHAHID RAHAL BEN AHMED;الشهيد رحال بن احمد;HAY EL MANZAH YAACOUB ELMANSOUR;حي المنزه يعقوب المنصور;0660191282;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00078;ELFATH;الفتح;HAY EL MASSIRA YAACOUB MANSOUR;حي المسيرة يعقوب المنصور;0660191283;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00079;LHIZAM ALAKHDER;الحزام الأخضر;HAY EL FATH;حي الفتح;0660191284;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00080;MECHOUAR ESSAID;المشور السعيد;TOUARGA RABAT;تواركة الرباط;0679798587;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00081;OUED AKRACH;وادي عكراش;SOUK AKRACHE YOUSSOUIFIA;سوق عكراش اليوسفية;0679798588;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00082;SIDI BEN ACHIR;سيدي بن عاشر;AV MASSIRA KHADRA COMMUNE DE BETANA;شارع المسيرة الخضراء بطانة;0679798666;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00083;MOHAMMED ABDOU;محمد عبده;COMMUNE DE BETANA;جماعة بطانة;0660191145;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00084;IBN KHALDOUN;إبن خلدون;COMMUNE DE BETTANA;بطانة حي السلام;0660191371;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00085;AHMED BEN ABDENBI;أحمد بنعبد النبي;AV LMASSIRA LKHADRA COMMUNE DE BETTANA;شارع المسيرة الخضراء - بطانة;079798664;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00086;IBN TOFAIL;ابن طفيل;AV ARIANA HAY ESSALAM COMMUNE DE BETTANA;شارع أريانة حي السلام;0679798663;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00087;BOUBKER HAMMADI;بوبكر حمادي;HAY ESSALAM COMMUNE DE BETTANA;حي السلام بطانة;066019372;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00088;IBN HAZM;ابن حزم;AVENUE ALMILAHA SECTEUR 6 HAY ESSALAM;شارع الملاحة قطاع 6 - حي السلام;0660191146;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00089;Ecole JIL ANNAJAH;م.جيل النجاح;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي اسماعيل - بطانة;060191147;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00090;IMAM TABARI;الامام الطبري;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي اسماعيل;0660191148;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00091;AL MOUFTI BOUBKER ZNIBER;المفتي أبو بكر زنيبر;HAY ESSALAM COMMUNE DE BETTANA;حي السلام جماعة بطانة;060191149;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00092;ecole mohammed ezziraoui;م. الزيراوي;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي اسماعيل - بطانة;0660191150;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00093;HAY ESSALAM;حي السلام;secteur 11 Extention Hay Essalam Sale;سكتور 11 إضافي - حي السلام - سلا;0660191151;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00094;LALLA ASMAA;لالة أسماء;PLACE BAB HSSEIN COMMUNE BAB LAMRISSA;ساحة باب احساين;066039550;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00095;IBN TOUMERT;ابن تومرت;av said hajji charatine;شاريع سعيد حجي الشراطين;0679798656;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00096;SIDI BOUHAJA;سيدي بوحاجة;AV. ALGICHE ALMALAKI BOU HAJA COMMUNE BAB LAMRISSA;شارع الجيش الملكي;06601935;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00097;MOULAY MEKKI ALAOUI;مولاي المكي العلوي;AV MY ALI CHRIF COMMUNE BAB LAMRISSA;شارع مولاي علي الشريف - سلا;0579798657;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00098;IBN BATTOUTA;ابن بطوطة;Avenue 2 MARS BAB Elkhamiss - LAMRISSA - salé;شارع 2 مارس باب الخميس لمريسة - سلا;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00099;FATIMA EL FIHRIA;فاطمة الفهرية;AV 2 MARS COMMUNE BAB LAMRISSA;باب الخميس;0660191133;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00100;HAMMAN ELFATOUAKI;حمان الفطواكي;BAB SEBTA COMMUNE BAB LAMRISSA;باب سبتة لمريسة;0660191134;Salé;Rabat - Salé - Zemmour - Zaer;Primaire

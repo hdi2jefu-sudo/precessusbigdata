@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_02001;MOUHTAMID IBN ABBAD;المعتمد بن عباد;QUARTIER AHRIK MARTIL;حي أحريق. مرتيل;0655790813;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02002;23 MAI;23 ماي;RUE 23 MAI HAY ISTIQLAL;شارع 23 ماي حي الاستقلال;039-97-53-75;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02003;KACEM AMINE;قاسم أمين;AV MOUISSA IBN NOUSSAIR N°: 1 - M'DIQ-TETOUAN;شارع موسى بن نصيرالمضيق;039-97-53-72;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02004;OMAR IBN KHATAB;عمر بن الخطاب;RUE OUAD AL MAKHAZINE - M'DIQ;شارع واد المخازن المضيق;039-97-50-30;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02005;11 JANVIER;11 يناير;HAY SALAM - M'DIQ;حي السلام المضيق;039975835;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02006;SIDI AHMED IBN AJJIBA;سيدي أحمد بنعجيبة;AV.MOHAMED ZARKTOUNI - FNIDEQ;شارع محمد الزرقطوني الفنيدق;039-97-60-76;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02007;IBN ANNAFISS;ابن النفيس;HAY MOULAY RACHID FNIDEQ;حي مولاي رشيد الفنيدق;039-67-54-13;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02008;ALLAL BEN ABDELLAH;علال بن عبد الله;HAY KONDISSA FNIDEQ;حي كنديسة الفنيدق;0655790802;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02009;TARIK IBN ZIAD;م/م . طارق بن زياد;FRONTIER DE BAB SEBTA FNIDEQ;باب سبتة الفنيدق;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02010;OKBA IBN NAAFIH;عقبة بن نافع;HAY KONDISSA FNIDEQ;حي كنديسة الفنيدق;0655790804;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02011;ABDERAHMANE DAKHIL;عبد الرحمان الداخل;KODIATE SBAA TETOUAN;حي كدية السبع;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02012;BOUANANE;بوعنان;BOUANANE. AZHAR - TETOUAN;بوعنان الأزهر .تطوان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02013;TAMOUDA;تمودة;TAMOUDA AZHAR TETOUAN;تمودة . الأزهر . تطوان;0673695286;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02014;EL MANFALOUTI;المنفلوطي;DAR ZKIEK C DE TETOUAN;دار الزكيك جماعة تطوان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02015;RASS LOUTA;م/م. راس لوطا;HAY RAS LOUTA FNIDQ TETOUAN;حي راس لوطا بلدية الفنيدق;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02016;BNI MZALA;بني مزالة;DOUAR BNI MZALA haut;دوار بني مزالة ، العليا;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02017;AL MOUKHTAR ASSOUSSI;المختار السوسي;OUAD LAOUTETOUAN;بلدية وادي لو;0673695285;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02018;EREKADEN;ارقادن;DOUAR EREKADEN QUARTIER ADDAKHLA OUEDLAOU;دوار ارقادن . حومة الداخلة;0673695287;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02019;DCHAR LAHMAR;الدشر لحمر;DOUAR DCHAR LAHMAR AGHNOURI OUAD LAOU TETOUAN;دوار الدشر لحمر . اغنوري. وادي لو;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02020;ain lahssen;عين لحصن;AYEN JDIDA COMMUNE AYEN LAHSSEN TETOUAN;عين الجديدة جماعة عين الحصن;0673695289;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02021;S /S BOURIYANE;بوريان;BOURIANE CAYEN LAHSSENFENDAK;بوريان . جماعة عين الحصن . قيادة الفندق;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02022;AAZIB AIN LAALAK;عزيب عين لعلاق;DOUAR AYEN LAHLAK CAHEN LAHSSEN TETOUAN;دوار العزيب جماعة عين لحصن;0673695291;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02023;HAKAMA;م/م اجوامعة;commune jouamaa province fahs anjra;جماعة اجوامعة عمالة اأقليم الفحص أنجرة;0539925019;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02024;LAMKHALED;المخالد;DOUAR EL MKHALED C/JOUAMAA -;دوار المخالد;- - -;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02025;AYDADA;عيدادة;DOUAR AYDADA CJOUAMAA;دوار عيدادة / جوامعة الجوامعة/اقليم الفحص أنجرة;0673695446;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02026;OMAR IBN ALKHATAB;عمر بن الخطاب;COMMUNE KHMIS ANJRA;جماعة خميس أنجرة;0673695449;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02027;BNI AHLOU SOUFLA;بني حلو السفلى;DOUAR BNI AHLOU CKHMIS ANJRA;دوار بني حلو جماعة الخميس أنجرة;0673695454;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02028;TAFAZA;تافزة;DOUAR TAFAZA CKHMIS ANJRA;دوار تافزة، خميس أنجرة;0673695452;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02029;ABOU BAKR SEDDIK -BOULAICHICHE-;أبو بكر الصديق;DOUAR BOULAICHICHE;دوار بولعشيش,جماعة خميس أنجرة;0673695450;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02030;DAR KACHANA;دار قشانة;DOUAR DAR KACHANA CKHMIS ANJRA;دوار دار قشانة جماعة الخميس أنجرة;0673695451;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02031;JOUANEBE;اجوانب;DOUAR JOUNEBE CKHMIS ANJRA;دوار الجوانب جماعة خميس أنجرة;- - -;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02032;BOUNAZAL;بونزال;DOUAR BOUNAZAL CSOUK KDIM;دوار بونزال جماعة السوق القديم;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02033;DAR DMANA AL HRRA;دار الضمانة;DOUAR AL HRRA CSOUK KDIM TETOUAN;الهراء جماعة السوق القديم;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02034;AL MOURED;المورد;DOUAR AL MOURED C SOUK KDIM;دوار المورد;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02035;AMERSSAN;امرسان;DOUAR AMERSSAN CSOUK KDIM TETOUAN;امرسان السوق القديم;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02036;JBEL LAHBIBE;جبل الحبيب;CENTRE COMMUNE JBEL LAHBIBE TETOUAN;مركز جماعة جبل الحبيب;0673695295;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02037;HABATA;هباطة;DOUAR HABATA CJBEL LAHBIBE;دوار هباطة جماعة جبل الحبيب;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02038;BNI HARCHEN;بني حرشان;DOUAR BNI HARCHENE C/BNI HARCHENE - TETOUAN;جماعة بني حرشان قيادة جبل الحبيب;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02039;AAIN MOULAThouM;عين مولاتهم;DOUAR AYEN MOULAThouM CBNI HARCHENE;دوار عين مولاتهم جماعة بني حرشان;0673695297;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02040;AL HOLIK;العليق;DOUAR AL HOLIK CBNI HARCHENE TETOUAN;دوار العليق جماعة بني حرشان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02041;AYEN SNAD;عين سناد;DOUAR AYEN SNAD CBNI HARCHENE TETOUAN;عين اسناد جماعة بني حرشان;0655791184;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02042;YACOUBECHE;يعقوبش;YACOUBECH COMMUNE BNI HARCHAN;يعقوبش جماعة بني حرشان;0673695299;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02043;MALALIYENE;م, م الملايين;CENTRE COMMUNE MALALIYENE TETOUAN;دوار الملاليين،جماعة الملاليين، قيادة الملاليين;0673695300;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02044;AL KALALIYENNE;القلاليين;DOUAR AL KALALIYENE CMALLALIENNE TETOUAN;م/م القلاليين جماعة الملاليين;0673695301;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02045;MAFITEXE;م,م مافيطكس;ROUTE DE SEBTA CMALALYENE TETOUAN;طريق سبتة كلم 12تطوان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02046;OUAD ALIL;واد الليل;DOUAR OUAD ALIL C AL MALALYENE TETOUAN;دوا واد الليل;0673695302;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02047;AL ELLIYENNE;العليين;CENTRE COMMUNE ELLIYENE M dieq TETOUAN;مركز جماعة العليين;0673695348;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02048;AL KOUF;الكوف;DOUAR AL KOUF AL FOUKI C/ALLYENE - TETOUAN;دوار الكوف الفوقي العليين;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02049;BOULOUAZEN;بولوازن;DOUAR BOULOUZEN C/ALLYENE;دوار بولوازن جماعة العليين;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02050;KEDDANA;كدانة;DOUAR KEDDANA C/ ILLIYINE;دوار كدانة جماعة العليين;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02051;SADDINA;صدينة;DOUAR SEDINA CSADDINA TETOUAN;جماعة صدينة;0673695304;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02052;LAOUZYENNE;اللوزيين;DOUAR LAOUZYENE C/SADDINA -TETOUAN-;طريق طنجة كلم 5;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02053;DACHRYENNE;الدشريين;DOUAR DACHRYENNE CSADDINA TETOUAN;دوار الدشريين جماعة صدينة قيادة الملا ليين;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02054;AL HAOUMA;الحومة;DOUAR AL HAOUMA C/KSAR AL MAJAZ -;دوار الحومة جماعة قصر المجاز;- - -;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02055;KETAMA;كتامة;DOUAR KETAMA CKSAR AL MAJAZE;دوار كتامة,قصر المجاز;0673695440;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02056;KASR AL MAJAZ;قصر المجاز;CENTRE KSAR SGHIR CKSAR AL MAJAZE;م/م قصر المجاز / لإقليم الفحص أنجرة;0673695438;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02057;BEN YOUNESS;بن يونس;DOUAR BEN YOUNECHE CTAGHRAMT;دوار بن يونش,جماعة تاغرمت,فحص أنجرة;- - -;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02058;DCHICHA;الدشيشة;DOUAR DCHICHA CTAGHRAMT;دوار الدشيشة ، جماعة تاغرمت;- - -;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02059;TAGHRAMT CENTRE;تغرامت المركز;TOULATA TAGHRAMT CTAGHRAMT;جماعة تغرامت المركز;0673695455;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02060;EDAHER;الداهر;DOUAR EDAHER CTAGHRAMT;دوار الداهر جماعة تغرامت;0673695457;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02061;AiN BOUKhALFA;عين بوخلفة;DOUAR AiN BOUKhaLFA Commune TAGHRAMT;دوار عين بوخلفة جماعة تغرامت;212673695456;Fahs Anjra;Tanger - Tetouan;Primaire
+ETAB_02062;BNI LAYTTE (TIMIZAR);م,م بني ليث;DOUAR TIMIZAR C BNI LEIT TETOUAN;دوار تميزار;0673695306;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02063;OURAGHENE;اوراغن;DOUAR OURAGHENE CBNI LEIT TETOUAN;جماعة بني ليث;0673695307;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02064;EFARTANE;افرطن;DOUAR EFARTANE CBNI LEIT TETOUAN;جماعة بني ليث;0662057504;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02065;JAMAA LAKBIR;م,م الجامع الكبير;DOUAR JAMAA LAKBIR C BNI LEIT TETOUAN;دوار جامع الكبير;0666696896;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02066;HAMRA (RENFI);الحمراء - الرينفي;CR ALHAMERA;جماعة الحمراء;0673695308;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02067;BETARA;بطارة;DOUAR BETARA CHAMRA TETOUAN;بطارة جماعة الحمراء قيادة بني حسان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02068;BNI MOUSSA;بني موسى;DOUAR bni MOUSSA CHAMRA TETOUAN;دوار بني موسى الحمراء;0673695309;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02069;KHAZANE LAOU;مجموعة مدارس خزان لو;DOUAR KHAZANE LAOU C ALOUAD BNI HASSANE;دوار خزان لو -جماعة الواد - قيادة بني حسان;0673695310;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02070;IHLAL;إهلال;DOUAR IHLAL KIADATE BANI HASSANE;دوار إهلال جماعة الواد -قيادة بني حسان;0673695282;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02071;AL GHABA;الغابة;DOUAR AL GHABA C/AL OUED -TETOUAN;دوار الغابة جماعة الواد;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02072;ASSALAM;السلام;DOUAR CHROUTA C/AL OUAD_beni hassan;دوار اشروطة جماعة الواد قيادة بني حسان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02073;TAGHZOUTE;تغزوت;DOUAR TAGHZOUTE CAL OUAD TETOUAN;دوار تغزوت بني حسان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02074;AOULAD ALI AL MANSOUR;اولاد علي المنصور;CENTRE COMMUNE AOULADALI MANSOUR TETOUAN;ج اولاد علي المنصور;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02075;SAHTRIYEN MENKAL;السحتريين;DOUAR MENKAL CSAHTRYINE TETOUAN;دوار منكال جماعة السحتريين;0673695298;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02076;BNI OUSSIM1;1بني وسيم;DOUAR BNI OUSSIM CSAHTRYINE TETOUAN;دوار بني وسيم جماعة السحتريين;0618500330;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02077;TOULATA BNI YEDDER;ثلاثاء بني يدر;TOULATA BNI YEDDER CBNI YEDDER TETOUAN;جماعة بني يدر;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02078;ESSBABE;الصباب;DOUAR ESSBABE CBNI YEDDER TETOUAN;دوار الصباب جماعة بني يدر;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02079;BGHAGHZA;بغاغزة;COMMUNE AL BGHAGHZA TETOUAN;دوار البغاغزة جماعة البغاغزة;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02080;FAJ RIH;فج الريح;DOUAR FAJ RIH CBGHAGHZA TETOUAN;دوار فج الريح جماعة بغاغزة;0673695322;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02081;TAZROUTE;تازروت;DOUAR TAZROUTE CBGHAGHZA TETOUAN;دوار تزروت جماعة البغاغزة قيادةبني يدر;;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02082;LHRARZA;الهرارزة;DOUAR LHRARZA CBGHAGHZA TETOUAN;جماعة البغاغزة قيادة بن قريش;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02083;BNI HMAYED;بني احمايد;DOUAR BNI HMAYED CKHARROUBE TETOUAN;دوار الاثنين جماعة الخروب;0673695325;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02084;ZAOUIA;الزاوية;DOUAR ZAOUIA COMMUNE RURAL ALKHARROUB TETOUAN;دوار الزاوية جماعة الخروب عمالة اقليم تطوان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02085;AHRIK;أحريق;DOUAR AHRIK C/ZAYTOUNE - TETOUAN;دوار أحريق . جماعة الزيتون . دائرة تطوان;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02086;KITANE;كيتان;DOUAR KITANE CZAYTOUNE AZLA;دوار كيتان جماعة الزيتون قيادة أزلا;0673695329;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02087;DAR AL GHAZI;دار الغازي;DOUAR DAR AL GHAZI CZAYTOUNE CRCLE TETOUAN;دوار دار الغازي . جماعة الزيتون;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02088;KNIKRA;قنيقرة;route azla DOUAR KNIKRA CAZLA TETOUAN;طريق أزلا . دوار قنيقرة. جماعة أزلا;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02089;DAR ALALOU;دار اعلالو;DOUAR DAR ALALOU route AZLA TETOUAN;طريق أزلا. دوار دار اعلالو. جماعة أزلا;0673695344;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02090;ABdALLAH IBRAHIM;عبد الله إبراهيم;QUATIER DIZA MARTIL;حي الديزة . مرتيل;0673695353;M'diq Fnidaq;Tanger - Tetouan;Primaire
+ETAB_02091;AZLA;أزلا;CENTRE DE AZLA CAZLA TETOUAN;جماعة أزلا;0673695332;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02092;ZINATE;الزينات;Commune Rurale de ZinatProvince de Tétouan;الجماعة القروية للزينات;0673695333;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02093;SALAH EDDINE AL AYOUBI;صلاح الدين الأيوبي;DOUAR MHARZA CZINATE TETOUAN;دوار المهارزة جماعة الزينات;073695334;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02094;BEN KARICHE;بنقريش;CENTRE URBAIN DAR BEN KARICH TETOUAN;مجموعة بنقريش;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02095;DAR AL KHAYATE;م,م دار الخياط;DOUAR DAR AL KHAYATE C/ DAR BEN KARRICH - TETOUAN;دوار دار الخياط;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02096;IBN ARROUMI;م,م ابن الرومي;SOUK SEBTE CBNI SAID TETOUAN;جماعة بني سعيد;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02097;TIZEGHARENE;تزغارن;EL KALIE CBNI SAID;القليع. جماعة بني سعيد;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02098;HASSAN IBN TABIT;حسان بن ثابت;TASSIFT CBNI SAID;تاسفت . جماعة بني سعيد;0673695338;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02099;CHROUDA;اشروظة;DOUAR CHROUDA CBNI SAID TETOUAN;دوار اشروظة;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02100;AMSA;امسا;DOUAR AMSA ZAOUIAT SIDI KACEM TETOUAN;دوار امسا زاوية سيدي قاسم;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02101;TAMRABETe;تمرابط;DOUAR TAMRABETE CZAOUIAT SIDI KACEM TETOUAN;تمرابط جماعة زاوية سيدي قاسم أمسا;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02102;LECHIAKH;لشياخ;DOUAR LECHIAKH CZAOUIATE SIDI KACEM TETOUAN;دوار لشياخ جماعة زاوية سيدي قاسم;;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02103;AOUCHTAM;اوشتام;DOUAR AOUCHTAM CZAOUIATE SIDI KACEM TETOUAN;دوار اوشتام بني سعيد;0655791142;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02104;IHKAM;احكام;DOUAR IHKAM CZAOUIAT SIDI KACEM TETOUAN;دوار إحكم جماعة زاوية سيدي قاسم;;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02105;IBARAKEN;إبراقن;DOUAR IBARAKEN CZAOUIATE SIDI KACEM TETOUAN;دوار إبراقن جماعة زاوية سيدي قاسم;- - -;Tetouan;Tanger - Tetouan;Primaire
+ETAB_02106;ECHATEA LABIAD;الشاطئ الابيض;COMMUNE ECHATEA EL ABIED;ج الشاطئ الابيض;0661462903;Guelmim;Guelmim - Es - smara;Primaire
+ETAB_02107;ecole ATTAOUHID;مدرسة التوحيد;ROUTE DE TATOUFT COMMUNE EL KSAR KEBIR;طريق تطفت القصرالكبير;0655790903;Larache;Tanger - Tetouan;Primaire
+ETAB_02108;ecole YOUSSEF bnou TACHaFINE;مدرسة يوسف بن تاشفين;HAY ANDALOUSS COMMUNE KSAR EL KEBIR;حي الأندلس القصرالكبير;0655790904;Larache;Tanger - Tetouan;Primaire
+ETAB_02109;ecole FATIMA ANDALOUSSIA;مدرسة فاطمة الأندلسية;AVENUE ENNASR COMMUNE KSAR EL KEBIR;شارع النصر القصرالكبير;0655790905;Larache;Tanger - Tetouan;Primaire
+ETAB_02110;ecole SIDI BOUAHMED;مدرسة سيدي بوأحمد;AVENUE SIDI BOUAHMED COMMUNE KSAR EL KEBIR;شارع سيدي بواحمد القصرالكبير;0655790906;Larache;Tanger - Tetouan;Primaire
+ETAB_02111;ecole ABDELKADER ESSADRAOUI;مدرسة عبدالقادر السدراوي;ROUTE DE RABAT hay sidi el kamel KSAR EL KEBIR;طريق الرباط حي سيدي الكامل القصرالكبير;0669595017;Larache;Tanger - Tetouan;Primaire
+ETAB_02112;ecole SIDI ALI LAKHMI;مدرسة سيدي علي اللخمي;HAY MENAKEB KSAR EL KEBIR;حي المناكيب القصرالكبير;0669595019;Larache;Tanger - Tetouan;Primaire
+ETAB_02113;ecole BIR ANZARAN;مدرسة بئر انزران;HAY ESSALAM COMMUNE KSAR EL KEBIR;حي السلام القصرالكبير;0655790909;Larache;Tanger - Tetouan;Primaire
+ETAB_02114;ecole elMANZAH;مدرسة المنزه;HAY MOASKAR COMMUNE KSAR EL KEBIR;حي المعسكر القديم القصرالكبير;0655790910;Larache;Tanger - Tetouan;Primaire
+ETAB_02115;ecole IBN KHALDOUN KSAR elkebir;مدرسة ابن خلدون بالقصر الكبير;AVENUE BALADIA COMMUNE KSAR EL KEBIR;شارع البلدية القصرالكبير;0539919220;Larache;Tanger - Tetouan;Primaire
+ETAB_02116;ecole AAD elJADID;مدرسة العهد الجديد;HAY MOASKAR COMMUNE KSAR EL KEBIR;المعسكر القديم القصرالكبير;0539905465;Larache;Tanger - Tetouan;Primaire
+ETAB_02117;ecole prince MOULAY RACHID;مدرسة الأمير مولاي رشيد;HAY EL ANDALOUSSe COMMUNE KSAR EL KEBIR;حي الأندلس القصرالكبير;069595023;Larache;Tanger - Tetouan;Primaire
+ETAB_02118;ecole MoulaY ALI BOUGHALEB;مدرسة مولاي علي بوغالب;HAY MOASKAR KADIM COMMUNE KSAR EL KEBIR;حي المعسكر القديم القصرالكبير;0663842638;Larache;Tanger - Tetouan;Primaire
+ETAB_02119;ecole SIDI BELABBASS;مدرسة سيدي بلعباس;HAY SIDI BELABBASS COMMUNE KSAR EL KEBIR;حي سيدي بلعباس القصرالكبير;0655790915;Larache;Tanger - Tetouan;Primaire
+ETAB_02120;ECOLE ALLAL BEN ABDELLAH;مدرسة علال بن عبد الله;HAY AL MASSIRA KHDRA COMMUNE KSAR EL KBIR;حي المسيرة الخضراء القصر الكبير;06655790916;Larache;Tanger - Tetouan;Primaire
+ETAB_02121;ecole echahid MOHAMED ZERKTOUNI;مدرسة الشهيد محمد الزرقطوني;HAY DAR DOUKHANE COMMUNE KSAR EL KEBIR;حي دار الدخان;0539906806;Larache;Tanger - Tetouan;Primaire
+ETAB_02122;ecole CHAHID MOHAMED ELHAYANI;مدرسة الشهيد محمد الحياني;HAY ESSALAM GROUPE A COMMUNE KSAR EL KRBIR;حي السلام مجموعة أ القصرالكبير;0539918052;Larache;Tanger - Tetouan;Primaire
+ETAB_02123;ecole OUED EDDAHAB;مدرسة وادي الذهب;HAY essalam COMMUNE KSAR EL KEBIR;حي السلام القصرالكبير;;Larache;Tanger - Tetouan;Primaire
+ETAB_02124;ecole elMASSIRA elKHADRA KSARelkebir;مدرسة المسيرة الخضراء بالقصر الكبير;HAY ANDALOUS ROUTE LARACHE COMMUNE KSAR EL KEBIR;حي الأندلس طريق العرائش القصرالكبير;0655790920;Larache;Tanger - Tetouan;Primaire
+ETAB_02125;ecole TAREK IBN ZIAD;مدرسة طارق بن زياد;AVENUE hassan 2 rue luxus OMMUNE LARACHE;شارع الحسن 2 ز لكسوس;0539912832;Larache;Tanger - Tetouan;Primaire
+ETAB_02126;ecole MEHDI BEN TOUMARTE;مدرسة المهدي بن تومرت;AVENUe MEHDI IBN TOUMARTE COMMUNE LARACHE;شارع المهدي بم تومرت;0539911431;Larache;Tanger - Tetouan;Primaire
+ETAB_02127;ecole MOATAMID BEN ABBAD;مدرسة المعتمد بن عباد;HAY EL JADID COMMUNE LARACHE;مدرسة المعتمدبن عباد الحي الجديد;0539521930;Larache;Tanger - Tetouan;Primaire
+ETAB_02128;ecole ABDELMALEK ESSAADI;مدرسة عبدالمالك السعدي;HAY MHASSHASS COMMUNE LARACHE;حي المحصحص;-0669595000;Larache;Tanger - Tetouan;Primaire
+ETAB_02129;ecole IBNou KHALDOUN LARACHE;مدرسة ابن خلدون العرائش;AVENUe MOHAMED BEN ABDALLAH COMMUNE LARACHE;شارع محمد بن عبدالله;0539-91-23-38;Larache;Tanger - Tetouan;Primaire
+ETAB_02130;ecole IBNou ZAIDOUN;مدرسة ابن زيدون;AVENUe MY DRISS EL AZHAR COMMUNE LARACHE;شارع مولاي ادريس الأزهر;069595001;Larache;Tanger - Tetouan;Primaire
+ETAB_02131;ecole echCHARIF el IDRISSI;مدرسة الشريف الإدريسي;AVENUe ABDELMOUMEN IBN ALI COMMUNE LARACHE;شارع عبدالمومن بن علي;0539911410;Larache;Tanger - Tetouan;Primaire
+ETAB_02132;ecole LALLA MENNANA;مدرسة لالة منانة;RUE ZALAKA COMMUNE LARACHE;زنقة الزلاقة;0539911420;Larache;Tanger - Tetouan;Primaire
+ETAB_02133;ecole MOHAMED V;مدرسة محمد الخامس الاؤلى;AVENUe IBN KHATIB COMMUNE LARACHE;شارع ابن الخطيب;0539-91-30-42;Larache;Tanger - Tetouan;Primaire
+ETAB_02134;ecole IBNou HAZEM;مدرسة ابن حزم;AVENUe MY ABDESSLAM COMMUNE LARACHE;شارع مولاي عبدالسلام;0539911331;Larache;Tanger - Tetouan;Primaire
+ETAB_02135;ecole MOULAY ABESSLAM;مدرسة مولاي عبدالسلام;AVENU 2MARS N1 COMMUNE LARACHE;شارع 2 مارس رقم 1;0539-91-24-18;Larache;Tanger - Tetouan;Primaire
+ETAB_02136;ecole OuKBA IBNou NAFAE;مدرسة عقبة بن نافع;AVENUe OKBA BEN NAFIE COMMUNE LARACHE;شارع عقبة بن نافع;0539-916217;Larache;Tanger - Tetouan;Primaire
+ETAB_02137;ecole IMAM GHAZALI;مدرسة الامام الغزالي;BD CAIR LOT ESSMARA COMMUNE LARACHE;شارع القاهرة قرب تجزئة السمارة;0539911415;Larache;Tanger - Tetouan;Primaire
+ETAB_02138;ecole MOHAMED V MIXTE;مدرسة محمد الخامس المختلطة;AVENUE DES FAR COMMUNE LARACHE;شارع الجيش الملكي;0655790939;Larache;Tanger - Tetouan;Primaire
+ETAB_02139;ecole MOHAMED ben RADI SLAOUI;مدرسة محمد بن الراضي السلاوي;LOT WAFAE COMMUNE LARACHE;تجزئة الوفاء;0655790940;Larache;Tanger - Tetouan;Primaire
+ETAB_02140;ecole lissane eddine IBNou el KHATIB;مدرسة لسان الدين بن الخطيب;AVENUe IBN KHATIB COMMUNE LARACHE;شارع ابن الخطيب;0655790941;Larache;Tanger - Tetouan;Primaire
+ETAB_02141;ecole MOAAD BNOU JABAL;مدرسة معاد بن جبل;LOT CHAABANE1 COMMUNE LARACHE;تجزئة شعبان;0539521921;Larache;Tanger - Tetouan;Primaire
+ETAB_02142;ecole ABDELKHALAK TORRES;مدرسة عبدالخالق الطريس;LOT CDG LARACHE;تجزئة صندوق الايداع و التدبير;0655790944;Larache;Tanger - Tetouan;Primaire
+ETAB_02143;ecole EDDAKHLA;مدرسة الداخلة;LAOUAMRA CENTRE COMMUNE LAOUAMRA;مركز العوامرة;0673695246;Larache;Tanger - Tetouan;Primaire
+ETAB_02144;ecole IMAM BOUKHARI;مدرسة الامام البخاري;SAHEL CENTRE COMMUNE SAHEL;مركز الساحل;0673695247;Larache;Tanger - Tetouan;Primaire
+ETAB_02145;Ecole TABARI;مدرسة الطبري;Ecole tabari;مدرسة الطبري;0673695238;Larache;Tanger - Tetouan;Primaire
+ETAB_02146;ECOLE BEGGARA;مدرسة بكارة;DOUAR BEGGARA COMMUNE LARACHE;دوار بكارة;0673695250;Larache;Tanger - Tetouan;Primaire
+ETAB_02147;ecole REkKADA;مدرسة رقادة;DOUAR REKADA COMMUNE LARACHE;دوار رقادة;0539911433;Larache;Tanger - Tetouan;Primaire
+ETAB_02148;ECOLE eL GHDIRA;مدرسة الغديرة;DOUAR LAGHDIRA COMMUNE LARACHE;دوار لغديرة جماعة العرائش;;Larache;Tanger - Tetouan;Primaire
+ETAB_02149;MOULAY ISMAIL CENTRE;م/م مولاي إسماعيل المركزية;DOUAR AIN LAABID COMMUNE ZOUADA;دوار عين لعبيد جماعة زوادة;0673695225;Larache;Tanger - Tetouan;Primaire
+ETAB_02150;FRIHIYINE;م/م الفريحيين;DOUAR FRIHYINE COMMUNE ZOUADA;دوار الفريحيين جماعة زوادة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02151;HOUMAN EL FETOUAKI ouled RAFAA CENTRE;م/م حمان الفطواكي المركز;DOUAR OULED RAFAE COMMUNE ZOUADA;دوار أولاد رافع جماعة زوادة;0673695226;Larache;Tanger - Tetouan;Primaire
+ETAB_02152;CHLIHATE EL MJAHDINE CENTRE;م/م الشليحات المجاهدين المركزية;DOUAR CHLIHAT COMMUNE ZOUADA;دوار الشليحات جماعة زوادة;0673695227;Larache;Tanger - Tetouan;Primaire
+ETAB_02153;OMAR BEN ABDELAZIZ CENTRE;م/م عمر بن عبدالعزيز المركزية;DOUAR REGRAGA COMMUNE ZOUADA;دوار ركراكة جماعة زوادة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02154;OULED BOURBIAA CENTRE;م/م أولاد بوربيع المركزية;DOUAR OULED BOURBIAA COMMUNE ZOUADA;دوار أولاد بوربيع جماعة زوادة;0678612355;Larache;Tanger - Tetouan;Primaire
+ETAB_02155;SS SALAH EDDINE el AYOUBI;م/م صلاح الدين الأيوبي;DOUAR OULED HAMMOU EL GHABA COMMUNE LAOUAMRA;دوار أولاد حمو الغابة جماعة العوامرة;0673695204;Larache;Tanger - Tetouan;Primaire
+ETAB_02156;MOUSSA BNOU NOSSAIR centre;م/م موسى بن نصير المركزية;DOUAR BOUCHAREN COMMUNE LAOUAMRA;دوار بوشارن جماعة العوامرة;0673695205;Larache;Tanger - Tetouan;Primaire
+ETAB_02157;IBNou BATOUTA ZLAOULA CENTRE;م/م ابن بطوطة المركز;DOUAR ZLAOULA COMMUNE LAOUAMRA;دوار الزلاولة جماعة العوامرة;073695206;Larache;Tanger - Tetouan;Primaire
+ETAB_02158;OULED LAGHMARI centre;م/م أولاد الغماري المركزية;DOUAR OULED LAGHMARI COMMUNE LAOUAMRA;دوار أولاد الغماري جماعة العوامرة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02159;RHAMNA CENTRE;م/م الرحامنة المركزية;DOUAR RHAMNA COMMUNE LAOUAMRA;دوار الرحامنة جماعة العوامرة;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02160;ecole el HYAYDA;مدرسة الهيايضة;DOUAR HYAYDA COMMUNE LAOUAMRA;دوار الهيايضة جماعة العوامرة;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02161;elMOUARAa RMEL centre;م/م الموارعة الرمل;DOUAR MOUARAA RMEL COMMUNE LAOUAMRA;دوار موارع الرمل جماعة العوامرة;0673695209;Larache;Tanger - Tetouan;Primaire
+ETAB_02162;HASSAN II CENTRE AMGADI;الحسن الثاني المركز [ أمكادي];DOUAR MGADI COMMUNE BOU JEDYANE;دوار أمكادي جماعة بوجديان;0673695176;Larache;Tanger - Tetouan;Primaire
+ETAB_02163;IMAM MALEK CENTRE ZAHJOUKA;م/م الإمام مالك المركز;DOUAR ZAHJOUKA COMMUNE BOU JEDYANE CDT TATOFT;دوار زهجوكة جماعة بوجديان قيادة تطفت;0673695197;Larache;Tanger - Tetouan;Primaire
+ETAB_02164;LAAZIB SEFLI CENTRE;العزيب السفلي المركز;DOUAR LAAZIB SEFLI COMMUNE BOU JEDYANE;دوار العزيب السفلي جماعة بوجديان;-;Larache;Tanger - Tetouan;Primaire
+ETAB_02165;BIR DOUAR CENTRE;بئر الدوار المركز;DOUAR AIN SMANE COMMUNE BOU JEDYANE;دوار عين السمن جماعة بوجديان;0673695177-;Larache;Tanger - Tetouan;Primaire
+ETAB_02166;SIDI BOUSSEFRA CENTRE;م/م سيدي بوصفرة;DOUAR BOUSSEFRA COMMUNE BOU JEDYANE;دوار سيدي بوصفرة جماعة بوجديان;0673695199;Larache;Tanger - Tetouan;Primaire
+ETAB_02167;elKOuRTOBI CENTRE;م/م القرطبي المركزية;KOLLA CENTRE COMMUNE SOUK L QOLLA;القلة المركز جماعة القلة;0673695249;Larache;Tanger - Tetouan;Primaire
+ETAB_02168;TAZROUT el KOLLA CENTRE;م/م تزروت -القلة- المركزية;DOUAR TAZROUT COMMUNE SOUK L QOLLA;دوار تزروت جماعة القلة;0673695214;Larache;Tanger - Tetouan;Primaire
+ETAB_02169;SAFOHAR centre;م/م صفهارالمركزية;DOUAR SAFOHAR COMMUNE L QOLLA;دوار صفهار جماعة القلة;0673695215;Larache;Tanger - Tetouan;Primaire
+ETAB_02170;AMGADI BNI YASSEF CENTRE;أمكادي بني يسف المركزية;DOUAR AMGADI BNI YASSEF COMMUNE SOUK L QOLLA;دوار أمكادي بني يسف جماعة القلة;0652118338;Larache;Tanger - Tetouan;Primaire
+ETAB_02171;OUNSSAR BNI ABDALLAH CENTRE;م/م عنصر بن عبد الله المركزية;DOUAR OUNSSAR BNI ABDALLAH COMMUNE L QOLLA;دوار عنصر بني عبد الله جماعة القلة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02172;AMEZOIK centre;م/م أمزواق المركزية;DOUAR AMEZOUAK COMMUNE L QOLLA;دوار أمزواق جماعة القلة;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02173;OUNSSAR EL HAJ centre;م/م عنصر الحاج المركزية;DOUAR OUNSSAR EL HAJ COMMUNE L QOLLA;دوار عنصر الحاج جماعة القلة;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02174;ESSAF centre;م/م الصف المركزية;DOUAR ESSAF COMMUNE L QOLLA;دوار الصف جماعة سوق القلة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02175;IBNOU ROCHD CENTRE;م/م ابن رشد المركزية;TATOUFT CENTRE COMMUNE TATOFT;تطفت المركز جماعة تطفت;0673695251;Larache;Tanger - Tetouan;Primaire
+ETAB_02176;11 JANVIER MELIANA CENTRE;م/م 11 يناير مليانة المركزية;DOUAR MELIANA COMMUNE TATOFT;دوار مليانة جماعة تطفت;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02177;DAR LOUZARI CENTRE;م/م دار الوزاري المركزية;DOUAR DAR LOUZARI COMMUNE TATOFT;دوار دار الوزاري جماعة تطفت;0673695222;Larache;Tanger - Tetouan;Primaire
+ETAB_02178;SAF TRAOULA CENTRE;م/م صف التراولة المركزية;DOUAR SAF TRAOULA COMMUNE TATOFT;دوار صف التراولة جماعة تطفت;0673695224;Larache;Tanger - Tetouan;Primaire
+ETAB_02179;OMAR IBN elKHATTAB ouled amrane CENTRE;م/م عمر بن الخطاب أولاد عمران المركزية;DOUAR OULED OMRANE COMMUNE OULED OUCHIH;دوار أولاد عمران جماعة أولاد وشيح;0673695210;Larache;Tanger - Tetouan;Primaire
+ETAB_02180;CHLIHATE CENTRE;م/م الشليحات المركزية;DOUAR CHLIHATE COMMUNE OULED OUCHIH;دوار اشليحات جماعة اولاد وشيح;0673695211;Larache;Tanger - Tetouan;Primaire
+ETAB_02181;BOICHTA centre;م/م البواشتة المركزية;DOUAR BOICHTA COMMUNE OULED OUCHIH;دوار البواشتة جماعة أولاد وشيح;0673695212;Larache;Tanger - Tetouan;Primaire
+ETAB_02182;ecole EL MASSIRA EL KHADRA gchachra;مدرسة المسيرة الخضراء القشاشرة;DOUAR KCHACHRA COMMUNE KSAR BJIR;دوار القشاشرة جماعة قصر بجير;0673695200;Larache;Tanger - Tetouan;Primaire
+ETAB_02183;ss elKHYAITA;م/م الخيايطة;DOUAR KHYAYTA COMMUNE KSAR BJIR;دوار الخيايطة جماعة قصر بجير;0655790955;Larache;Tanger - Tetouan;Primaire
+ETAB_02184;AIN MOASKAR CENTRE;م/م عين معسكر المركزية;DOUAR AIN MOASKAR COMMUNE KSAR BJIR;دوار عين معسكر جماعة قصر بجير;0673695201;Larache;Tanger - Tetouan;Primaire
+ETAB_02185;el SRIMA CENTRE;م/م السريمة المركزية;DOUAR SRIMA COMMUNE KSAR BJIR;دوار السريمة جماعة قصر بجير;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02186;el bnanda centre;م/م البناندة المركزية;DOUAR LEBNANDA COMMUNE KSAR BJIR;دوار البناندة جماعة قصر بجير;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02187;AHMED elMANSOUR EDDAHBI souaken CENTRE;م/م أحمد المنصور الذهبي السواكن المركزية;DOUAR SOUKEN COMMUNE SOUAKEN;دوار السواكن جماعة السواكن;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02188;ecole OULED JMIL;مدرسة أولاد اجميل;DOUAR OULED JMIL COMMUNE SOUAKEN;دوار اولاد اجميل جماعة السواكن;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02189;elAMAIER TLIK CENTRE;م/م اعماير الطليق المركزية;DOUAR AMAIER TLIK COMMUNE SOUAKEN;دوار عماير الطليق جماعة السواكن;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02190;OUED EL MAKHAZINE CENTRE;وادي المخازن المركزية;DOUAR OULED SOULTAN COMMUNE SOUK TOLBA;دوار أولاد سلطان جماعة سوق الطلبة;0655790966;Larache;Tanger - Tetouan;Primaire
+ETAB_02191;ss LAHYATTA;م/م الهياطة;DOUAR LAHYATTA COMMUNE SOUK TOLBA;دوار الهياطة جماعة سوق الطلبة;0655790954;Larache;Tanger - Tetouan;Primaire
+ETAB_02192;elMOULOUK TALATa CENTRE;م/م الملوك الثلاثة المركزية;DOUAR BOUAACHAT COMMUNE SOUK TOLBA;دوار بوعشات جماعة سوق الطلبة;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02193;OULED ALI MeDENNA CENTRE;م/م أولاد علي مدنة المركزية;DOUAR OULAD ALI MDENNA COMMUNE SOUK TOLBA;دوار أولاد علي مدنة جماعة سوق الطلبة;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02194;EL MAGHREB el ARABi AYACHA CENTRE;م/م المغرب العربي المركزية;DOUAR AYACHA CENTRE COMMUNE AYACHA;دوار عياشة المركز جماعة عياشة;0673695182;Larache;Tanger - Tetouan;Primaire
+ETAB_02195;AMZOuRA CENTRE;م/م أمزورة المركزية;DOUAR AMZORA COMMUNE AYACHA;دوار أمزورة جماعة عياشة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02196;TAZEMART CENTRE;م/م تازمارت المركزية;DOUAR TAZEMART COMMUNE AYACHA;دوار تازمارت جماعة عياشة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02197;HAMZA IBNou ABDELMOTTALEB centre;م/م حمزة بن عبد المطلب المركزية;DOUAR AIN MAABAD COMMUNE AYACHA;دوار عين معبد جماعة عياشة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02198;MGAZLIYNE CENTRE;م/م المكزليين المركزية;DOUAR MGAZLIYNE COMMUNE AYACHA;دوار المكزليين جماعة عياشة;0673695184;Larache;Tanger - Tetouan;Primaire
+ETAB_02199;EL MACHICHI CENTRE KHMIS BNI AROUSS;المشيشي المركز;KHEMIS BNI AROUS COMMUNE BNI AROUSS;خميس بني عروس جماعة بني عروس;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02200;AIN HDID CENTRE;م/م عين حديد المركزية;DOUAR AIN HDID COMMUNE BNI AROUSS;دوار عين حديد;0673695230;Larache;Tanger - Tetouan;Primaire
+ETAB_02201;TAguEZARTe CENTRE;م/م تجــــــــــــزرت المركزية;DOUAR TAJEZART COMMUNE BNI AROUSS;دوار تجزرت;;Larache;Tanger - Tetouan;Primaire
+ETAB_02202;TARDANE CENTRE;م/م طــــــــــــــــردان المركزية;DOUAR TARDANE COMMUNE BNI AROUSS;دوار طردان;0673695232;Larache;Tanger - Tetouan;Primaire
+ETAB_02203;MOULAY ABDESSLAM SOUKANE CENTRE;م/م مولاي عبد السلام المركزية;DOUAR SOUKAN COMMUNE TAZROUTE;دوار السكان جماعة تزروت;0653456691;Larache;Tanger - Tetouan;Primaire
+ETAB_02204;TAZROUT CENTRE;م/م تازروت المركزية;DOUAR TAZROUT COMMUNE TAZROUTE;دوار تزروت جماعة تزروت;0678591776;Larache;Tanger - Tetouan;Primaire
+ETAB_02205;DRISS PREMIER CENTRE;م/م إدريس الأول المركزية;DOUAR SEBT COMMUNE BNI GARFETT;دوار السبت جماعة بني جرفط;;Larache;Tanger - Tetouan;Primaire
+ETAB_02206;EL QODS BOUHANI CENTRE;م/م القدس المركزية;DOUAR BOUHANI COMMUNE BNI GARFETT;دوار بوهاني جماعة بني جرفط;0673695234;Larache;Tanger - Tetouan;Primaire
+ETAB_02207;SEFSSAF CENTRE;م/م الصفصاف المركز;DOUAR SEFSSAF COMMUNE BNI GARFETT;دوار الصفصاف جماعة بني جرفط;0673695235;Larache;Tanger - Tetouan;Primaire
+ETAB_02208;AIN MANsSOUR CENTRE;م/م عين منصور المركزية;DOUAR AIN MANSOUR COMMUNE BNI GARFETT;دوار عين منصور جماعة بني جرفط;;Larache;Tanger - Tetouan;Primaire
+ETAB_02209;SAADANA CENTRE;م/م سعدانة المركزية;DOUAR SAADANA COMMUNE BNI GARFETT;دوار سعدانة جماعة بني جرفط;0673695186;Larache;Tanger - Tetouan;Primaire
+ETAB_02210;SIDI MEZOUAR TAOULA CENTRE;م/م سيدي مزوار-تاولة- المركزية;DOUAR TAOULA COMMUNE ZAAROURA;دوار تاولة جماعة زعرورة;0669595027;Larache;Tanger - Tetouan;Primaire
+ETAB_02211;AGHLIMINE CENTRE;أغليمين المركز;DOUAR AGHLIMINE COMMUNE ZAAROURA;دوار أغليمين جماعة زعرورة;0658632639;Larache;Tanger - Tetouan;Primaire
+ETAB_02212;AOURMOUT CENTRE;م/م أورموت;DOUAR AOURMOUT COMMUNE ZAAROURA;دوار أورموت جماعة زعرورة;0652118649;Larache;Tanger - Tetouan;Primaire
+ETAB_02213;KHARBAT elHARAKIne;م/م خربة الحراقين;KHARBAT HARRAKI COMMUNE ZAAROURA;دوار خربة الحراقين جماعة زعرورة;0655790953;Larache;Tanger - Tetouan;Primaire
+ETAB_02214;CHEFRAOUCHe centre;م/م شفراوش المركزية;DOUAR CHEFRAOUCH COMMUNE ZAAROURA;دوار شفراوش;0673695243;Larache;Tanger - Tetouan;Primaire
+ETAB_02215;elKADI AYAD NGARJA centre;م/م القضي عياض -انكارجة- المركز;DOUAR NGARJA COMMUNE SAHEL;دوار النكارجة جماعة الساحل;- - -;Larache;Tanger - Tetouan;Primaire
+ETAB_02216;RIHIYnNE CENTRE;م/م الريحيين المركزية;DOUAR RIHIYNE COMMUNE SAHEL;دوار الريحيين;0664372743;Larache;Tanger - Tetouan;Primaire
+ETAB_02217;IBNou SINAE CENTRE KRIMDA;م/م ابن سينا المركزية;DOUAR KRIMDA COMMUNE SAHEL;دوار قريمدة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02218;AIN KATTAAE cenTre;م/م عين قطاع المركز;DOUAR AIN KATTAAE COMMUNE SAHEL;دوار عين قطاع;;Larache;Tanger - Tetouan;Primaire
+ETAB_02219;ALLAL EL FASSI RaISSANA CENTRE;م/م علال الفاسي ريصانة المركزية;TLATA RISSANA CENTRE COMMUNE RISSANA CHAMALIA;ثلاثة ريصانة المركز جماعة ريصانة الشمالية;0673695248;Larache;Tanger - Tetouan;Primaire
+ETAB_02220;OULED SOULTANE CENTRE;م/م أولاد سلطان المركزية;DOUAR OULED SOULTANE COMMUNE RISSANA CHAMALIA;دوار اولاد سلطان جماعة ريصانة الشمالية;0673695187;Larache;Tanger - Tetouan;Primaire
+ETAB_02221;KHRACHFA CENTRE;الخراشفة المركز;DOUAR KHRACHFA COMMUNE RISSANA CHAMALIA;دوار الخراشفة جماعة ريصانة الشمالية;0673695188;Larache;Tanger - Tetouan;Primaire
+ETAB_02222;elkhrachfa 2 AMER AIN HENNA CENTRE;م/م الخراشفة 2 المركزية عامرعين الحنة;DOUAR AMER AIN HENNA COMMUNE RISSANA CHAMALIA;دوار عامر عين الحنة المركز جماعة ريصانة الشمالية;0673695189;Larache;Tanger - Tetouan;Primaire
+ETAB_02223;IBNou TOFAIL DOSSI CENTRE;م/م ابن طفيل المركزية;DOUAR DOSSI COMMUNE RISSANA JANOUBIA;دوار 12;0673695237;Larache;Tanger - Tetouan;Primaire
+ETAB_02224;elMOUARAA CENTRE;م/م الموارعة المركزية;DOUAR MOUARAA COMMUNE RISSANA JANOUBIA;دوار الموارعة;;Larache;Tanger - Tetouan;Primaire
+ETAB_02225;OULED BEN SAYD CENTRE;م/م اولاد بن الصيد المركزية;DOUAR OULED BEN SAYD COMMUNE RISSANA JANOUBIA;دوار اولاد بن الصيد جماعة ريصانة الشمالية;066158926;Larache;Tanger - Tetouan;Primaire
+ETAB_02226;TOUAJNA CENTRE;م/م الطواجنة المركزية;DOUAR TOUAJNA COMMUNE RISSANA JANOUBIA;دوار الطواجنة;0673695239;Larache;Tanger - Tetouan;Primaire
+ETAB_02227;ECOLE AL QODS;مدرسة القدس;AVENUE SIDI ABDELHAMID CHEFCHAOUEN;شارع سيدي عبد الحميد شفشاون;0662377710;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02228;ECOLE LALLA FATIMA;مدرسة للافاطمة;AVENUE HASSAN 2 CHEFCHAOUEN;شارع الحسن الثاني شفشاون;0673695163;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02229;ECOLE MOULAY ALI BEN RACHID;مدرسة مولاي علي بن راشد;RUE MOULAY DRISS CHEFCHAOUEN;شارع مولاي ادريس;069594973;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02230;ECOLE AL HASSAN ABI JOUMOAA;مدرسة الحسن أبي جمعة;RUE ZERKTOUNICHEFCHAOUEN;زنقة الزرقطوني - شفشاون;0539989897;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02231;ECOLE SOULAYMAN ALHAWAT;مدرسة سليمان الحوات;QUARTIER SEBBANINECHEFCHAOUEN;حي الصبانين شفشاون;0539987456;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02232;ECOLE ABDELKHALEK TORRES;مدرسة عبد الخلق الطريس;QUARTIER ADMINISTRATIFCHEFCHAOUEN;الحي الإداري شفشاون;- - -;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02233;ECOLE MOULAY ALI NOUAZLI;مدرسة مولاي علي النوازلي;RUE MOULLAY DRISSCHEFCHAOUEN;شارع مولاي إدريس شفشاون;0539-98-81-90;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02234;ECOLE ESSAIDA EL HORRA;مدرسة السيدة الحرة;AVENUE ALMAGHRIB ALARABICHEFCHAOUEN;شارع المغرب العربي شفشاون;0673695169;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02235;ECOLE CHAIKH MOHAMED BEN AYAD;مدرسة الشيخ محمد بن عياد;QUARTIER ALONSARCHEFCHAOUEN;طريق سيدي بن علي حي العنصر شفشاون;0539988186;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02236;ECOLE EL KADI SADEK BEN RAISSOUN;مدرسة القاضي صادق بن رسون;avenu maliliaCHEFCHAOUEN;شارع مليلية شفشاون;0673981030;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02237;ECOLE YOUSSEF BEN TACHFINE;مدرسة يوسف بن تاشفين;BAB BERREDCBAB BERREDCHEFCHAOUEN;باب برد جماعة باب برد;039892744;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02238;ANWAL;أنوال;ZOUMI par ouizzane;زمي المركز جماعة زومي;039-89-00-23;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02239;SS 11 JANVIER BOUROH;م/م 11 يناير _ بورح;DOUAR BOUROHCBAB BERRET CHEFCHAOUEN;دوار بورح جماعة باب برد;0673695053;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02240;ss okba ben nafia ecole LAMDINA;م/م عقبة بن نافع مركزية _لمدينة;DOUAR LAMDINACBAB BERRETCHEFCHAOUEN;دوار لمدينة جماعة باب برث;0673695057;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02241;ss 20 aout LAANASSER;م/م 20غشت _العناصر;ECOLE LAANASSERCBAB BERRETCHEFCHAOUEN;دوار العناصر جماعو باب برد;0673695054;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02242;SS NAHDA BNI CHIA;م/م النهضة _بني شيا;ECOLE BNI CHIAC BAB BERREd CHEFCHAOUEN;بني شيا جماعة باب برد;0673695055;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02243;SS AHMED ERRACHIDI MACHAT;م/م احمد الراشدي _مشات;ECOLE MECHETCBAB BERRETCHEFCHAOUEN;دوار مشات جماعة باب برث;0673695056;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02244;SS FKIH EL MOUDEN ALOUI;م/م الفقيه المودن _علوي;ECOLE ALOUICIOUNANECHEFCHAOUEN;دوار علوي جماعة أونان;0673695058;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02245;SS AHMED CHARKAOUI TASMILT;م/م احمد الشرقاوي _تاسميلت;ECOLE TASMILTCIOUNANECHEFCHAOUEN;دوار تاسميلت جماعة أونان;068593710;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02246;SS MASSOUD EL MEZIANI BOUKAMEL;م/م مسعود المزياني _بوكامل;DOUAR BOUKAMELCIOUNANECHEFCHAOUEN;دوار بوكامل جماعة أونان;0673695062;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02247;SS BNI IMRANE ICHOUKANE;م/م بني عمران _اشوكان;ECOLE ICHOUKANECIOUNANECHEFCHAOUEN;دوار اشوكان جماعة اونان;0673695060;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02248;SS CHARIF IDRISSI BOUSSIAF;م/م الشريف الادريسي _بوسياف;ECOLE BOUSSIAFCIOUNANECHEFCHAOUEN;بوسياف جماعة أونان;0673695061;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02249;SS EL MOUJAHIDINE TAMOROT;م/م المجاهدين _تمروت;DOUAR TAMOROTCTAMOROTCHEFCHAOUEN;دوار تمروت جماعة تمروت;O613418524;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02250;SS ABDELLAH IBRAHIM AMEZRA;م/م عبدالله ابراهيم _امزرة;DOUAR AMEZRACTAMOROTCHEFCHAOUEN;دوار امزرة جماعة تموروت;0673695068;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02251;SS SIDI MHAMED JAMOUN DAR OUTAN;م/م سيدي محمد جمعون _داروتان;DOUAR DAR OUTANECTAMOROTCHEFCHAOUEN;دوار داروتان جماعة تمروت;0673695064;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02252;SS OUED AMEZGANE ZAZOU;م/م واد امزكلن _زازو;DOUAR ZAZOU CTAMOROT CHEFCHAOUEN;دوار زازو جماعة تمورت شفشاون;065115171;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02253;SS BNI NBAT MAHLI;م/م بني نبات _محلي;DOUAR MAHLICTAMOROTCHEFCHAOUEN;دوار محلي جماعة تموروت;0673695065;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02254;SS SIDI BOUHAJA LEMOUASSIF;م/م سيدي بوحاجة _لمواصيف;DOUAR LEMOUASSIFCTAMOROTCHEFCHAOUEN;دوار لمواصيف جماعة تموروت;0673695066;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02255;ISSEFAREN;اصفارن;DOUAR ISSEFARENCTAMOROTCHEFCHAOUEN;دوار اصفارن جماعة تمروت;0668550256;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02256;SS ABI HIAN;م/م أبي حيان;COMMUNE BNI AHMED CHERQIACHEFCHAOUEN;جماعة بني أحمد الشرقية شفشاون;066494260;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02257;SS TALANDAOUD;م/م تلانداوود;DOUAR TALANDAOUDCBNI AHMED CHERQIACHEFCHAOUEN;دوار تلانداوود جماعة بني أحمد الشرقية;- - -;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02258;SS ABDELALI BEN CHAKROUN AL MANSOURA;م/م عبد العالي بنشقرون _المنصورة;DOUAR AL MANSOURACMANSOURACHEFCHAOUEN;دوار المنصورة جماعة المنصورة شفشاون;068692312;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02259;SS ZAOUIYAT LHORRACH;م/م زاوية الحراش;DOUAR ZAOUIYAT LHORRACHCMANSOURACHEFCHAOUEN;دوار زاوية الحراش جماعة المنصورة;061536064;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02260;SS ABDERRAHMAN SAHRAOUI TALIOUANE;م/م عبد الرحمان الصحراوي _ تلوان;DOUAR TALIOUANE bni ahmed cherqia CHEFCHAOUEN;دوار تلوان جماعة بني أحمد الشرقية شفشاون;0673695072;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02261;SS TIMART;م/م تيمارت;DOUAR TIMARTCMANSOURACHEFCHAOUEN;دوار تيمـارت جماعة المنصورة شفشاون;0655790835;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02262;SS OULAD SLIMANE;م/م اولاد سليمان;DOUAR OULAD SLIMANE CBNI AHMED GHARBIA CHEFCHAOUE;اولاد سليمان جماعة بني احمد الغربية;0670249653;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02263;SS BNI MIZAR;م/م بني ميزار;DOUAR BNI MIZARCBNI AHMED GHARBIACHEFCHAOUEN;دوار بني ميزار جماعة بني أحمد الغربية;0673695077;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02264;SS TAFZA;م/م تفزة;DOUAR TAFZACBNI AHMED GHARBIACHEFCHAOUEN;دوار تفزة جماعة بني أحمد الغربية;- - -;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02265;SS ABDELAZIZ BEN DRISS MALHA;م/م عبد العزيز بن ادريس _الملحة;DOUAR AL MALHACOUED MALHACHEFCHAOUEN;سبت الملحة جماعة واد الملحة;069594983;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02266;SS mohamed el baraka ANKOUD;م/م محمد البركة _عنقود;DOUAR AANKOUDCOUED MALHACHEFCHAOUEN;دوار عنقود جماعة الملحة;0673695080;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02267;SS MOUASS;م/م مواس;DOUAR MOUASSCOUED MALHACHEFCHAOUEN;دوار مواس جماعة واد الملحة;0673695079;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02268;SS HASSAN EL OUAZZANE AMTAR;م/م الحسن الوزان _أمتار;DOUAR AMTARCAMTARCHEFCHAOUEN;امتار المركز جماعة أمتار;0666975735;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02269;SS ABOU INANE EL MARINI ATAZA;م/م ابو عنان المريني _اتازا;DOUAR ATAZACAMTARCHEFCHAOUEN;دوار اتازا جماعة أمتار;0673695082;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02270;SS TIGHSSOUANE;م/م تغسوان;DOUAR TIGHESSOUANECAMTARCHEFCHAOUEN;دوار تغسوان جماعة أمتار;0673695083;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02271;SS MY ALI CHARIF LMDIaK;م/م مولاي علي الشريف _المضيق;DOUAR LAMDIKCBNI RZINECHEFCHAOUEN;دوار المضيق جماعة بني رزين;0642090722;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02272;SS IHMEDACHEN;م/م احمداشن;DOUAR IHMEDACHENCBNI RZINCHEFCHAOUEN;دوار أحمداتن جماعة بني رزين;0673695087;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02273;SS DRISS 1ER AOUFASS;م/م ادريس الاول _أوفاس;DOUAR AOUFASSCBNI RZINECHEFCHAOUEN;دوار أوفاس جماعة بني رزين;0673685085;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02274;SS ASSAKI;م/م أساكي;DOUAR ASSAKICBNI RZINECHEFCHAOUEN;دوار أساكي جماعة بني رزين;0673695086;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02275;SS OUED EDDAHAB AZAGHAR;م/م وادي الدهب _أزغار;DOUAR AZAGHARCBNI RZINECHEFCHAOUEN;دوار أزغار جماعة بني رزين;0673695088;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02276;SS AHMED BENHANI BNI SMIH;أحمد بنهاني _بني سميح;SOUK SEBTCBNI SMIHCHEFCHAOUEN;سوق السبت جماعة بني سميح;0652115235;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02277;SS BNI SEDRAT;م/م بني صدرات;DOUAR BNI SEDRATCBNI SMIHCHEFCHAOUEN;دوار بني صدرات جماعة بني سميح;0673695090;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02278;SS HASSAN AHAYZOUNE TAZROUT;م/م حسن أحيزون _تزروت;DOUAR TAZROUTCBNI SMIHCHEFCHAOUEN;دوار تزروت جماعة أبني سميح;0673695091;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02279;SS AMLAOUK;م/م أملاوك;DOUAR AMLAOUKCBNI SMIHCHEFCHAOUEN;دوار أملاوك جماعة بني سميح;0673695092;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02280;ecole ALI MTIOUI AL JEBHA;مدرسة علي المتيوي _الجبهة;AL JEBHACMTIOUACHEFCHAOUEN;الجبهة جماعة متيوة;0673695093;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02281;SS AL KAWARINE;م/م القوارين;DOUAR AL KAWARINECMTIOUACHEFCHAOUEN;دوار القوارين جماعة متيوة;0670474173;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02282;SS HADI AMAGHOUS TAGMOUT;م/م الهادي امغوس _تكموت;DOUAR TAGMOUTCM TIOUACHEFCHAOUEN;دوار تكموت جماعة متيوة;0673695095;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02283;SS ibnrahim roudani BOUHNIN;م/م إبراهيم الروداني - بوحنين;DOUAR BOUHNINCMTIOUACHEFCHAOUEN;دوار بوحنين جماعة متيوة;068554227;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02284;SS DRISS ELMOHAMMADI AGUERCIF;م/م ادريس المحمدي _اكرسيف;DOUAR AKERSSIFCOUAOUZGANECHEFCHAOUEN;دوار أكرسيف جماعة أوزكان;0662665931;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02285;SS IMENKOUREN;م/م إمنكورن;DOUAR IMENKOURENCOUAOUZGANECHEFCHAOUEN;إمنكورن جماعة ووزكان;0673695101;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02286;SS TALAMZALA;م/م تلامزالة;DOUAR TALAMZALACOUAOUZGANECHEFCHAOUEN;دوار تلامزالة جماعة أوزكان;0666086079;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02287;SS AGHBAL;م/م أغبال;DOUAR AGHBALCAOUZGANECHEFCHAOUEN;دوار أغبال جماعة أوزكان;- - -;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02288;SS NOUIDRAT;م/م نودارت;DOUAR NOUIDRATCOUAOUZGANECHEFCHAOUEN;دوار نودرات جماعة أوزكان;0673695100;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02289;SS AHMED BA HNINI IJOUAOUEN;م/م احمد باحنيني _اجواون;DOUAR IJOUAOUENCAOUZGANECHEFCHAOUEN;دوار إجواون جماعة أوزكان;0673695102;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02290;SS ALLAL BEN ABDELLAH BAB TAZA;م/م علال بن عبد الله _باب تازة;centre babtaza;باب تازة المركز جماعة باب تازة;0673695104;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02291;SS SIDI MOUSSA MAGOU;م/م سيدي موسى _ماكو;DOUAR MAGOUCBAB TAZACHEFCHAOUEN;دوار ماكو جماعة باب تازة;0669594993;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02292;SS IMAM ALI GHAROUZIM;م/م الامام علي _غروزيم;DOUAR GHAROUZIMCBAB TAZACHEFCHAOUEN;دوار غروزيم جماعة باب تازة;068242139;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02293;LAACHAICH;العشايش;DOUAR LAACHAICHC dardara CHEFCHAOUEN;دوار العشايش جماعة الداردارة;0655790833;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02294;AMEGRI;أمكري;DOUAR AMEGRICBAB TAZACHEFCHAOUEN;دوار أمكري جماعة باب تازة;0665218891;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02295;SS SIDI YALSOU LAGHZANA;م/م سيدي يلصو _ لخزانة;DOUAR LAGHZANACBAB TAZACHEFCHAOUEN;دوار لخزانة جماعة باب تازة;0673965106;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02296;SS HAJ AHMED ASLANI BOUZTAT;م/م الحاج احمد العسلاني _بوزطاط;DOUAR BOUZTATCBAB TAZACHEFCHAOUEN;دوار بوزطاط جماعة باب تازة;0673695107;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02297;SS ESSALAM ALBARKOUK;م/م السلام _البرقوق;DOUAR ALBARKOUKCBNI SALAHCHEFCHAOUEN;دوار البرقوق جماعة بني صالح;0673695109;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02298;SS EL FATH BOUNTAIR;م/م الفتح _بونتابر;DOUAR BOUNTAYERCBNI SALAHCHEFCHAOUEN;دوار بونتاير جماعة بني صالح;0673695111;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02299;SS OMAR BEN KHATTAB AL MAOUDEN;م/م عمر بن الخطاب _المودين;DOUAR AL MAOUDENCBNI SALAHCHEFCHAOUEN;جماعة المودين جماعة بني صالح;0671162365;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02300;SS MOUSSA BEN NOUSSAIR BANI DARKOUL;م/م موسى بن نصير _بني دركول;BNI DARKOULCBNI DARKOULCHEFCHAOUEN;بني دركول جماعة بني دركول;0673695112;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02301;SS AL KOB;م/م القوب;DOUAR AL KOBCBNI DARKOULCHEFCHAOUEN;دوار القوب جماعة بني دركول;0673695115;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02302;SS CHRAFAT;م/م الشرافات;DOUAR CHRAFATCBNI DARKOULCHEFCHAOUEN;دوار الشرافات جماعة بني دركول;0673695113;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02303;SS AHMRD EL AALEM EL MATEN;م/م احمد العالم _الماتن;DOUAR AL MATENCBNI DARKOULCHEFCHAOUEN;دوار الماتن جماعة بني دركول;- - -;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02304;SS DRISS EL HARIRI TOURARINE;م/م ادريس الحريري _تورارين;DOUAR TOURARINECBNI FAGHLOUMCHEFCHAOUEN;دوار تورارين جماعة بني فغلوم;0673695116;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02305;SS DOUKKALA;م/م دكالة;DOUAR DOUKKALACBNI FAGHLOUMCHEFCHAOUEN;دوار دكالة جماعة بني فغلوم;0662261480;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02306;SS BNI YEJJEL;م/م بني يجل;DOUAR BNI YEJJELCBNI FAGHLOUMCHEFCHAOUEN;دوار بني يجل جماعة بني فغلوم;0673695118;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02307;SS SIDI ALAL EL HAJ FIFI;م/م سيجي علال الحاج _فيفي;FIFICFIFICHEFCHAOUEN;فيفي جماعة فيفي;0652115226;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02308;SS SIDI AHMED CHERIF BNI YARZINE;م/م سيدي احمد الشريف _بني يرزين;DOUAR BNI YARZINECFIFICHEFCHAOUEN;بني يرزين جماعة فيفي;0673695120;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02309;SS HASSAN YALSOUTI TARIA;م/م الحسن اليلصوتي _تارية;DOUAR TARIACDERDARACHEFCHAOUEN;دوار تارية جماعة الدردرة;068496592;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02310;SS KERDAD;م/م كرداد;DOUAR KERDAD Commune DERDARA CHEFCHAOUEN;دوار كرداد جماعة الدردارة شفشاون;0673695123;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02311;SS MAGHRIB AL ARABI DARDARA;م/م المغرب العربي _الدردارة;DARDARA CDERDARACHEFCHAOUEN;دوار الدردارة جماعة الدردارة;070464052;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02312;SS BNI ACHIR;م/م بني عشير;DOUAR BNI ACHIRCDERDARACHEFCHAOUEN;بني عشير جماعة الدردرة;0673695124;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02313;SS YOUSSEF TLIDI TANAKOUB;م/م يوسف التليدي _تنقوب;TANAKOUBCTANAKOUBCHEFCHAOUEN;تنقوب المركز جماعة تنقوب;0673695125;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02314;SS IMAM MALEK ZAOUIA;م/م الامام مالك _الزاوية;ZAOUIACTANAKOUBCHEFCHAOUEN;دوار الزاوية جماعة تنقوب;0673695127;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02315;SS AZAGHR BNI TLID AZEGHAR;م/م ازغار بني تليد _ أزغار;DOUAR AZAGHARCTANAQOUBCHEFCHAOUEN;دوار أزغار جماعة تنقوب;0673695128;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02316;SS IBN KHALDOUN SOUK ALHAD;م/م ابن خلدون _سوق الأحد;SOUK ALHADCLAGHDIRCHEFCHAOUEN;سوق الأحد جماعة لغدير;0673695129;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02317;SS GHRANKADI;م/م غرانقاضي;DOUAR GHRANKADICLAGHDIRCHEFCHAOUEN;دوار غرانقاضي جماعة لغدير;0610210136;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02318;SS IBN EL KHATIB BNI BOUHLOU;م/م ايبن الخطيب _بني بوحلو;DOUAR BNI BOUHLOUCBNI SELMANECHEFCHAOUEN;دوار بني بوحلو جماعة بني سلمان;0652115347;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02319;SS MATAA;م/م متاع;DOUAR MATAACBNI SELMANCHEFCHAOUEN;دوار متاع جماعة بني سلمان;0673695134;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02320;SS SIDI REGURAGUI AMETRAS;م/م سيدي الركراكي _أمطراس;DOUAR AMETRAS C TALAMBOTE CHEFCHAOUEN;دوار أمطراس جماعة تلمبوط;0661937311;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02321;SS SALAH DIN AYOUBI SEBT ASSIFAN;م/م صلاح الدين الايوبي _سبت أسيفان;SEBT ASSIFANCBNI SELMANECHEFCHAOUEN;سبت أسيفان جماعة بني سلمان;0673695132;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02322;SS ABI ALA EL MAARI AMTIL;م/م ابي العلاء المعري _أمطيل;DOUAR AMTILCBNI SALMANECHEFCHAOUEN;دوار أمطيل جماعة بني سلمان;0673695133;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02323;SS TALATFRAT;م/م تلاتفراط;DOUAR TALATFRATCBNI SALMANECHEFCHAOUEN;دوار تلاتفراط جماعة بني سلمان;0672261367;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02324;SS NAIMA;م/م النعيمة;DOUAR NAIMACBNI SALMANECHEFCHAOUEN;دوار النعيمة جماعة بني سلمان;0655 63 63 46;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02325;SS IMOULA;م/م أ مولا;DOUAR IMOULA CBNI SALMANE;دوار إيمولا جماعة بني سلمان;0673695135;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02326;SS IBN HAZM ACHRIBEN;م/م ابن حزم _إشريبن;DOUAR ACHRIBENCBNI MANSOURCHEFCHAOUEN;دوار اشربين جماعة بني منصور;0673695139;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02327;SS AZEGHAR;م/م أزغار;DOUAR AZEGHARCBNI MANSOURCHEFCHAOUEN;دوار أزغار جماعة بني منصور;0673695141;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02328;SS BNI BECHAR;م/م بني بشار;DOUAR BNI BECHARCBNI MANSOURCHEFCHAOUEN;دوار بني بشار جماعة بني منصور;0673695142;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02329;SS ISSOUKA;م/م اسوكا;DOUAR ISSOUKA C BNI MANSOUR CHEFCHAOUEN;دوار اسوكا جماعة بني منصور;0673695143;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02330;SS IBN TOUFAIL BNI WAKTA;م/م ابن طفيل _بني وكتة;DOUAR BNI WAKTACBNI MANSOURCHEFCHAOUEN;دوار بني وكتة جماعة بني منصور;066365090;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02331;SS ALI BEN MAIMOUN BOU AHMED;م/م علي بن ميمون _بواحمد;BOU AHMEDCBNI BOUZRACHEFCHAOUEN;بوأحمد جماعة بني بوزرة;0673695145;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02332;SS ICHERHANE;م/م إشرحان;DOUAR ICHERHANECBNI BOUZRACHEFCHAOUEN;دوار إشرحان جماعة بني بوزرة;0673695148;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02333;SS ANARI;م/م أناري;DOUAR ANARICBNI BOUZRACHEFCHAOUEN;اناري جماعة بني بوزرة;0673695146;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02334;SS JNAN ENNICH;م/م جنان النيش;DOUAR JNAN ENNICHCBNI BOUZRACHEFCHAOUEN;دوار جنان النيش جماعة بني بوزرة;0673695144;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02335;SS AARKOUB;م/م أعرقوب;DOUAR AARKOUBCBNI BOUZRACHEFCHAOUEN;دوار أعرقوب جماعة بني بوزرة;0673695147;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02336;SS AHMED EL BOUZIDI STEHA;م/م احمد البوزيدي _سطيحة;DOUAR STEHACSTEHACHEFCHAOUEN;سطيحة المركز جماعة سطيحة;0673695149;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02337;SS IJJAFEN;م/م إجافن;DOUAR IJJAFENCSTEHACHEFCHAOUEN;دوار إجافن جماعة سطيحة;0673695151;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02338;SS BNI HLIL;م/م بني هليل;DOUAR BNI HLILCSTEHACHEFCHAOUEN;بني هليل جماعة سطيحة;0673695150;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02339;SS TARGHA;م/م تارغة;TARGHACTIZGANECHEFCHAOUEN;تارغة جماعة تزكان;0673695153;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02340;SS KAA ASRAS;م/م قاع اسراس;KAA ASRASCTIZGANECHEFCHAOUEN;قاع اسراس جماعة تزكان;0673695154;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02341;SS BNI GHEFFAR;م/م بني غفار;DOUAR BNI GHAFFARCTIZGANECHEFCHAOUEN;دوار بني غفار جماعة تزكان;0673695155;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02342;SS TASSIFT;م/م تاسيفت;DOUAR TASSIFTCTASSIFTCHEFCHAOUEN;دوار تاسيفت جماعة تاسيفت;0673695156;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02343;ss TIRINISS;م/م ترينيس;DOUAR TIRINISSCTASSIFTCHEFCHAOUEN;دوار ترينس جماعة تاسيفت;0673695157;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02344;SS MOKHTAR;م/م مختار;DOUAR MOKHTAR C TASSIFT CHEFCHAOUEN;دوار مختار جماعة تاسسيفت;0673695158;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02345;SS IBN ARDOUN TALAMBOTe;م/م ابن عرضون _تلمبوط;TALAMBOTCTALAMBOTeCHEFCHAOUEN;تلمبوط المركز جماعة تلمبوط;0652114996;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02346;SS ALKALAA;م/م القلعة;DOUAR AL KALAA C TALAMBOT CHEFCHAOUEN;دوار القلعة جماعة تلمبوط;0673695161;Chefchaouen;Tanger - Tetouan;Primaire
+ETAB_02347;SS AL FEKIHE AL REHOUNI;م/م الفقيه الرهوني;BRIKCHACOMUNEBRIKCHA OUEZZANE;دوار بريكشة جماعة بريكشة;0673695424;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02348;BNI MHAMED;بني محمد;DOUAR BNI MHAMED BRIKCHA OUEZZANE;دوار بني محمد جماعة بريكشة وزان;0673695423;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02349;AL FARHA;الفرحة;DOUAR AL FARHACBRIKCHAouezzane;دوار الفرحة جماعة بريكشة;- - -;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02350;EL JABRIYINE;الجابريين;DOUAR AL JABRIYINE C BRIKCHA OUEZZANE;دوار الجابريين جماعة بريكشة;0673695407;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02351;LOUKOUS;اللوكوس;DOUAR ZAYEDOR CB BRIKCHA;دوار زيدور جماعة بريكشة;0665601299;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02352;ss ouadi al maghazine 2;م/م وادي المخازن2;DOUAR BOUALLOUNCASJENCHEFCHAOUEN;دوار بوعلون جماعة اسجن;0673695402;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02353;ss mohamed ibn batouta;م/م محمد بن بطوطة;DOUAR ZAITOUNA ASJEN OUEZZANE;دوار الزيتونة جماعة أسجن;0673695384;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02354;AMEZZOU;أمزو;AMEZZOU ASJEN ouazzane;دوار أمزو جماعةأسجن;0662191213;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02355;TALA;تالة;DOUAR TALA COMMUNE ASJEN OUEZZANE;دوار تالة جماعة أسجن وزان;0673695426;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02356;el massira 2;2 المسيرة;ASJENCASJENOUEZZANE;د-أسجن جماعة أسجن -عمالة وزان;0673695404;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02357;LAGHOUIBA;الغويبة;DOUAR LAGHOUIBACASJENCH ouezzane;الغويبة جماعة أسجن;0673695405;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02358;SS HAMANE AL FETEOUAKI 2;م/م حمان الفطواكي 2;DOUAR ASSERDOUN CoMmune de moQRISSAT;دوار اسردون جماعة مقريصات;0613186971;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02359;CHERRATINE;الشراطين;DOUAR CHERRATINECMOQRISSATCHEFCHAOUEN;دوار الشراطين جماعة مقريصات;- - -;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02360;SECTEUR SCOLAIRE AL KHAZAOUATE;م/م الغزوات;MOQRISSATCMOQRISSATouezzane;مقريصات المركز جماعة مقريصات;0673695359;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02361;SS IBN AL HASSANE AL OUZANI;م/م ابن الحسن الوزاني;DOUAR AIN KOB Commune de MOQRISSAT ouezzane;دوار عين قوب جماعة مقريصات;0673695358;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02362;SECTEUR SCOLAIRE AHMAD AMINE;م/م احمد أمين;DOUAR AIN BAIDA COMM AIN BEIDA;دوار عين بيضاء جماعة عين بيضاء;0673695420;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02363;KALAAT BNI ROTEN;قلعة بني روتن;DOUAR KALAAT BNI ROTENCAIN BEIDACHEFCHAOUEN;قلعة بني روتن جماعة عين بيضاء;0673695408;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02364;HARARA;هرارة;DOUAR harrara ain beida;دوارهرارة جماعةعين بيضاء;0673695418;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02365;SS BANI YITENA;م/م بني ايتنا;DR KALAAT SABBANA Com AIN BEIDA;دوار قلعة صبانة جماعة عين بيضاء;0673695372;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02366;BOUKORRA;بوقرة;BOUKORRACBOUQORRAouezzane;بوقرة و زا ن;0652115444;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02367;CHAHBIA;الشهبية;DOUAR CHAHBIACBOUQORRACHEFCHAOUEN;دوار الشهبية جماعة بوقرة6297;0673695375;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02368;DOUALEH;الدوالح;DOUAR DOUALEHCBOUQORRA ouezzane;الدوالح المركز جماعة بوقرة;0667667787;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02369;SS MOHAMED IBN ABDALLAHe;م.م محمد بن عبد الله;DOUAR ALHABBAJINE COMMUNE ZOUMI;دوار الهباجين جماعة زومي;0673695412;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02370;NEFZI;نفزي;DOUAR NEFZI COMMUNE ZOUMI PROVINCE OUEZZANE;دوار نفزي جماعة زومي;0673695361;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02371;GRAINOU;كراينو;DOUAR GRAINOUCZOUMI OUAZZANE;دوار كراينو جماعة زومي;0667551729;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02372;SS BIRE ANEZARANE;م.م بئر انزران;DOUAR ALJOHRACZOUMICHEFCHAOUEN;دوار الجحرة جماعة زومي;0673890166;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02373;TEMLA;تملة;DOUAR TEMLACZOUMICHEFCHAOUEN;دوار تملة جماعة زومي;;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02374;SS ABDALLAH eLCHEFECHAOUENI;م.م عبد الله الشفشاوني;DOUAR AASSARACZOUMICHEFCHAOUEN;دوار اعسارة - جماعة زومي - شفشاون;0673695378;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02375;SS MOULAy ISMAILE;م/م مولاي إ سماعيل;DOUAR AL ONSARCZOUMIOUEZZANE;دوار العنصر جماعة زومي;0673695414;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02376;secteur scolaire TAKHENITE;م/م تغنيت;DOUAR TAGHNIT C ZOUMI ouezzane;دوار تغنيت جماعة زومي;0673695365;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02377;LAKCHACHDA;القشاشدة;DOUAR LKCHACHDACZOUMICHEFCHAOUEN;دوار القشاشدة جماعة زومي;0671542117;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02378;SECTEUR SCOLAIRE LALA MEREYEME;م/م للا مريم;DOUAR HARRAKACZOUMIouezzane;دوار حراقة جماعة زومي;0673695379;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02379;SS SIDI MOHAMED AL AREBI;م/م سبدي محمدالعربي;DOUAR AIN KBIR C ZOUMI ouezzane;دوار عين كبير جماعة زومي;0673695364;Ouezzane;Tanger - Tetouan;Primaire
+ETAB_02380;Ecole Primaire Yaakoub Al Manssour;المدرسة الإبتدائية يعقـــوب المنصور;HAY EL FARAH AV IBN BATOUTA;حي الفرح شارع ابن بطوطة;0661900298;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02381;Ecole Primaire Dchira;المدرسة الإبتدائية الدشيرة;RUE DARAA HAY ACHOUHADA;زنقة درعة ، حي الشهداء;0528893301;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02382;Ecole Primaire Laayoune;المدرسة الإبتدائية العيـــون;HAY EL HASSANI RUE EL BASBASSE;الحي الحسني زنقة البسباس;028-893872;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02383;Ecole Primaire Echahid Idriss El Harti;المدرسة الإبتدائية الشهيد ادريس الحرثي;AVENUE MY ABDELLAH ALHAY ALAASKARI16ARRONDIS;شارع مولاي عبد الله ،الحي العسكري، المقاطعة 16;0528892425;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02384;Ecole Primaire Hay Moulay Rachid;المدرسة الإبتدائية حي مولاي رشيد;HAY MOULAY RACHIDAVENUE DE LA MECQUE;حي مولاي رشيد ، شارع مكة;028-89-27-55;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02385;Ecole Primaire Youssef Ibn Tachafine;المدرسة الإبتدائية يوسف ابن تاشفين;AVENUE CHAHID BouCHRAYA HAY ALIDARI;شارع الشهيد بشريا، الحي الإداري;028-89-43-07;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02386;Ecole Primaire Tarik Ibn Ziad;المدرسة الإبتدائية طارق بن زياد;HAY ALMATAR;حي المطار;028892320;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02387;Ecole Primaire Al Manssour Eddahbi;المدرسة الإبتدائية المنصور الذهبي;AVENUE SMARA HAY ALFATH;شارع السمارة ، حي الفتح;0528-89-27-52;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02388;Ecole Primaire Bir Inzarane;المدرسة الإبتدائية بئر أنزان;hay ouahda 2 laayoune;حي الوحدة 2 العيون;0528-89-17-31;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02389;Ecole Primaire Al Mourabitine;المدرسة الإبتدائية المرابطين;Avenue Semara HAY KHAT RAMLA;شارع السمارة حي خط الرملة;0528893789;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02390;Ecole Primaire Abdelkarime Al Khatabi;المدرسة الإبتدائية عبد الكريم الخطابي;HAY TAAOUNE AVENUE DE LA SOMALIE;حي التعاون، شارع الصومال;0528892818;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02391;Ecole Primaire Al Massira Al Khadraa;المدرسة الإبتدائية المسيرة الخضراء;HAY ALFIDA 1ER ARRONDISSEMENT;حي الفداء، المقاطعة الأولى;0528893733;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02392;Ecole Primaire Khalid Ibn Al Oualid;المدرسة الإبتدائية خالد بن الوليد;HAY ALKODSS;حي القدس;061900334;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02393;Ecole Primaire Echahid Mouhamed Ezzarktouni;المدرسة الإبتدائية الشهيد محمد الزرقطوني;HAY ALOUAHDA 2;حي الوحدة 2;-028992229;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02394;Ecole Primaire Ibn Cina;المدرسة الإبتدائية ابن سينا;AVENUE SAKIA ALHAMRAHAY CHOHADA SOUK EL MEKHAHK;شارع الساقية الحمراء ، حي الشهداء سوق المخاخ;0661900346;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02395;Ecole Primaire Al Hay Al Hajari;المدرسة الإبتدائية الحي الحجري;LOTISSEMENT 1500HAY ALWAHDA;تجزئة 1500، حي الوحدة;0528892732;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02396;Ecole Primaire Al Qods;المدرسة الإبتدائية القدس;HAY MOULAY RACHID;حي مولاي رشيد;0661900356;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02397;Ecole Primaire Hamman El Fatouaki;المدرسة الإبتدائية حمان الفطواكي;HAY ALMASSIRAAVENUE ABOU BAKR SEDDIK;حي المسيرة، شارع أبو بكر الصديق;028-89-32-01;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02398;Ecole Primaire Al Fath;المدرسة الإبتدائية الفتح;AVENUE MOHAMED ZRAKTOUALIDARINIALHAY;شارع محمد الزرقطوني ، الحي الاداري;0661900365;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02399;Ecole Primaire Oum Al Banine;المدرسة الإبتدائية أم البنين;AVENUE OUED ALMAKHAZIN HAY ACHOHADA;شارع وادي المخازن حي الشهداء;0661900374;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02400;Ecole Primaire Ibn Zaidoune;المدرسة الإبتدائية ابن زيدون;HAY ALWAHDA 1;حي الوحدة 1;0528890717;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02401;Ecole Primaire Ibn Rochd;المدرسة الإبتدائية ابن رشد;HAY MOULAY RACHID;حي مولاي رشيد;0661900295;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02402;Ecole Primaire Abdallah Ibn Yassine;المدرسة الإبتدائية عبد الله بن ياسين;LOTISSEMENT ALWAHDA BLOC E;E تجزئة الوحدة بلوك;0661900316;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02403;Ecole Primaire Mouhamed 6;المدرسة الإبتدائية محمد السادس;ALMARSA CENTRE;المرسى المركز;0661901497;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02404;Ecole mère AKHFENNIR;مدرسة أخفنير المركزية;Commune AKHFENNIR;جماعة أخفنير;0661900312;Tarfaya;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02405;Ecole mère SIDI BOUYA;مدرسة سيدي بويا المركزية;DOUAR SIDI BOUYA Laayoune;دوار سيدي بويا العيون;- - -;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02406;Ecole mère YAHIA ALGOUDALI;مدرسة يحيى الكدالي المركزية;TARFAYA CENTRE;طرفاية المركز ص-ب :1;0528-89-50-72;Tarfaya;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02407;Ecole mère ALWAHDA;مدرسة الوحدة المركزية;Commune DAWRA;جماعة الدورة;0528891639;Tarfaya;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02408;ecole mère almassira alkhadra;مركزية المسيرة الخضراء;Commune Tah;جماعة الطاح;0528891639;Tarfaya;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02409;Ecole Mère Foum El Oued Al Karia;المدرسة الإبتدائية فم الواد القرية المركزية;Commune FOUM ELWAD ALKARIA;جماعة فم الواد القرية;0661901564;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02410;ECOLE HASSAN II;مدرسة الحسن الثاني;CITE LALLA MERYEM COMMUNE BOUJDOUR;حي للا مريم بوجدور;061900107;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02411;ECOLE ALINBIAATE;مدرسةالانبعاث;Boulevard elmarhoum baby COMMUNE BOUJDOUR;شارع المرحوم بابي;0661900284;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02412;ECOLE ELMASSIRA EL KHADRA;مدرسة المسيرة الخضراء;AV. ELMARHOUM BABI COMMUNE BOUJDOUR;شارع المرحوم بابي بوجدور;028-89-61-01;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Primaire
+ETAB_02413;MOHAMED V;محمد الخامس;32-rue mohamed hassan el ouazzani;32شارع محمد الحسن الوزاني;0539-98-25-48;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02414;ALI BEN HASSOUN;علي بن حسون;AV 9JUILLET AL HOCEIMA;شارع 9 يوليوز;039-98-23-65;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02415;ABDELAZIZ EL OUARIAGHLI;عبد العزيز الورياغلي;RUE DAKHLA AL HOCEIMA;زنقة الداخلة;039-98-27-64;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02416;FATIMA ZOHRA;فاطمة الزهراء;AV ESSAOUIRA AL HOCEIMA;شارع الصويرة;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02417;AL HAY EL JADID;الحي الجديد;AV HASSAN II AL HOCEIMA;شارع الحسن الثاني;0539840296-;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02418;TIGHANIMINE;نغنمين;DOUAR TIGHANIMINE AL HOCEIMA;دوارنغنمين;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02419;MASSIRAT FATH;مسيرة فتح;AV ABBAS SAADI AL HOCEIMA;شارع عباس السعدي;0539840268;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02420;ABDELLAH BEN YASSINE;عبد الله بن ياسين;rue ouhrane HAY MARMOUCHA;شارع وهران حي مرموشة;0539841204;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02421;MOULAY RACHID;مولاي رشيد;AV ALMAHBES AL HOCEIMA;شارع المحبس;0539841226;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02422;ALLAL BEN ABDELLAH;علال بن الله;PLACE MELILIA AL HOCEIMA;ساحة مليلية;0539840036;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02423;TARIK BNOU ZIAD;طارق بن زياد;RUE ZAIR AL HOCEIMA;زنقة زعير;0539840096;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02424;CHATIE EL JAMIL;الشاطيء الجميل;HAY CHATAIE ALJAMIL AL HOCEIMA;حي الشاطيء الجميل;0660126341;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02425;IBNOU EL KHATIB;ابن الخطيب;HAY SIDI ABED AL HOCEIMA;حي سيدي عابد;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02426;HOMMAN EL FATOUAKI;حمان الفطواكي;HAY MIRADOR AL HOCEIMA;حي ميرادور;0539840694;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02427;BNI BOUAYACH;بني بو عياش;QARTIER I BNI BOUAYACH;حي بني بو عياش;0539804733;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02428;IBNOU KHALDOUN;ابن خلدون;BD mohammed 6 Beni bouayach Alhoceima;شارع محمد السادس بني بوعياش الحسيمة;0539804580;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02429;NEKKOUR;النكور;HAY BOUGHARMAN BNI BOUAYACH;بني بوعياش ـ حي بوغرمان;0539804579;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02430;IBOULAY;ابولاي;HAY IBOULAY BNI BOUAYACH;حي ابولاي;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02431;ABI TALEB;ابي طالب;SECTEUR abi taleb imzouren;حي ابي طالب امزورن;039-80-60-07;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02432;IMZOUREN II;امزورن 2;QARTIER II IMZOUREN;حي امزورن 2;05398054;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02433;IBNOU ROCHD;ابن رشد;QARTIER MILITAIRE IMZOUREN;الحي العسكري;0539805438;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02434;mohamed ZERKTOUNI;محمد الزرقطوني;QUARTIER IBOUJANE;حي إبوجان;0539805447;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02435;OUED EDDAHAB;وادي الدهب;HAY lycée;حي الثانوي;0539805451;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02436;TARGUIST II;ترجيست 2;BD WALI ALAAHD TARGUIST;شارع ولي العهد;0662833989;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02437;ABD LAKRIM KHATABI;عبد الكريم الخطابي;rue DES FAR BP 84 TARGUIST;شارع الجيش الملكي ص ب 84 تركيست;0539808955;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02438;DAR SALLOUM;دار السلوم;DOUAR DHAR SALLOUM COMMUNE AIT YOUSSEF OU ALI;دواردار السلوم جماعة ايت يوسف وعلي;039802774;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02439;LAAZIB;لعزيب;HAY LAAZIB IMZOUREN;حي لعزيب;0539805436;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02440;TORRES;الطوريس;DOUAR TORRES COMMUNE BNI BOUFRAH;دوار الطوريس;0539843149;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02441;AIT TAYEB;ايت الطيب;AIT TAYEB COMMUNE BNI BOUFRAH;ايت الطيب جماعة بني بوفراح;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02442;AGNI;اكني;DOUAR AGNI COMMUNE BNI BOUFRAH;دوار اكني جماعة بني بوفراح;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02443;AL JAHED;الجاحظ;rue 16 SIDI MOUMEN elkadim;زنقة 16 سيدي مومن القديم;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_02444;SENADA;اسنادة;DOUAR SENADA COMMUNE SENADA;دوار اسنادة جماعة اسنادة;039843148;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02445;EL MAARRY;المعري;CITE ESSMARA ain sebaa;حي السمارة عين السبع;0522618862;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_02446;ICHATOUANEN;اشتوانن;DOUAR ICHATOUANEN CoMMUNE SENADA;دوار اشتوانن جماعة اسنادة;0539843147;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02447;BNI CHBOUN;بني اشبون;DOUAR BNI CHBOUN COMMUNE BNI GMIL MAKSOULINE;دواربني اشبون جماعة بني جميل مكصولين;0539843164;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02448;AL IMAM AL JAZOULI;الإمام الجزولي;HAY DOHA 1 AIN SEBAA;حي الضحى 1 عين السبع;0673253484;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_02449;GALLATE;كلت;DOUAR GALLATE COMMUNE BNI GMIL MAKSOLINE;دوار كلت جماعة بني جميل المكصولين;0539843131;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02450;BENI GMIL;بني جميل;DOUAR BNI GMIL COMMUNE BNI GMIL;دوار بني جميل جماعة بني جميل;0539843104;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02451;IACHIREN;اعشيرن;DOUAR IACHIREN COMMUNE BNI GMIL;دوار اعشيرن;0676040803;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02452;IMACHHOUDEN;امشحودن;DOUAR IMACHHOUDEN COMMUNE BNI GMIL;دوار امشحودن;0660143777;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02453;CHAKRANE;شقران;DOUAR CHAKRANE COMMUNE CHAKRANE;دوار شقران جماعة شقران;0660126087;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02454;TAFSASTE;نفساست;DOUAR TAFSASTE COMMUNE CHAKRANE;دوارنفساست جماعة شقران;0660143811;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02455;ASSAMAR HAUT;اسمار الأعلى;DOUAR ASSAMAR HAUT COMMUNE CHAKRANE;دوارسمار جماعة شقران;06606223;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02456;ARBIAE TAOURIRT;اربعاء تاوريرت;DOUAR TAOURIRT COMMUNE ARBAA TAOURIRT;دوار تاوريرت جماعة اربعاء تاوريرت;039843095;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02457;BAYENTI;بينتي;DOUAR BEINTI COMMUNE ARBAA TAOURIRT;دواربينتي جماعة اربعاء تاوريرت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02458;OUAADIA;وعضية;DOUAR OUAADIA COMMUNE ARBAA TAOURIRT;دوار وعضية جماعة اربعاء تاوريرت;0539843161;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02459;ISSOUFYENE;اصوفيين;DOUAR ISSOUFIANE COMMUNE TIFAROUINE;دوار اصوفيين جماعة تفروين;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02460;AIT TAA;ايت طاعة;DOUAR AIT TAA COMMUNE TIFAROUINE;دوار ايت طاعة جماعة تفروين;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02461;IRYANEN;اريانن;DOUAR IRYANEN COMMUNE TIFAROUINE;دوار اريانن جماعة تفروين;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02462;AMNOUD;امنود;DOUAR AMNOUD COMMUNE NEKKOUR;دوار امنود جماعة النكور;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02463;BNI BOUKHLAF;بني بوخلف;DOUAR BNI BOUKHLAF COMMUNE NEKKOUR;دوار بني بوخلف جماعة النكور;0668475623;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02464;s/s TAZOURAKHT;م.م تازوراخت;DOUAR TAZOURAKHT COMMUNE NEKKOUR;دوار تازوراخت جماعة النكور;0660126362;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02465;TAZOURAKHT HAUT;تزوراخت العليا;DOUAR TAZOURAKHT HAUT COMMUNE NEKKOUR;دوار تزوراخت العليا جماعة النكور;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02466;BNI ABDELLAH;مجموعة مدارس بني عبد الله;DOUAR BNI ABDELLAH COMMUNE BNI ABDELLAH;دوار بني عبد الله جماعة بني عبد الله;0660143804;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02467;BOUJNANE;بوجنان;DOUAR BOUJNANE COMMUNE BNI ABDELLAH;دوار بوجنان جماعة بني عبد الله;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02468;AL ABOUAB;الأبواب;DOUAR AL ABOUAB COMMUNE BNI ABDELLAH;دوار الأبواب جماعة بني عبد الله;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02469;BOUSSALAH;بوصالح;DOUAR BOUSSALAH COMMUNE BNI ABDELLAH;دواربوصالح جماعة بني عبد الله;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02470;ZAOUIA;الزاوية;DOUAR ZAOUIA COMMUNE ZAOUIT SIDI ABDELKADER;دوار الزاوية جماعة زاوية سيدي عبد القادر;0539843112;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02471;AGHZAR AISSA;اغزار عيسى;DOUAR AGHZAR AISSA COMMUNE ZAOUIT SIDI ABDELKADER;دوار اغزار عيسى جماعة زاوية سيدي عبد القادر;0539843125;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02472;TAMCHAT;تمشطت;DOUAR TAMCHAT COMMUNE ZAOUIT SIDI ABDELKADER;دوار تمشطت جماعة زاوية سيدي عبد القادر;0539843113;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02473;BNI HADIFA;بني حديفة;ROUTE PRINCIPALE N9 COMMUNE BNI HADIFA;الطريق الرئيسة رقم 9 جماعة بني حديفة;0539810242;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02474;TAMARKALTE;تمركالت;DOUAR TAMARKALATE COMMUNE BNI HADIFA;دوارتمركالت جماعة بني حديفة;0660143795;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02475;IHAROUNEN 1;اهارونن 1;DOUAR IHAROUNEN COMMUNE BNI HADIFA;دواراهارونن 1 جماعة بني حديفة;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02476;AJDIR;اجدير;cpmmune urbaine d ajdir;الجماعة الحضرية لأجدير;0539843128;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02477;AIT HICHAM;ايت هشام;DOUAR AIT HICHAM COMMUNE AIT YOUSSEF OU ALI;دوار ايت هشام جماعة ايت يوسف وعلي;039843127;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02478;AJDIR MIXTE;اجدير المختلطة;Quartier Douali Ajdir;حي الدوالي بلدية أجدير;0539802775;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02479;SOUANI;السواني;DOUAR SOUANI COMMUNE AIT YOUSSEF OU ALI;دوار السواني جماعة ايت يوسف وعلي;0539843110;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02480;SIDI BOUAFIF;سيدي بوعفيف;DOUAR SIDI BOUAFIF COMMUNE AIT YOUSSEF OU ALI;دوار سيدي بوعفيف جماعة ايت يوسف وعلي;0660119948;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02481;TAMASSINT I;تمسينت1;DOUAR TAMASSINT COMMUNE IMRABTEN;دوار تمسينت جماعة امرابطن;0539819107;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02482;TAMASSINT II;تماسينت2;DOUAR TAMASSINT COMMUNE IMRABTEN;دوار تماسينت جماعة امرابطن;039819108;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02483;AIT ALKADI;ايت القاضي;DOUAR AIT ALKADI COMMUNE IMRABTEN;دوار ايت القاضي جماعة امرابطن;0539843152;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02484;IMRABTEN;امرابطن;DOUAR IMRABTEN COMMUNE LOUTA;دوار امرابطن جماعة لوطا;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02485;IAKIYNE;اعكيين;DOUAR IAKIYNE COMMUNE LOUTA;دوار اعكيين جماعة لوطا;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02486;IZAMMOUREN;ازمورن;DOUAR IZAMMOUREN COMMUNE IZAMMOUREN;دوالر ازمورن جماعة ازمورن;0539843415;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02487;ROUADI I;الرواضي I;DOUAR ROUADI COMMUNE ROUADI;دوارالرواضي جماعة الرواضي;039809472;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02488;BOUGHAMBOU;بوغمبو;DOUAR BOUGHAMBOU COMMUNE ROUADI;دواربوغمبو جماعة الرواضي;0539843126;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02489;ROUADI II;الرواضي 2;DOUAR ROUADI COMMUNE ROUADI;دوار الرواضي جماعة الرواضي;0539809477;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02490;ASKRAM;اسكرام;DOUAR ASKRAM COMMUNE ROUADI;دواراسكرام جماعة الرواضي;0539843135;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02491;AIT KAMRA;ايت قمرة;DOUAR AIT KAMRA COMMUNE AIT KAMRA;دوار ايت قمرة جماعة ايت قمرة;0539843098;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02492;IZAFZAFEN;ازفزافن;DOUAR IZAFZAFEN COMMUNE AIT KAMRA;دوار ازفزافن جماعة ايت قمرة;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02493;TAZAGHINE;تزغين;DOUAR TAZAGHINE COMMUNE AIT KAMRA;دوار تزغين جماعة ايت قمرة;0539843122;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02494;OULED AHMED;اولاد احمد;DOUAR OULED AHMED COMMUNE SIDI BOUZINEB;دوار اولاد احمد جماعة سيدي بوزينب;0539843204;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02495;TAZROUT;تزروت;DOUAR TAZROUT COMMUNE SIDI BOUZINEB;دوار تزروت جماعة سيدي بوزينب;0539843203;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02496;BNI AMMART;بني عمارت;BNI AMMART COMMUNE BNI AMMART;بني عمارت جماعة بني عمارت;0539843395;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02497;AGHIL AHMED;اغيل احمد;DOUAR AGHIL AHMED COMMUNE BNI AMMART;دوار اغيل احمد جماعة بني عمارت;0666322137;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02498;ISKIMEN;اسقيمن;DOUAR ISKIMEN COMMUNE BNI AMMART;دوار اسقيمن جماعة بني عمارت;0660126366;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02499;ASSAMAR;اسمار;DOUAR ASSAMAR COMMUNE BNI AMMART;دوار اسمار جماعة بني عمارت;0660126367;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02500;DALIA;دالية;DOUAR DALIA COMMUNE BNI AMMART;دواردالية جماعة بني عمارت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire

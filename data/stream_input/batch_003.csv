@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_01001;AHL LAHRIMA;اهل لحريمة;DOUAR AHL LAHRIMA COMMUNE SIDI MOHAMED DALIL;دوار اهل لحريمة;0673087807;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01002;BOUAANGA;بوعنكة;DOUAR BOUAANGA COMMUNE SIDI MHAMED DALIL;دوار بوعنكة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01003;SAIDATE;السعيدات;DOUAR SAIDATE COMMUNE SAIDATE;دوار السعيدات;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01004;LAGHSASLA;لغساسلة;DOUAR LAGHSASLA COMMUNE SAIDATE;جماعة السعيدات دوار لغساسلة;0673087813;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01005;OUARMES;وارمس;DOUAR OUARMES COMMUNE SAIDATE1610309;دوار وارمس;073087811;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01006;ATTARMIDI;الترميدي;DOUAR LAKHRIRBA COMMUNE SAIDATE;دوار لخريريبة;0673087819;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01007;TAGADIRT;تكديرت;MUNICIPALITE IMINTANOUT;بلدية امينتانوت;0667845904;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01008;JDIDA;اجديدة;DOUAR JDIDA COMMUNE NFIFA;دوار اجديدة انفيفة;0673087821;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01009;HSAINE;احصاين;DOUAR ARATAL COMMUNE NFIFA;دوار ارطال جماعة انفيفة;0673087823;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01010;IMINE LAAINE;امين العين;DOUAR IMINE LAAINE COMMUNE OUAD L'BOUR;دوار امين العين;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01011;TIBET;تبت;DOUAR TIBET COMMUNE OUAD L BOUR;دوار تبت جماعة واد البور قيادة انفيفة امنتانوث;0673088241;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01012;IMIZEN;اميزن;DOUAR IMIZEN;دوار اميزن;0673088242;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01013;TALMEST;تالمست;DOUAR TALMEST COMMUNE OUAD L BOUR;دوار تالمست;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01014;IMINE IGHEZ;امين آغز;DOUAR IMINE IGHEZ COMMUNE OUAD L'BOUR;دوار امين آغز;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01015;TAMAROUT;تماروت;DOUAR TAMAROUT COMMUNE IROHALEN;دوار تماروت;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01016;ROUHALA;روهالة;DOUAR ROUHALA COMMUNE IROHALEN;دوار روهالة;0673088249;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01017;AMEZNASSE;امزناس;DOUAR AMEZNASSEN COMMUNE IROHALEN;دوار امزناس;0654828996;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01018;AIT BKHAIR;أيت بخاير;DOUAR AKHFERGA COMMUNE AFALLAISSEN;دوار أيت بخاير;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01019;BOUIZGHRANE;بويزغران;DOUAR BOUIZGHRANE COMMUNE AFALLA-ISSEN;دوار بويزغران;-0673088281-;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01020;TISGHITE;تسغيت;DOUAR IGRED COMMUNE AFALLAISSEN;دوار تسغيت;0673088298;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01021;AIT ALLA;أيت علا;DOUAR AIT ALLA COMMUNE AFALLAISSEN;دوار أيت علا;0673088303;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01022;TIMEZGADIOUINE;تمزكدوين;DOUAR TIMEZGADIOUINE COMMUNE TIMEZGADIOUINE;دوار تمزكدوين;073-08-83-07;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01023;AIT OUAARAB;أيت واعراب;DOUAR AIT OUAARAB COMMUNE TIMEZGADIOUINE;دوار أيت واعراب;0673088316;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01024;AIT KHATTAB;ايت خطاب;DOUAR AIT KHATTAB COMMUNE TIMEZGADIOUINE;دوار ايت خطاب جماعة تمزكدوين قيادة دمسيرة;0673088315;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01025;IRGHI;إرغي;DOUAR IRGHI COMMUNE TIMEZGADIOUINE;دوار إرغي;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01026;AIT CHAAIB;ايت شعيب;DOUAR AMSLANE COMMUNE TIMEZGADIOUINE;دوار امسلان جماعة تمزكدوين;073088313;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01027;IMLALEN;إملالن;DOUAR IMLALEN COMMUNE TIMEZGADIOUINE;دوار إملالن;0673088341;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01028;BOULAAOUANE;بولعوان;DOUAR BOULAAOUANE COMMUNE SIDI GHANEM;دوار بولعوان;0673088345;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01029;TOUZOMTANE;تزومطان;DOUAR TOUZAMTANE COMMUNE SIDI GHANEM;دوار تزومطان;0673088352;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01030;AIT LAHCEN;ايت لحسن;DOUAR AIT LAHCEN COMMUNE SIDI GHANEM;دوار ايت لحسن;0673088349;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01031;IMASSINE;اماسين;DOUAR IMASSINE COMMUNE SIDI GHANEM;دوار اماسين;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01032;AIT HADDOU YOUSSEF;ايت حدو يوسف;DOUAR AHADDOU YOUSSEF COMMUNE AIT HADDOU YOUSSEF;دوار ايت حدو يوسف;0673088357;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01033;TASSA;تاسا;DOUAR TASSA COMMUNE AIT HADDOU YOUSSEF;دوار تاسا;- -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01034;ASSIF LAHLOU;أسيف لحلو;DOUAR ASSIF LAHLOU COMMUNE AIT HADDOU YOUSSEF;دوار أسيف لحلو;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01035;ZAOUIAT ITIKI;زاوية اتيقي;DOUAR ZAOUIAT ITIKI COMMUNE AIT HADDOU YOUSSEF;دوار زاوية اتيقي;0673088359;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01036;AIT MOUSSA;أيت موسى;DOUAR AIT MOUSSA COMMUNE LALLA AAZIZA;دوار أيت موسى;0673088364;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01037;TAMZGOURTE;تمزكورت;DOUAR TAMZGOURT COMMUNE LALLA AAZIZA;دوار تمزكورت;0673088372;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01038;AIT MHANED;ايت محند;DOUAR AIT MHANED COMMUNE LALLA AAZIZA;دوار ايت محند للا عزيزة;0673088371;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01039;ANZAMER;أنزمر;DOUAR ANZAMER COMMUNE AMDLANE;دوار أنزمر;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01040;TAGNGUEMTE;تكنكمت;DOUAR TAGNGUEMTE COM AMDLANE;دوار تكنكمت;0673088392;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01041;TIKHRIBINE;تخربين;DOUAR TIKHRIBINE COMMUNE RAHHALA;دوار تخربين;0673088396;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01042;BOUHMISSA;بوحميسة;DOUAR BOUHMISSA COMMUNE RAHHALA;دوار بوحميسة;073 088 397;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01043;TIRKHAT;ترخات;DOUAR TIRKHAT COMMUNE RAHHALA;دوار ترخات;0673088401;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01044;BOUABOUT;بوابوض;DOUAR BOUABOUT COMMUNE BOUABOUT;دوار بوابوض;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01045;ADDAR-BOUABOUT;أدار-بوابوض;DOUAR ADDAR COMMUNE BOUABOUT;دوار أدار-بوابوض;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01046;TAGMMOUT;تكموت;DOUAR TAGMMOUT COMMUNE BOUABOUT;دوار تكموت;0673088407;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01047;TINELLEFT;تنلفت;DOUAR TINELLEFT COMMUNE BOUABOUT;دوار تنلفت;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01048;ANZIG;انزيك;DOUAR ANZIG COMMUNE BOUABOUT;دوار انزيك;0654829009;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01049;AFETTAS;أفتاس;DOUAR AFETTAS COMMUNE BOUABOUT;دوار أفتاس;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01050;ALATAS;ألتاس;DOUAR ALATAS COMMUNE TIMLILT;دوار ألتاس;0673088428;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01051;ADDHER;الظهر;DOUAR ADDHER COMMUNE KOUZEMT;دوار الظهر;0673088419;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01052;TAZEDRA;تزدرة;DOUAR TAZEDRA COMMUNE TIMLILT;دوار تزدرة;0673088429;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01053;AMKEDRANE;أمكضران;DOUAR AMKEDRANE COMMUNE TIMLILT;دوار أمكضران;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01054;TAOURA;تاورة;DOUAR TAOURA COMMUNE ICHAMRAREN;دوار تاورة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01055;TISKERT;تسكرت;DOUAR TISKERT COMMUNE ICHAMRAREN;دوار تسكرت;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01056;TLAT ICHAMRAREN;ثلاث اشمرارن;DOUAR TLAT ICHAMRAREN COMMUNE ICHAMRAREN;دوار ثلاث اشمرار;-0673088436;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01057;RBAT;الرباط;DOUAR RBAT IDA OUMRZOUG COMMUNE ICHAMRAREN;دوار رباط إدا ومرزوك;0673088437;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01058;SIDI ABDELMOUMEN;سيدي عبد المومن;CENTRE COMMUNE SIDI ABDELMOUMEN;مركز جماعة سيدي عبد المومن;0673088442;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01059;ZAHRA BENT AMMAR;زهرة بنت عمر;DOUAR ZAHRA BENT AMMAR COMMUNE SIDI ABDELMOUMEN;دوار زهرة بنت عمر;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01060;IGUI OUSSILILe;إكي وسوليل;DOUAR IGUI OUSSOULINESIDI ABDELMOUMEN;دوار إكي وسولين;0654829002;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01061;AIT SMAIL;أيت اسماعيل;DOUAR AIT SMAIL COMMUNE SIDI ABDELMOUMEN;دوار أيت اسماعيل;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01062;TARSELT;تارسلت;DOUAR TARSELT COMMUNE SIDI ABDELMOUMEN;دوار تارسلت;- -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01063;TAOULOUKOULT;تولوكولت;CENTRE TAOULOUKOULT COMMUNE TAOULOUKOULT;مركز جماعة تولوكولت;0673088447-;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01064;BOUAMSA;بوامسا;DOUAR BOUAMSA COMMUNE TAOULOUKOULT;دوار بوامسا;0673090053;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01065;AGNI;أكني;DOUAR AGNI COMMUNE TAOULOUKOULT;دوار أكني;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01066;AGNI AHNDIR;أكني أحندير;DOUAR AGNI AHNDIR COMMUNE TAOULOUKOULT;دوار أكني أحندير;073088451;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01067;GMASSA;كماسة;DOUAR GMASSA COMMUNE GMASSA;دوار كماسة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01068;AIT ABEDELLAH;ايت عبد الله;DOUAR AIT ABEDELLAH COMMUNE GUEMASSA;دوار ايت عبد الله;0673088461;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01069;DAR AHMED SALEM;أحمد سالم;DOUAR DAR AHMED SALEM COMMUNE GUEMASSA;دوار احمد سالم جماعة كماسة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01070;TAOUILOULT;تاويلولت;DOUAR TAOULOULT COMMUNE GMASSA;دوار تاويلولت;0000000000;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01071;TALAMENZOU;تلامنزو;DOUAR TALAMENZOU COMMUNE GMASSA;دوار تلامنزو;073088456;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01072;LAMREMDA;لمرمضة;DOUAR LAMREMDA COMMUNE GMASSA;دوار لمرمضة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01073;AL MOUAHHIDINE;الموحدين;CENTRE COMMUNE MAJJAT;مركز جماعة مجاط;0673088463;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01074;LAHRARCHA;لحرارشة;DOUAR LAHRARCHA COMMUNE MAJJAT;دوار لحرارشة;0673088476;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01075;BEN DOUKKALI;بن الدكالي;DOUAR BEN DOUKKALI COMMUNE MAJJAT;دوار بن الدكالي;0673088474;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01076;LARAOUIYNE;لارويين;DOUAR LARAOUIYNE COMMUNE MAJJAT;دوار لارويين;073088464;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01077;FILALA;فيلالة;DOUAR FILALA COMMUNE MAJJAT;دوار فيلالة;0654828995;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01078;ZKARA LIBL;زكارة ليبل;DOUAR ZKARA LIBL COMMUNE MAJJAT;دوار زكارة ليبل;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01079;LAMAAISRA;لمعيصرة;DOUAR LAMAAISRA COMMUNE MAJJAT;دوار لمعيصرة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01080;DOUIRANE;ادويران;CENTRE DOUIRANE COM DOUIRANE;بوزضوض ادويران;073088477;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01081;AGADIR OUMNSOUR;أكدير أومنصور;DOUAR AGADIR OUMNSOUR COMMUNE DOUIRANE;دوار أكدير أومنصور;0673088526;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01082;ZNADA;ازنادة;DOUAR ZNADA COMMUNE DOUIRANE;دوار ازنادة جماعة ادويران;073088479;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01083;LAMHEDJAT;لمحدجات;DOUAR LAMHEDJAT COMMUNE DOUIRANE;دوار لمحدجات;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01084;IDDAZEN;إدازن;DOUAR IDDAZEN COMMUNE DOUIRANE;دوار إدازن;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01085;KOUZEMT;كوزمت;DOUAR KOUZEMT COMMUNE KOUZEMT;دوار كوزمت;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01086;L BORJ;البرج;DOUAR LBORJ COMMUNE ZAOUIA ANNAHLIA;دوار البرج;0673088532;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01087;AGDAL;أكدال;DOUAR AGDAL COMMUNE ZAOUIA ANNAHLIA;دوار أكدال;0673088559;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01088;IGHZER IZGHAREN;اغزر ازكارن;DOUAR IGHZER IZGHAREN COMMUNE mzouda;دوار اغزر ازكارن;0673088552;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01089;ZAOUIA NAHLIA;الزاوية النحلية;DOUAR ZAOUIA ANNAHLIA COMMUNE mzoda;دوار الزاوية النحلية;à -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01090;SEBT MZOUDA;سبت امزوضة;centre SEBT MZOUDA COMMUNE MZOUDA;مركز سبت امزوضة;0673088561;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01091;BOUZOUGA;بوزوكة;DOUAR BOUZOUGA COMMUNE MZOUDA;دوار بوزوكة;0673088565;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01092;ANDOURAR;أندورار;DOUAR ANDOURAR COMMUNE M ZOUDA;دوار أندورار;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01093;ZAOUIAT AFENSA;زاوية أفنسا;DOUAR ZAOUIAT AFENSA COMMUNE M ZOUDA;دوار زاوية أفنسا;- -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01094;ALHAMRI;الحمري;DOUAR ALHAMRI COMMUNE M'ZOUDA;دوار الحمري;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01095;AIT HSAINE;ايت احساين;DOUAR AIT HSAINE COMMUNE M ZOUDA;دوار ايت احساين;0673088564;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01096;ASSIF EL MAL;أسيف المال;DOUAR ASSIF EL MAL COMMUNE ASSIF EL MAL;دوار أسيف المال;0673088571;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01097;IMINE OUASSIF;إمين واسيف;DOUAR IMINE OUASSIF COMMUNE ASSIF EL MAL;دوار إمين واسيف جماعة أسيف المال;0673088576;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01098;DAR AKIMAKH;دار أكيماخ;DOUAR DAR AKIMAKH COMMUNE ASSIF EL MAL;دوار دار أكيماخ;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01099;ADASSIL;أداسيل;DOUAR ADASSIL COMMUNE ADASSIL;دوار أداسيل جماعة اداسيل دائرة مجاط;0673088578;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01100;TIGMMAT;تكماط;DOUAR TIGMMAT COMMUNE IMINDOUNIT;دوار تكماط;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01101;TANAMERT;تنامرت;DOUAR TANAMERT COMMUNE IMINDOUNIT;دوار تنامرت;0673088603;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01102;TIZGUI;تزكي;DOUAR TIZGUI COMMUNE IMINDOUNIT;دوار تزكي;0673088598;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01103;TAOUNGHASTE;تونغاست;DOUAR TAOUNGHASTE COMMUNE IMINDOUNIT;دوار تونغاست;073-08-85-87;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01104;IGHERMANE;إغرمان;DOUAR IGHERMANE COMMUNE ADASSIL;دوار إغرمان;073088583;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01105;ASSAIS;أسايس;DOUAR ASSAIS COMMUNE ADASSIL;دوار أسايس;0673088584;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01106;AL BOUSSAIRI;البوصيري;CITE AL QODS MUNICIPALITE CHICHAOUA;حي القدس بلدية شيشاوة;- - -;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01107;AZZAHRAE;الزهراء;hay EL mohammadi MUNICIPALITE CHICHAOUA;الحي المحمدي بلدية شيشاوة;0673086911;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01108;BEL MOKADDAM;بلمقدم;ZAOUIAT BELMKADDAM, MUNICIPALITE CHICHAOUA;زاوية بلمقدم، بلدية شيشاوة;073086909;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01109;AHMED BOUKMAKHE;احمد بوكماخ;CITE AL FARAH MUNICIPALITE CHICHAOUA;حي الفرح بلدية شيشاوة;0654828045;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01110;AGADIR ELGHACHI2;أكادير الغاشي 2;DOUAR AGADIR ELGHACHI COMMUNE ICHAMRAREN;دوار أكادير الغاشي 2;0673088439;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01111;ANNOUBOUGHE;النبوغ;DOUAR IRIQ OULOUI COMMUNE ZAOUIA ANNAHLIA;دوار إريق العلوي;0673088554;Chichaoua;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01112;HASSAN ES SAGHIR;حسن الصغير;CENTRE AIT OURIR MUNICIPALITE AIT OURIR;مركز ايت اورير;0661902504;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01113;IGOUDAR;ايكودار;QUARTIER IGOUDAR MUNICIPALITE AIT OURIR;حي ايكودار بلدية ايت اورير;061-90-25-06;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01114;ER RIAD;الرياض;RIAD MUNICIPALITE AIT OURIR;الرياض ايت اورير;061-90-25-09;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01115;ECHAHID MOHAMED ZERKTOUNI;الشهيد محمد الزرقطوني;QUARTIER MOUAZAREN MUNICIPALITE AIT OURIR;حي اموزارن بلدية ايت اورير;0661908407;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01116;MARIA eL KEBTIA;مارية القبطية;CITE AMADEL COMMUNE AMIZMIZ;حي امدل جماعة امزميز;0661-48-85-82;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01117;IBNOU AL OUNNANE;ابن الونان;BOULEVARD MOHAMED V ASSGOUN COMMUNE AMIZMIZ;شارع محمد الخامس جماعة امزميز;061-48-85-90;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01118;AL ATLASS;الاطلس;CENTRE AMEZMIZ COMMUNE AMIZMIZ;مركز امزميز جماعة امزميز;0661488589;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01119;AL MASSIRA AL KHADRA;المسيرة الخضراء;CENTRE TAHANAOUT COMMUNE TAHANAOUT;مركز تحناوت جماعة تحناوت;0661488851;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01120;IBNOU HABOUS;ابن حبوس;CENTRE TAHANAOUT COMMUNE TAHANAOUT;مركز تحناوت جماعة تحناوت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01121;MOULAY BRAHIM;مولاي ابراهيم;CENTRE MY BRAHIM COMMUNE MY BRAHIM;مركز مولاي ابراهيم;0661488918;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01122;ABDEL AZIZ BEN IDRISS;عبد العزيز بن ادريس;DOUAR TAKATARTE COMMUNE OURIKA;دوار تكترت جماعة اوريكة;0661488823;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01123;MOUATAMID IBNOU AABAD;المعتمد ابن عباد;CENTRE GHMAT COMMUNE GHMAT;مركز غمات جماعة اغمات;0661246709;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01124;SIDI DAOUD;سيدي داود;DOUAR SIDI DAOUD AIT OURIR EL HOUZ;دوار ايت سيدي داود ايت اورير الحوز;0661 90 25 08;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01125;ECHAABA;الشعبة;DOUAR SIDI ABDELGHANI COMMUNE AIT SIDI DAOUD;دوار سيدي عبد الغني جماعة ايت سيدي داود;0661902529;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01126;BELAATTAR;بلعطار;DOUAR BELATAR COMMUNE AIT SIDI DAOUD;دوار بلعطارجماعة ايت سيدي داود;0661903349;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01127;AIT TIMELLI;ايت تملي;DOUAR LAGHOUIBA COMMUE AIT SIDI DAOUD;دوار الغويبة جماعة ايت سيدي داود;0661903366;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01128;AIT FASKA;ايت فاسكا;DOUAR TALTYA COMMUNE AIT FASKA;دوار ايت الثلثيا جماعة ايت فاسكا;0666665446;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01129;AIT MOULAY ALI;ابت مولاي علي;DOUAR AIT MY ALI COMMUNE AIT FASKA;دوار ايت مولاي علي جماعة ايت فاسكا;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01130;AGADIR N AIT LAHCEN;اكادير نايت لحسن;DOUAR AGADIR N AIT LAHCEN COMMUNE AIT FASKA;دوار اكادير نايت لحسن جماعة ايت فاسكا;061901685;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01131;EL MAAMAL;المعمل;S.N.C.E.COMMUNE AIT FASKA;معمل القادوس جماعة ايت فاسكا;0661-90-33-62;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01132;TIKOUTAR;تكوتار;DOUAR TIKOUTAR COMMUNE AIT FASKA;دوار تكوتار جماعة ايت فاسكا;0661-90-33-05;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01133;TIGHDOUINE;تغدوين;DOUAR LARBAA COMMUNE TIGHEDOUINE;دوار لربعاء جماعة تغدوين;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01134;TASSOURTE 1;تصورت 1;DOUAR TASSOURT COMMUNE TIGHEDOUINE;دوار تصورت جماعة تغدوين;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01135;TALAT AST;تلتست;DOUAR TALATAST COMMUNE TIGHEDOUINE;دوار تلتست جماعة تغدوين;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01136;TOULOUZINE;تلزين;DOUAR TOULOUZIN COMMUNE TIGHEDOUINE;دوار نلزين جماعة تغدوين;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01137;AIT ANZAL AL JABAL;انزال الجبل;DOUAR IGOUDMANE COMMUNE TIGHEDOUINE;دوار اكدمن جماعة تغدوين;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01138;AIT AACHA;ايت عشا;DOUAR AIT AACHA COMMUNE TIGHEDOUINE;دوار ايت عشا جماعة تغدوين;0661904069;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01139;AIT OUAKSTITE;ايت واقستيت;DOUAR TAMAROOUTE COMMUNE TIGHEDOUINE;دوار تمرووت مشيخة ايت واقستيت جماعة تغدوين;061904070;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01140;ANSA;انسا;DOUAR ANSA EZATE COMMUNE TIGHEDOUINE;دوار انسا جماعة تغدوين;0661902339;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01141;TIDILI;تيديلي;DOUAR TIDILI COMMUNE TIDILI MESFIOUA;دوار تيديلي جماعة تيديلي مسفيوة;0661244092;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01142;MACHTOUN;مشطون;DOUAR MACHTOUN COMMUNE TIDILI MESFIOUA;دوار مشطون جماعة تيديلي مسفيوة;0661244725-;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01143;TIKHRIBINE;تخربين;DOUAR TOUKHRIBINE COMMUNE TIDILI MESFIOUA;دوار تخربين جماعة تيديلي مسفيوة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01144;TALBANINE;تالبنين;DOUAR TALBANINE COMMUNE TIDILI MESFIOUA;دوار تالبنين جماعة تيديلي مسفيوة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01145;TAGHENBOUCHTE;تغنبوشت;DOUAR TAGHANBOUCHTE COMMUNE TIDILI MESFIOUA;دوار تغنبوشت جماعة تيديلي مسفيوة;0661244283;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01146;TARIKHTE;تريخت;DOUAR TARIKHTE COMMUNE TIDILI MESFIOUA;دوار تريخت جماعة تيديلي مسفيوة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01147;TIZI TAHTANIA;تيزي التحتانية;DOUAR TIZI TAHTANIA COMMUNE TIDILI MESFIOUA;دوار تيزي التحتانية جماعة تدلي مسفيوة;0661244908;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01148;SIDI GHIAT;سيدي غيات;DOUAR TIDIST COMMUNE SIDI ABDELLAH GHIAT;دوار تديست جماعة سيدي عبدالله غيات;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01149;SRAIRI;السرايري;DOUAR SRAIRI COMMUNE SIDI ABDELLAH GHIAT;دوار السرايري جماعة سيدي عبدالله غيات;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01150;AIT BOUNNITE;ايت بوالنيت;DOUAR AIT BOUNNITE COMMUNE SIDI ABDELLAH GHIAT;دوار ايت بوالنيت جماعة سيدي عبدالله غيات;061245385;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01151;ERRHA;الرحى;DOUAR ERRHA COMMUNE SIDI ABDELLAH GHIAT;دوار الرحى جماعة سيدي عبد الله غيات;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01152;ELWALJA;الولجة;COOPERATIVE BAB ERRABH COMMUNE SIDI ABDELLAH GHIAT;الولجة جماعة سيدي عبدالله غيات;061-24-57-60;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01153;ANNAKOUCHE;الناقوش;DOUAR BOULMASSAFATE COMMUNE SIDI ABDELLAH GHIAT;دوار بوالمسافات جماعة سيدي عبدالله غيات;0610249978;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01154;secteur scolaireTAMAZOUZTE;مجموعة مدارس تمازوزت;ss TAMAZOUZTE COMMUNE TAMAZOUZTE CAIDAT GHMATE;م/م تمازوزت جماعة تمازوزت قيادة سدى غبا ت;061-245-946;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01155;ZETOULA;زطولة;DOUAR ZTOULA COMMUNE TAMAZOUZTE;دوار زطولة جماعة تمازوزت قيادة سيدي غيات;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01156;BOUAOUIDE;بوعويد;DOUAR BOUAAOUID COMMUNE TAMAZOUZTE;دوار بوعويد جماعة تمازوزت;0661-48-86-03;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01157;LAAOUINA;لعوينة;DOUAR LAAOUINA COMMUNE TAMAZOUZTE;دوار لعوينة جماعة تمازوزت;061-488-606;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01158;IGUERFEROUANE;اكرفروان;DOUAR TAMAZAGHARTE COMMUNE IGUERFEROUANE;دوار تمزاغرت جماعة اكرفروان;061237039;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01159;SEBT IGUERFEROUANE;سبت اكرفروان;DOUAR IMARINE COMMUNE IGUERFEROUANE;دوار امارين جماعة اكرفروان;06488629;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01160;TAMAKOUSTE;تمكوست;DOUAR TAMAKOUSTE COMMUNE IGUERFEROUANE;دوار تمكوست جماعة اكرفروان;0661249045;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01161;AIT AABD;ايت عابد;DOUAR AIT AABED ASLOUM COMMUNE IGUERFEROUANE;دوار ايت عابد اسلوم جماعة اكرفروان;0661488627;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01162;IGROUKA;اكروكا;DOUAR IGROUKA COMMUNE IGUERFEROUANE;دوار اكروكا جماعة اكرفروان;0661248779;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01163;AIT KADDOUR;ايت قدور;DOUAR AIT KADOUR COMMUNE GHMATE;دوار ايت قدور جماعة اغمات;;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01164;TALAT N'SAL;ثلاث نسال;DOUAR TALAT N'SAL COMMUNE GHMATE;دوار ثلاث نسال جماعة اغمات;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01165;AIT BEL HAJ;ايت بلحاج;DOUAR AIT BEL HAJ COMMUNE GHMATE;دوار ايت بلحاج جماعة اغمات;0661243597;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01166;LABRIZA;البريزة;DOUAR IBA LABRIZA COMMUNE GHMATE;دوار ابا البريزة جماعة اغمات;0661245841;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01167;BOUHADDOU;بوحدو;DOUAR BOUHADDOU COMMUNE GHMATE;دوار بوحدو جماعة اغمات;061-243-591;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01168;secteur scolaire SED MOULAY YOUSSEF;مجموعة مدارسسد مولاي يوسف;DOUAR AIT AADEL COMMUNE AIT AADEL;دوار ايت عادل جماعة ايت عادل;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01169;TARASTE;تراست;DOUAR TARASTE COMMUNE AIT AADEL;دوار تراست جماعة ايت عادل;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01170;HAY MASSIRA;حي المسيرة;BOUIZAKARNE CENTRE;بويزكارن المركز;0661466377;Guelmim;Guelmim - Es - smara;Primaire
+ETAB_01171;AIT HKIM;ايت احكيم;DOUAR TIGHRATINE COMMUNE AIT HKIM;دوار ايت احكيم جماعة ايت حكيم;0661239788;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01172;IZIZEL;ازيزل;DOUAR IZIZEL COMMUNE AIT HKIM;دوار ازيزل جماعة ايت حكيم;0661239715;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01173;ALMOU;المو;DOUAR AIT LAALAME COMMUNE ABADOU;دوار ايت لعلام جماعة ابادو;0661-23-96-19;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01174;ARBEA GHOUJDAMA;اربعاء غجدامة;DOUAR AIT OUKTAL COMMUNE ABADOU;دوار ايت اكتل جماعة ابادو;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01175;AMASSINE;اماسين;DOUAR AMASSINE COMMUNE ABADOU;دوار اماسين جماعة ابادو;061-23-96-02;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01176;TAZARTE;تازارت;DOUAR TAZARTE COMMUNE TAZART;دوار تازارت جماعة تازارت;0661239489;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01177;TIZAGHTE;تيزغت;DOUAR TIZAGHTE COMMUNE TAZARTE;دوار تيزغت جماعة تازارت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01178;AGHBALOU;اغبالو;AGHBALOU COMMUNE TAZART;اغبالو جماعة تزارت;054758107;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01179;IHRISSANE;اهريصان;DOUAR IHRISSANE COMMUNE TAZART;دوار اهريصان جماعة تزارت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01180;IMARIGHNE;اماريغان;DOUAR AIT DAOUD COMMUNE TAZART;دوار ايت داود جماعة تازارت;0661-23-88-74;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01181;TAMAGUERTE;تمكرت;DOUAR TAGARTE COMMUNE TAMAGUERT;دوار تكارط جماعة تمكرت;0661901989;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01182;AZMIME;ازميم;DOUAR AZMIM COMMUNE TAMAGUERT;دوار ازميم جماعة تمكرت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01183;AGOUJGALE;اكجكال;DOUAR AGOUJGAL COMMUNE TAMAGUERT;دوار اكجكال جماعة تمكرت;061901996;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01184;AIN ERROUMMANE;عين الرمان;DOUAR AIN ERROUMMANE COMMUNE TAMAGUERT;دوار عين الرمان جماعة تمكرت قيادة التوامة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01185;secteur scolaire TOUAMA;مجموعة مدارس التوامة;DOUAR TOUAMA COMMUNE TOUAMA;دوار التوامة جماعة التوامة;0661901689;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01186;SIDI AHMED ETTOUMI;سيدي احمد التومي;TOUAMA COMMUNE TOUAMA;التوامة جماعة التوامة;0661488993;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01187;TIZI;تيزي;DOUAR AIT IZGUAR COMMUNE TOUAMA;دوار تيزي جماعة التوامة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01188;TIMGHAZDANE;تمغزدان;DOUAR TIMGHZDANE COMMUNE TOUAMA;دوار تمغزدان جماعة التوامة;061-488-992;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01189;TADDARTE;تدارت;DOUAR TADARTE COMMUNE ZERKTEN TOUAMA;دوار تدارت جماعة زرقطن;0661488990;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01190;TALNIF;تالنيف;DOUAR TALLNIF COMMUNE ZERKTEN;دوار تالنيف جماعة زرقطن;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01191;IGHI;اغي;DOUAR IGHI COMMUNE ZERKTEN;دوار اغي جماعة زرقطن;061-48-89-81;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01192;TAGHOULASTE;تغولاست;DOUAR TGHOULASTE COMMUNE ZERKTEN;دوار تغولاست جماعة زرقطن;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01193;ZERKTENE;زرقطن;CENTRE ZERKTAN COMMUNE ZERKTAN;مركز رزقطن جماعة زرقطن;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01194;TAFGA;تافكا;DOUAR ABHIR COMMUNE ZERKTEN;دوار ابحير جماعة زرقطن;0661488970;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01195;ISOUAL;اسوال;DOUAR TITOULA COMMUNE ZERKTEN;دوار تيتولا جماعة زرقطن;0661488963;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01196;ASNI;اسني;CENTRE ASNI COMMUNE ASNI;مركز اسني جماعة اسني;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01197;IMLIL;امليل;DOUAR IMLIL COMMUNE ASNI;دوار امليل جماعة اسني;-0661488307;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01198;AMESKAR;امسكر;DOUAR AMESKAR COMMUNE ASNI;دوار امسكر جماعة اسني;0661488223;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01199;OUANSKRA;وانسكرا;DOUAR TACHDIRTE COMMUNE ASNI;دوار واتسكرا جماعة اسني;0654758857;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01200;WAOUISSAFTE;واوسفت;DOUAR WAOUISAFT COMMUNE ASNI;دوار واوسفت جماعة اسني;0661488331;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01201;SIDI FARS;سيدي فارس;DOUAR SIDI FARS COMMUNE ASNI;دوار سيدي فارس جماعة اسني;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01202;IGHIL;اغيل;DOUAR IGHIL COMMUNE IGHIL;دوار اغيل جماعة اغيل;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01203;ASLOUNE;اسلون;DOUAR ASLOUNE COMMUNE IGHIL;دوار اسلون جماعة اغيل;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01204;TANFGHIKHTE;تانفكيغت;DOUAR TANFGHIKHTE COMMUNE IGHIL;دوار تانفكيغت جماعة اغيل;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01205;LAMKIATE;المكيات;DOUAR AGHBAR COMMUNE AGHBAR;دوار اغبار جماعة اغبار;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01206;TANAMERTE;تنامرت;DOUAR TANAMMERTE COMMUNE AGHBAR;دوار تنامرت جماعة اغبار;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01207;IGUE;اك;DOUAR IGUE COMMUNE AGHBAR;دوار اك جماعة اغبار;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01208;AL MANSOUR AL MOUAHIDI;المنصور الموحدي;TALAT YAAQOUB COMMMUNE TALAT N'YAAQOUB;تلاث نيعقوب جماعة تلاث نيعقوب;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01209;IBNOU TOUMERTE;ابن تومرت;DOUAR ISFALENE COMMUNE TALAT N'YAAQOUB;دوار اسفالن جماعة تلاث نيعقوب;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01210;MZOUZITE;امزوزيت;DOUAR MZOUZITE COMMUNE TALAT N'YAAQOUB;دوار امزوزيت جماعة تلاث نيعقوب;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01211;IJOUKAK;اجوكاك;DOUZR EL ASKAR COMMUNE IJOUKAK;دوار اجوكاك جماعة اجوكاك;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01212;IGHIR;اغير;DOUAR IGHIR COMMUNE IJOUKAK;دوار اغير جماعة اجوكاك;0661488469;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01213;TARGA;تاركة;DOUAR TARGA COMMUNE IJOUKAK;دوار تاركة جماعة اجوكاك;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01214;IMAGDAL;امكدال;DOUAR IMAGDAL COMMUNE IMAGDAL;دوار امكدال جماعة امكدال;- 0661488514;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01215;AMESLANE;امسلان;DOUAR AMESLANE COMMUNE IMGDAL;دوار امسلان جماعة امكدال;061-488-513;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01216;TINISKTE;تنيسكت;DOUAR TINISKTE COMMUNE IMGDAL;دوار تنيسكت جماعة امكدال;0661488497;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01217;TAOURIRTE;تاوريرت;DOUAR TAOURIRTE COMMUNE IMGDAL;دوار تاوريرت جماعة امكدال;0661488507;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01218;OUIRGANE;وركان;DOUAR OUIRGAN COMMUNE OUIRGANE;دوار وركان جماعة وركان;0661488540;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01219;TOUROURDE;طرورد;DOUAR TORORD COMMUNE OUIRGANE;دوار طروردجماعة وركان;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01220;DNASSA;دناسة;DOUAR AMGHRAS COMMUNE AMGHRAS;دوار دناسة جماعة امغراس;0661-488-581;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01221;AGHBALOU;اغبالو;DOUAR AGHBALOU COMMUNE AMGHRAS;دوار اغبالو جماعة امعراس;0661488560;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01222;AMEGHRAS;امغراس;DOUAR TIGUENZIOUINE COMMUNE AMIZMIZ;دوار تكنزوين بلدية امزميز;0661488591;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01223;OUAD AKAR;واداكر;DOUAR OUAD AKKAR COMMUNE AMIZMIZ;دوار واداكر جماعة امزميز;061-488-592;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01224;INGHADE;اناغد;DOUAR INGHAD COMMUNE ANOUGAL;دوار اناغد جماعة انكال;0661488593;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01225;ahmed boukmakh;احمد بوكماخ;DOUAR GUETTOU COMMUNE ANOUGAL;دوار كطو جماعة انكال;0661488601;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01226;AZGOUR;ازكور;DOUAR AZGOUR COMMUNE AZGOUR;دوار ازكور جماعة ازكور;0661488602;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01227;LAMDINAT;لمدينات;DOUAR LAMDINAT COMMUNE AZGOUR;دوار لمدينات جماعة ازكور;0661269452;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01228;TOULKINE;تولكين;DOUAR TOULKINE COMMUNE AZGOUR;دوار تولكين جماعة ازكور;0661-246-436;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01229;TIZGUINE;تزكين;DUAR TIZGUINE COMMUNE TIZGUINE;دوار تزكين جماعة تزكين;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01230;LAMHALLATE;لمحلات;DOUAR LAMHALLATE COMMUNE TIZGUINE;دوار لمحلات جماعة تزكين;061248232;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01231;DAR JAMAA;دار الجامع;DOUAR DAR JAMAA COMMUNE DAR JAMAA;دوار دار الجامع جماعة دار الجامع;061-488-636;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01232;AIT SMILE;ايت سميل;DOUAR AIT SMILE COMMUNE DAR JAMAA;دوار ايت سميل جماعة دار الجامع;061488651;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01233;AIT BORDE;ايت بورد;DOUAR AIT BOURD COMMUNE DAR JAMAA;دوار ايت بورد جماعة دار الجامع;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01234;SIDI BEDHAJ;سيدي بدهاج;DOUAR AIT AAMARA AL BOUR COMMUNE SIDI BADHAJ;دوار ايت عمارة البور جماعة سيدي بدهاج;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01235;secteur scolaire OULAD MTAA;مجموعة مدارس اولاد امطاع;DOUAR AIT CHKI COMMUNE OULAD MTAA;دوار اولاد امطاع جماعة اولاد امطاع;0661-488-704;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01236;EL MARJA;المرجة;DOUAR EL MARJA COMMUNE OULAD MTAA;دوار المرجة جماعة اولاد امطاع;0661-48-87-10;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01237;secteur scolaire SED N FIS;مجموعة مدارس سد نفيس;SED N FIS COMMUNE LALLA TAKARKOUST;سد نفيس جماعة للاتكركوست;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01238;AIT AAMARA CENTRALE;ايت عمارة الواد;DOUAR WAOUIZELTE COMMUNE SIDI BADHAJ;دوار واوزليت جماعة سيدي بدهاج;0661488696;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01239;LARJAM;لرجام;DOUAR LARJAM COMMUNE LALLA TAKARKOUST;دوار لرجام جماعة للاتكركوست;061-48-87-12;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01240;OUZGUITA;ازكيطة;DOUAR FRASS COMMUNE OUAZGUITA;دوار فراس جماعة اوزكيطة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01241;AGDOUR KIK;اكدوركيك;DOUAR AGDOUR KIK COMMUNE OUAZGUITA;دوار اكدوركيك جماعة اوزكيطة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01242;TAGADIRT;تكاديرت;DOUAR TAGADIRTE COMMUNE OUAZGUITA;دوار تكاديرت جماعة اوزكيطة;- -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01243;IGHARMANE;اغرمان;DOUAR IGHARMANE COMMUNE STI FADMA;دوار اغرمان جماعة ستي فاضمة;0661488791;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01244;STI FADMA;ستي فاضمة;DOUAR ELAKRI COMMUNE STI FADMA;دوار الكاري جماعة ستي فاضمة;0661488781;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01245;AMLOUGUI;املوكي;DOUAR AMLOUGUI COMMUNE STI FADMA;دوار املوكي جماعة ستي فاضمة;061488771;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01246;ANFLI;انفلي;DOUAR ANFLI COMMUNE STI FADMA;دوار انفلي جماعة ستي فاضمة;0661488773;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01247;YABOURA;يابورة;DOUAR YABOURA COMMUNE STI FADMA;دوار يابورة جماعة ستي فاضمة;0661488802;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01248;IGUER MAOUNE;اكرماون;DOUAR IGUERMAOUNE COMMUNE STI FADMA;دوار اكرماون جماعة ستي فاضمة;0661488772;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01249;OUALMAS;اولماس;DOUAR OUALMAS COMMUNE STI FADMA;دوار اولماس جماعة اوريكة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01250;ANAMER;انامر;DOUAR ANAMER COMMUNE STI FADMA;دوار انامر جماعة ستي فاضمة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01251;AL MOURABITINE;المرابطين;DOUAR TIMSKRINE COMMUNE OURIKA;دوار تمسكرين جماعة اوريكة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01252;SBITI;الصبيطي;DOUAR SBITI COMMUNE OURIKA;دوار الصبيطي جماعة اوريكة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01253;TAFZA;تافزا;DOUAR TAFZA COMMUNE OURIKA;دوار تافزا جماعة اوريكة;061488827;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01254;ASGUINE;اسكين;DOUAR ASGUINE COMMUNE OURIKA;دوار اسكين جماعة اوريكة;0661488819;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01255;LAKHMISS;الخميس;DOUAR LAKHMISSE COMMUNE OURIKA;دوار الخميس جماعة اوريكة;- -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01256;MAOOUTE;ماووت;DOUAR MAOOUTE COMMUNE OURIKA;دوار ماووت جماعة اوريكة;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01257;OUKAIMEDENE;اوكايمدن;DOUAR IGUNANE COMMUNE OUKAIMDEN;دوار اكنان جماعة اوكايمدن;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01258;TIKHFISTE;تيخفست;DOUAR TIKHFIST COMMUNE OUKAIMDEN;دوار تيخفست جماعة اوكايمدن;0661488831;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01259;YOUSSEF IBNOU TACHAFINE;يوسف بن تاشفين;DOUAR TALAT MAGHENE COMMUNE TAHANAOUT;دوار تلاث مرغن جماعة تحناوت;0661-488-857;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01260;HOUMMANE EL FATOUAKI;حمان الفتواكي;DOUAR OULAD RAHOU COMMUNE TAHANAOUT;دوار اولاد رحو جماعة تحناوت;061-488-892;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01261;OUED AD DHAHAB;وادى الدهب;DOUAR TARZINTE COMMUNE TAHANAOUT;دوار ترزينت جماعة تحناوت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01262;AL KHAROUA;الخروع;DOUAR AL KHROUA COMMUNE TAHANAOUT;دوار الخروع جماعة تحناوت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01263;IJIKENE;اجيكن;DOUAR IJIKENE COMMUNE TAHANAOUT;دوار اجيكن جماعة تحناوت;0661-488-850;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01264;TOUGGANA;تكانة;DOUAR TOUGGANA COMMUNE TAHANAOUT;دوار تكانة جماعة تحناوت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01265;KIK;كيك;DOUAR TIOUILI KIK COMMUNE MY BRAHIM;دوار تيوليكيك جماعة مولاي ابراهيم;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01266;IGUER N OUMAAD;اكر نومعاد;DOUAR IGUER NOUMAAD COMMUNE MY BRAHIM;دوار اكر نومعاد جماعة مولاي ابراهيم;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01267;AGADIR TASSAOUTE;اكادير تساوت;DOUAR AGADIR TASSAOUT COMMUNE MY BRAHIM;دوار اكادير تساوت جماعة مولاي ابراهيم;0661488897;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01268;TAMASLOUHTE;تمصلوحت;CENTRE TAMESLOHTE COMMUNE TAMESLOHTE;مركز تمصلوحت جماعة تمصلوحت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01269;DAR LAASSIRI;دار العسري;DOUAR DRAA LASSIRI COMMUNE TAMESLOHTE;دوار دار العسري جماعة تمصلوحت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01270;OULAD YAHYA;اولاد يحي;DOUAR OULAD YAHYA COMMUNE TAMESLOHTE;دوار اولاد يحي جماعة تمصلوحت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01271;ECHAHID ALLAL BEN ABDELLAH;الشهيد علال بن عبدالله;COOPERATIVE EZ ZAHIRIA COMMUNE TAMESLOHTE;تعاونية الزاهرية جماعة تمصلوحت;- - -;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01272;OUMNASTE;مركزية مجموعة مدارس أومناست;DOUAR DAR EL AAIN COMMUNE TAMESLOHTE;دوار دار العين جماعة تمصلوحت;0661-488-928;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01273;TIOULI;تيولي;DOUAR TIUOILI COMMUNE TAMESLOHTE;دوار تيولي جماعة تمصلوحت;0654733693;Al Haouz;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_01274;ALKHANSAE;الخنساء;BD BEN SINA BMO MEKNES;شارع ابن سينا - ب . م . ع;0661053089;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01275;IMMAM CHAFII;الامام الشافعي;BORJ MY OMAR;برج مولاي عمر;0661054349;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01276;IBN HAZM;ابن حزم;BORJ MY OMAR COMMUNE MEKNES;شارع المدرسة ب-م-ع;0535520898;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01277;SIDI MASAOUD;سيدي مسعود;BORJ MY OMAR COMMUNE MEKNES;برج م-عمر;061056931;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01278;ABDELLAH BEN YASSINE;عبد الله بن ياسين;BORJ MY OMAR COMMUNE MEKNES;برج م-عمر;0661062985;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01279;FATIMA FIHRIA;فاطمة الفهرية;BORJ MY OMAR bloc 9;قطاع 9 ب-م-ع;0661065530;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01280;OKBA BEN NAFII;عقبة بن نافع;quartier belair borj moulay omar meknes;حي بلير ب-م-ع;0535521107;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01281;zine el abidine el habib ben el abbass el alaoui;زين العابدين الحبيب بن العباس العلوي;BORJ MY OMAR COMMUNE MEKNES;شارع السكة ب-م-ع;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01282;MAHATTA;المحطة;BD AHMED CHAWKI COMMUNE MEKNES;شارع أحمد شوقي;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01283;IBN KATHIR;ابن كثير;BD IBN SINA COMMUNE MEKNES;شارع ابن سينا حمرية;0661885574;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01284;KHADIJA OUM LMOUMININE;خديجة ام المومنين;RUE ALI BEN RAHAL COMMUNE MEKNES;زنقة علي بن الرحال حمرية;- -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01285;ABDELMOUMEN LMOUWAHHIDI;عبد المؤمن الموحدي;BD FAR COMMUNE MEKNES;شارع الجيش الملكي;035-52-20-13;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01286;BATHA;البطحاء;18 BD DRISS 2 COMMUNE MEKNES;18 شارع ادريس 2;035-52-49-57;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01287;BADR;بدر;BD NHROU COMMUNE MEKNES;شارع نهرو;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01288;BASE AERIENNE;القاعدة الجوية;2IEME BASE AIRIENNE COMMUNE MEKNES;مدرسة القاعدة الجوية الثانية;0661837491;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01289;IBN LWANNANE;ابن الونان;BELLE VUE COMMUNE MEKNES;راس أغيل المنظر الجميل;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01290;ABDELLAH BEN RAWAHA;عبد الله بن رواحة;98 RUE SAADIENNE COMMUNE MEKNES;98 شارع السعديين المدينة الجديدة مكناس;035-52-15-77;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01291;IBN ROCHD;ابن رشد;RUE NADOR COMMUNE MEKNES;شارع الناضور حمرية;0535-52-22-59;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01292;IBN ABBAD;ابن عباد;BD BIR INZARENE COMMUNE MEKNES;شارع بئر انزران طريق الحاجب;0661835724;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01293;EMIR ABDELKADER;الامير عبد القادر;2 BD YACOUB MANSOUR COMMUNE MEKNES;حي يعقوب المنصور الموحدي حمرية;035-52-15-27;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01294;IBN GHAZI;ابن غازي;RUE FARHAT HACHAD COMMUNE MEKNES;زنقة فرحات حشاد;0661845194;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01295;HAMZA BEN ABDELMOUTTALIB;حمزة بن عبد المطلب;HAY MOULAY ISMAIL COMMUNE MEKNES;حي مولاي اسماعيل مكناس;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01296;R HOUNI;الرهوني;BASSATINE COMMUNE MEKNES;سيكتور ًُسُ البساتين;0535-50-06-41;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01297;ABOU LKACEM ZAYANI;ابو القاسم الزياني;BASSATINE COMMUNE MEKNES;البساتين مكناس;0661839216;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01298;TAIF;الطائف;RUE SAADIYINE BASSATINE COMMUNE MEKNES;شارع السعديين البساتين مكناس;061-83-92-75;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01299;ABI TEMMAM TAI;ابي تمام الطائي;RUE acacias quartier el MENZEH;زنقة اكسياس حي المنزه مكناس;0661845616;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01300;TAKADDOUME;التقدم;BASSATINE COMMUNE MEKNES;البساتين مكناس;0661845823;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01301;LAYMOUNE;الليمون;BASSATINE COMMUNE MEKNES;البساتين ج-مكناس;0661845882;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01302;MATAR;المطار;ROUTE HAJ KADOUR COMMUNE MEKNES;طريق الحاج قدور كلم 6;0661845896;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01303;AHMED amine;أحمد أمين;BORJ MY OMAR COMMUNE MEKNES;برج مولاي عمر;0661884938;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01304;IBN NAFIS;ابن النفيس;AIN CHOUBIK COMMUNE MEKNES;اقامة المنار ب-م-ع;0661867885;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01305;OUHOUD;أحد;KHAIBER COMMUNE MY IDRISS ZERHOUN;حي خيبر باب الجديد مولاي ادريس زرهون;O661868240;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01306;ASMAE BENT ABI BAKR;اسماء بنت ابي بكر;KHAIBER COMMUNE MY DRISS ZERHOUN;خيبر جماعة مولاي ادريس زرهون;0661886458;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01307;ABDELLAH BEN HOUDAFA;عبد الله بن حذافة;AIN RJAL COMMUN MY DRISS ZERHOUN;حي عين الرجال جماعة مولاي ادريس زرهون;0661887135;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01308;MAAMAL AL ISMANT;معمل الإسمنت;RUE ELMASSIRA COMMUNE OUISLANE;شارع المسيرة بلدية وسلان;0661887305;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01309;ABDELLAH GUENNOUN;عبد الله كنون;BD MASSIRA COMMUNE OUISLANE;شارع المسيرة ويسلان;0661894084;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01310;CHAKIB ARSALANE;شكيب أرسلان;rue taza hay el amal wislane;زنقة تازة حي الامل وسلان;0661789386;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01311;OMAR LKHYAME;عمر الخيام;reyad wislane 2 commune wislane;رياض ويسلان 2 جماعة ويسلان;0661894641;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01312;11 JANVIER;11 يناير;HAY RIYAD OUISLANE;حي الرياض ويسلان مكناس;035548311;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01313;MOULAY LAHCEN HIZOUNI;مولاي لحسن حيزوني;HAY ESSALAM COMMUNE OUISLANE;حي السلام ويسلان;0661839642;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01314;HOUMANE F TWAKI;حمان الفطواكي;BOUFKRANE COMMUNE BOUFKRANE;بوفكران;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01315;ZIRI BEN AATIA;زيري بن عطية;BOUFKRANE COMMUNE BOUFKRANE;مدرسة زيري بن عطية بوفكران;0661839806;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01316;OUED JDIDA;وادي الجديدة;COMMUNE OUED JDIDA;جماعة واد الجديدة;0661-70-36-14;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01317;HAJ KADDOUR;الحاج قدور;HAJ KADOUR COMMUNE SIDI SLIMANE MOUL AL KIFANE;الحاج قدور;0661711883;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01318;IBN ZOHR;ابن زهر;HAJ KADDOUR COMMUNE SIDI SLIMANE MOUL AL KIFANE;الحاج قدور;0661752257;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01319;FERTASSA CENTRE;فرطاسة المركز;DOUAR FERTASSA COMMUNE OUALILI;دوار فرطاسة جماعة وليلي مولاي ادريس زرهون;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01320;AIN BZIZ CENTRE;عين بزيز المركز;DOUAR AIN BZIZ COMMUNE OUALILI;دوار عين بزيز جماعة وليلي;0661877175;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01321;BOUASSEL;بوعسل المركز;DOUAR BOUASSEL COMMUNE OUALILI;دوار بوعسل ج-وليلي;0535544896;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01322;BNI MARAAZ;م/م بني مرعاز;DOUAR BNI MARAAZ COMMUNE OUALILI;بني مرعاز جماعة وليلي دائرة زرهون;0661877356;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01323;KARMAT;كرمت;DOUAR KERMAT BEN SALEM;دوار كرمة بن سالم;061748657;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01324;MAGHASSYINE CENTRE;المغاصيين المركز;COMMUNE M RHASSIYINE;جماعة المغاصيين;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01325;MOUSSAWA CENTRE;موساوة المركز;DOUAR MOUSSAOUA COMMUNE MRHASSIYINE;دوار موساوة جماعة المغاصيين زرهون;061751025;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01326;SIDI ALI;سيدي علي المركز;DOUAR SIDI ALI COMMUNE MRHASSIYINE;دوار سيدي علي ج-المغاسيين زرهون;0661751217;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01327;TALAGHZA;تالغزى المركز;DOUAR TALAGHZA COMMUNE SIDI ADBELLAH EL KHAYAT;دوار تنالغزى;061751348;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01328;HAFRAT BEN TAYEB;حفرة بن الطيب;HAFRAT BEN TAYEB COMMUNE SIDI ABDELLAH AL KHAYAT;حفرة بن الطيب جماعة سيدي عبد الله الخياط;0661477996;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01329;AMMA;العامة المركز;DOUAR AMMA COMMUNE SIDI ABDELLAH KHAYAT;قيادة المغاصيين جماعة سيدي عبد الله الخياط;0661751420;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01330;AIT HSAYENE centre;ايت احساين المركز;DOUAR AIT HSAYENE COMMUNE SIDI ABDELLAH AL KHAYAT;دوار ايت احساين ج, سيدي عبد الله الخياط;0661794635;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01331;BNI MAADANE;بني معدان;DOUAR BNI MAADANE COMMUNE CHERQUAWA;دوار بني معدان جماعة شرقاوة;0661794541;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01332;AZIB LHAMRA;عزيب الحمراء;DOUAR AZIB LHAMRA COMMUNE CHARQUAWA;دوار عزيب الحمراء جماعة شرقاوة دائرة زرهون;0661794771;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01333;BNI AMMAR;بني عمار;MADCHAR BNI AMMAR COMMUNE NZALAT ZERHOUNE;مدشر بني عمار النزالة زرهون;0661877364;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01334;OULAD YOUSSEF;اولاد يوسف;DOUAR OULAD YOUSSEF COMMUNE NZALAT BNI AMAR;دوار أولاد يوسف;0661794907;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01335;NZALA;النزالة;COMMUNE NZALAT BNI AMAR;مركز انزالة بني عمار;061751570;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01336;ZWALAT;زوالط;DOUAR ZWALAT COMMUNE DKHISSA;دوار زوالط الدخيسة;0661805184;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01337;LAMKHATIR;المخاطير;DOUAR LAMKHATIR COMMUNE DKHISSA;دوار المخاطير جماعة الدخيسة;0661478124;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01338;OULAD NCIR;اولاد نصير المركز;DOUAR OULAD NCIR COMMUNE DKHISSA;اولاد نصير دوار كامسنة طريق مولاي ادريس;0661708956;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01339;NZALA RADDAYA;النزالة الرداية;DOUAR NZALA RADDAYA route my idrisse;دوار النزالة الرداية طريق مولاي ادريس;0661477995;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01340;WARZIGHA;ورزيغة المركز;DOUAR WARZIGHA COMMUNE WARZIGHA;دوار ورزيغة جماعة ورزيغة;0661757215;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01341;DAR LKAID SID CHIKH;دار القايد سيدي الشيخ;DOUAR OULAD ZIYAN DOUIMNIE COMMUNE OUED JDIDA;دوار أولاد زيان دويمنيع;0661711923;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01342;LAKDADRA;القدارة المركز;DOUAR LAKDADRA COMMUNE OUAD JADIDA;دوار القدارة جماعة واد الجديدة;061720336;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01343;NWAJI;النواجي المركز;DOUAR NWAJI COMMUNE OUED JDIDA;دوار النواجي جماعة واد الجديدة;0661721382;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01344;MHAYA;المهاية;DOUAR TNINENE MHAYA COMMUNE MHAYA;دوارا تنينن المهاية ج, المهاية;066776001- -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01345;ZWALA;زوالة;DOUAR ZWALA COMMUNE MHAYA;دوار زوالة جماعة المهاية;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01346;OULAD SLIM;أولاد سليم;DOUAR OULAD SLIM COMMUNE EL MHAYA;دوار أولاد سليم المهاية;0661722665;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01347;ARAB SEBBAH;اعرب الصباح;DOUAR MACHRAA LAMOUR COMMUNE MHAYA;دوار مشرع لعمور جماعة المهاية;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01348;AIT RAHHOU;ايت رحو المركز;DOUAR AIT RAHHOU COMMUNE MAJAT;دوار ايت رحو ج- مجاط;0661846646;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01349;BRIDIA;البريدية المركز;DOUAR BRIDIA COMMUNE MAJJATE;دوار البريدية مجاط;0661700337;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01350;SIDI SLIMANE;سيدي سليمان المركز;COMMUNE SIDI SLIMANE MOUL AL KIFANE;جماعة سيدي سليمان مول الكيفان;0661725850;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01351;OUED DAHAB;وادي الدهب;ECOLE AGRICOLE COMMUNE SIDI SLIMANE MOUL KIFANE;سيدي سليمان;0661700732;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01352;MOHAMED BEN ALHASSANE AL OUAZZANI;محمد بن الحسن الوزاني;QUARTIER DE LA KASBA COMMUNE MEKNES;القصبة;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01353;MOHAMED GHAZI;محمد غازي;QUARTIER AGDAL COMMUNE MEKNES;اكدال;0661849981;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01354;RABIA AL ADAOUIA;رابعة العدوية;QUARTIER AGDAL;حي أكدال;0535530981;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01355;ABOU AL KACIM ECHABBI;ابو القاسم الشابي;QUARTIER AGDAL COMMUNE MEKNES;حي أكدال;0535-53-06-38;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01356;ABDELKARIM EL KHATTABI;عبد الكريم الخطابي;RUE N 1 QUARTIER SIDI AMAR COMMUNE MEKNES;سيدي عمرو;0661838194;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01357;AL AZHAR;الازهر;RUE N 1 QUARTIER SIDI AMAR;ديور اجداد سيدي عمرو;0661832320;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01358;IBNOU ACHIR;ابن عاشر;N 5 BAB ERRAYS COMMUNE AL MACHOIR STINIA;باب الرايس رقم 5ساحة مولاي اسماعيل مكناس;0661828784;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01359;FATIMA OUMMOU AL BANINE;فاطمة ام البنين;PLACE LALLA OUDA COMMUNE AL MACHOUAR STINIA;ساحة للاعودة جماعة المشور الستينية مكناس;035-53-03-42;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01360;AL IMAME AL BOUKHARI;الإمام البخاري;N 5 PLACE LALLA OUDA COMMUNE AL MACHOIR STINIA;للا عودة;0661839783;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01361;ABDELLAH ALAOUI EL MDAGHRI;عبد الله علوي المدغري;BD ABDELKARIM ALKHATTABI SBATA MEKNES;سباتا;0535-53-61-77;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01362;OUMOU HANI;أم هانئ;BD ABDELKARIM AL KHATTABI SBATA C. MEKNES;شارع عبد الكريم الخطابي اسباتا مكناس;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01363;YOUSSEF BEN TACHFINE;يوسف بن تاشفين;BD ABDELKARIM ALKHATTABI SBATA;شارع عبد الكريم الخطابي اسبابتا;0661845582;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01364;IBNOU AL AMIDE;ابن العميد;N44 RUE ABDELLAH CHEFCHAOUNI BENI MHAMEDMEKNES;رقم 44 شارع عبد الله الشفشاوني بني امحمد;0661846023;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01365;MoHAMMED mojahid;محمد مجاهد;DIOUR CHAOURI BENI MHAMED;ديور الشاوري بني امحمد;0535-53-60-13;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01366;MAY ZIADA;مي زيادة;ABDELLAZIZ 2 QUARTIER TOUARGA MEKNES;حي تواركة;0661846359-;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01367;MAAROF ARROSSAFI;معروف الرصافي;BD RAHHAL EL MASKIKNI Q TOUARGA;شارع رحال المسكيني تواركة;0535536395;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01368;AL MOKHTAR ASSENTISSI;المختار السنتيسي;Q SOLTANE MED BEN ABDELLAH C MEKNES;حي السلطان محمد بن عبد الله الروا;0661846516;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01369;SOUKAYNA BENT AL HOUSSINE;سكينة بنت الحسين;RUE ALFAKIH GHAZI COMMUNE MEKNES;الزيتون;0661848916;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01370;IBNOU ARROUMI;ابن الرومي;BD AL FAKIH GHAZI COMMUNE MEKNES;شارع الفقيه الغازي;035-53-82-91;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01371;KHALID BEN ALOUALID;خالد بن الوليد;RUE ZAIR QUARTIER ZITOUNE;زعير الزيتون;0661726304;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01372;ABDELLAH ECHEFCHAOUNI;عبدالله الشفشاوني;BD AHMED B IDRISS AL MALLOULI;شارهع أحمد بت ادريس الملولي;0661726516;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01373;ESSAADA;السعادة;N23 RUE CHOUAIB DOUKKALI ESSAADA MEKNES;حي السعادة;0661701741;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01374;IBNOU JABER AL MEKNASSI;ابن جابر المكناسي;q ATLAS 1 SIDI BOUZEKRI MEKNEs;حي الأطلس 1 سيدي بوزكري . مكناس;0661778646;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01375;AL AMAL;الأمل;CARIERE ASSABOUNI SIDI BOUZEKRI;سيدي بوزكري;-0661775918;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01376;mostafa lamaani;مصطفى المعني;RTE ALHAJEB DOUAR EDDOU SIDI BOUZEKRI MEKNES;طريق الحاجب;0661779521;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01377;mohamed issawi mestassi;محمد عيساوي مسطاسي;QUARTIER AL AMAL DOUAR MOUSSA;حي الأمل دوار موسى;0661847450;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01378;oued el makhazin;واد المخازن;Q AL ATLAS 1 SIDI BOUZEKRI C MEKNES;حي الأطلس1 سيدي بوزكري;0661726601;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01379;IDRISS AL AOUAL;ادريس الاول;QUARTIER SIDI BOUZEKRI C. MEKNES;مرجان 4 حي سيدي بوزكري;061847386;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01380;AL ANDALOUS;الأندلس;DERB MAKOUAR BOUAMAYER C MEKNES;درب مكوار بوعماير;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01381;ABOU ALAALAA AL MAARRI;ابو العلاء المعري;DERB SLAOUI ANCIENNE MEDINA;درب السلاوي المدينة القديمة;0535530057;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01382;LISSANE EDDINE IBN AL KHATIB;لسان الدين بن الخطيب;BIN LAMAASAR MEDINA CMEKNES;زنقة بين لمعاصر المدينة القديمة;0535530283;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01383;OUMMOU SALAMA;أم سلمة;28 DERB SLAOUI MEDINA C MEKNES;درب سلاوي رقم 28;0535-53-01-05;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01384;AHMED CHAOUKI;احمد شوقي;102 BAB ALJADID bab siba;باب السبا باب الجديد;0661727658;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01385;OMAR BEN CHEMSI;عمر بن شمسي;BAB ALJADID COMMUNE MEKNES;باب الجديد دار الدبغ مكناس;0661727965;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01386;lalla khadija bent sidi mohamed el alaoui;للا خديجة بنت سيدي محمد العلوي;BD AL YAMOURI OUJAH AROSS C MEKNES;وجه عروس;0661728217;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01387;SIDI SAID;سيدي سعيد;QUARTIER SIDI SAID C MEKNES;سيدي سعيد مكناس;;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01388;AL BOUHTOURI;البحتري;DIOUR JDAD QUARTIER SIDI BABA C MEKNES;سيدي بابا مكناس;0661834277;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01389;WALLADA BENT AL MOSTAKFI;ولادة بنت المستكفي;QUARTIER SIDI BABA CMEKNES;حي سيدي بابا;0535-53-06-48;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01390;brahim el hilali;ابراهيم الهلالي;QUARTIER SIDI BABA;سيدي بابا;0661729447;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01391;AL MASSIRA AL KHADRA;المسيرة الخضراء;DOUAR JDID QUARTIER SIDI BABA;دوار الجديد حي سيدي بابا;0661730277;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01392;HAY ASSALAM;حي السلام;HAY ASSALAM;حي السلام;0661730712;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01393;SALAH EDDINE AL AYOUBI;صلاح الدين الايوبي;QUARTIER SIDI SAID;حي سيدي سعيد;0661894658;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01394;IBN KHALDOUNE;ابن خلدون;N 37 RUE PALESTINE QUARTIER RIAD C MEKNES;الرقم 37 زنقة فلسطين الرياض;0535-53-83-91;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01395;ABOU ATTAYEB AL MOUTANABBI;ابو الطيب المتنبي;RUE IBN ZAYDOUNE QUARTIER RIAD C. MEKNES;حي الرياض;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01396;AL FARABI;الفارابي;LOT FARIS SIDI SAID;تجزئة فارس سيدي سعيد;0661739442;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01397;IBN ZAIDOUNE;ابن زيدون;RUE IBN ZAYDOUNE QUARTIER RIAD C MEKNES;شارع ابن زيدون حي الرياض مكناس;0661834851;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01398;JAMAL EDDINE AL AFGHANI;جمال الدين الأفغاني;N 18 Q AL AMANE DIOR ASSALAM C MEKNES;حي الأمان ديور السلام;0661734203;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01399;MOHAMED ZARKTOUNI;محمد الزرقطوني;Q TAKADDOUM DIOR ASSALAM C MEKNES;حي التقدم ديور السلام;0661835324;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01400;AL MOKHTAR ASSOUSSI;المختار السوسي;QUARTIER ZARHOUNIA;حي الزرهونية;0661735206;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01401;AL WIFAK;الوفاق;RUE N 12 OUJAH AROUSS MEKNES;زنقة12وجه عروس;0661816064;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01402;HALIMA ASSAADIA;حليمة السعدية;QUARTIER ASSALAM COMMUNE MEKNES;حي السلام سيدي سعيد مكناس;0661719337;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01403;AL ISMAILIA;الإسماعيلية;QUARTIER MARJANE 2 COMMUNE MEKNES;مرجان 2;0661792968;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01404;AL HAFID BEN HAJAR;الحافظ بن حجر;RUE N 1 COMMUNE TOULAL;زنقة 1 تولال;053530093;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01405;ecole TOULAL;مدرسة تولال;TOULAL COMMUNE TOULAL;تولال;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01406;AL OUAHDA;الوحدة;RUE N 1 LAHROUCH COMMUNE TOULAL;تولال;O661726840;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01407;AIN ORMA CENTRE;عين عرمة المركز;AIN ORMA COMMUNE AIN ORMA;عين عرمة;0661726115;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01408;HAJJA CENTRE;حاجة المركز;DOUAR HAJJA COMMUNE AIN ORMA;دوار حاجة جماعة عين عرمة مكناس;0661703791;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01409;DAR OUM SOLTANE CENTRE;دار ام السلطان المركز;DAR OUM SOLTANE centre COMMUNE DAR OUM SOLTANE;دار ام السلطان مركز جماعة دار أم السلطان مكناس;0661727401;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01410;AIT ABBA CENTRE;ايت عبة المركز;DOUAR AIT ABBA COMMUNE DAR OUM SOLTANE;دوار ايت عبة جماعة دار ام السلطان مكناس;0661706255;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01411;AIT OUALLAL CENTRE;ايت ولال المركز;DOUAR AIT OUALLAL COMMUNE AIT OUALLAL;دوار آيت ولال عين عرمة;0661706879;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01412;AIT HSINE;ايت حسين;DOUAR AIT HSSINE COMMUNE AIT OUALLAL;ايت ولال;0661728961;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01413;taaouniate AL MASSIRA CENTRE;تعاونية المسيرة;COOPERATIVE AL MASSIRA COMMUNE AIT OUALLAL;ايت ولال;0661707431;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01414;AIT ISHAK CENTRE;أيت إسحاق;DOUAR AIT ISHAK COMMUNE AIN KARMA OUED ROMMANE;أيت إسحاق عين كرمة واد الرمان;0661847183;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01415;LABHALIL CENTRE;البهاليل المركز;DOUAR LABHALIL COMMUNE ain karma OUED ROMMANE;دوار البهاليل جماعةعين كرمة واد الرمان مكناس;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01416;OUED ROMMANE;واد الرمان المركز;CENTRE OUED ROUMANE COMMUNE AIN JEMAA;مركز واد الرمان جماعة عين جمعة مكناس;061843259;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01417;AIN KERMA;عين كرمة;DOUAR AIN KARMA COMMUNE AIN KARMA;عين كرمة;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01418;LAGHCHIOUA CENTRE;لغشيوة مركزية;DOUAR LAGHCHIOUA COMMUNE AIN KARMA;دوار لغشيوة جماعة عين كرمة;0661709918;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01419;AOUINET ARMEL;عوينت الرمل المركز;DOUAR AOUINET ARMEL COMMUNE AIN KARMA;دوار عوينت الرمل جماعة عين كرمة مكناس;0661843957;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01420;SMAALA;اسماعلة المركز;DOUAR SMAALA COMMUNE AIN KARMA;دوار اسماعلة جماعة عين كرمة;061711366;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01421;AIN JEMAA AL JANOUBIA;عين الجمعةالجنوبية;CENTRE AIN JEMAA COMMUNE AIN JEMAA;عين الجمعة المركز جماعة عين الجمعة مكناس;0661-77-52-30;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01422;AIT ABDI;أيت عبدي;DOUAR AIT ABDI COMMUNE AIN JEMAA;عين الجمعة;- - -;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01423;CHAABANATE CENTRE;شعبانات المركز;DOUAR CHAABANAT COMMUNE AIN JEMAA;دوار شعبانات جماعة عين الجمعة;0661713364;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01424;AIN GHARBAOUI CENTRE;عين غرباوي;DOUAR AIT MOULOUD AIN GHARBAOUI COMMUNE AIN JEMAA;دوار ايت مولود جماعة عين الجمعة مكناس;0661845106;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01425;AIT MOUSSA HIMMI CENTRE;ايت موسى وحمي;DOUR AIT MOUSSA HIMMI COMMUNE AIN JEMAA;آيت موسى عين الجمعة;0661713495;Meknes;Meknès - Tafilalet;Primaire
+ETAB_01426;AIN KHADEM;عين خادم;RUE EL BASATINE EL HAJEB;زنقة البساتين الحاجب;0661714865;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01427;HASSAN EL YOUSSI;حسن اليوسي;EL HAJEB HAUT;الحاجب الاعلى;061715148;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01428;ZOUHER IBN ABI SALMA;زهير ابن ابي سلمى;EL HAJEB BAS;الحاجب الاسفل;0661715261;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01429;ANNAHDA;النهضة;ROUTE DE FES EL HAJEB;طريق فاس الحاجب;0661715739;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01430;ZINEB NAFZAOUYA;زينب النفزاوية;RUE KHENIFRA EL HAJEB;زنقة خنيفرة;0661719927;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01431;AL YASSAMINE;الياسمين;bd youssef ibn tachfine quartier des noyers;شارع يوسف بن تاشفين تجزئة الجوزمدرسة الياسمين;0661720188;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01432;MOUKHTAR SOUSSI;المختار السوسي;HAY BOURAY SBAA AIYOUN;حي بوراي سبع عيون;0535-54-63-70;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01433;IBN TOUFAIL;ابن طفيل;HAY PAM SBAA AIYOUN;حي بام سبع عيون;0661736296;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01434;ALI IBN ABI TALEB;علي بن ابي طالب;HAY ELBASSATINE TAOUJTATE;حي البساتين تاوجطات;035-44-00-29;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01435;KADI AYAD;القاصي عياض;AIN TAOUJDATE;عين تاوجدات شارع ابن سينا;+212661738685;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01436;EL QUODS;القدس;HAY EL KODS TAOUJDATE;حي القدس تاوجطات;0661738824;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01437;MOULAY ISMAIL;مولاي اسماعيل;quartier administratif agourai;الحي الاداري اكوراي;035-43-00-15;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01438;SALAH EDDINE EL AYOUBI;صلاح الدين الايوبي;AGOURAI CENTRE;اكوراي المركز;0661740375;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01439;EL INBIAT;الانبعاث;JAJOUH;جحجوح;061740572;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01440;AL OMRANE;العمران;LOTISSEMENT EL OMRAN EL HAJEB;تجزئة العمران الحاجب;0661856687;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01441;SAADA;السعادة;TAOUJDATE CENTRE;تاوجطات المركز;0661742409;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01442;ALLAL BEN ABDELLAH;علال ابن عبد الله;AGOURAI CENTRE;اكوراي المركز;066743649;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01443;DAR EL BAIDA;الدار البيضاء;SABAA AIYOUN;سبع عيون;0661857731;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01444;AIT YAHYA;ايت يحيى;SBAA AYOUN;سبع عيون;0661857839;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01445;AIT ALI DIR;ايت علي الدير;AIT ALI AIT NAAMANE;ايت علي الدير ايت نعمان;0661884973;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01446;BENKADOUCH;بنقدوش;BEN KADDOUCH AIT SAID AIT NAAMANE;بنقدوش ايت سعيد ايت نعمان;0661746294;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01447;MAKHZAN MOBIL;المخزن المتنقل;MAKHZAN MOBIL IQADDAR;المخزن المتنقل اقدار;061895390;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01448;BLOC 429;الصيعة 429;BLOC 429 IQADDAR;الضيعة 429;0661894855;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01449;SAHRA;الصحراء;SAHRA IQADDAR;الصحراء اقدار;0661746371;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01450;BENI MTIR;بني مطير;AIT BOURZOUINE;ايت بورزوين;0661889124;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01451;BOUCHARMOU;بوشرمو;BOUCHARMOU IQADDAR;بوشرمو اقدار;0661751992;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01452;OUED RHA- CENTRE;واد الرحى -المركزية;OUED R HA CENTRE;واد الرحى المركزية;0661752479;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01453;AIN MAAROUF;عين معروف;AIN MAAROUF AIT BOURZOUINE;عين معروف ايت بورزوين;061752822;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01454;FOUARAT;الفوارات;FOUARAT AIT HARZ ALLAH;الفوارات ايت حرز الله;0661748224;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01455;BOUSEMSAD;بوسمساد;BOUSEMSAD AIT HARZ ALLAH;بوسمساد ايت حرز الله;0661751820;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01456;TINIZA;تنيزة;TINIZA AIT HARZ ALLAH;تنيزة ايت حرز الله;0661753925;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01457;BOUDERBALA;بودربالة;BOUDERBALA AIT BOUBIDMANE;بودربالة ايت بوبدمان;0661744769;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01458;AIT MAZOUZ;ايت مازوز;AIT MAZOUZ AIT BOUBIDMANE;ايت مازوز ايت بوبدمان;0661809806;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01459;SOUK EL GOUR;سوق الكور;SOUK EL GOUR AIT BOUBIDMANE;سوق الكور ايت بوبدمان;0661760399;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01460;AIT HASSI OU ALI;ايت حسي وعلي;AIT HASSI OU ALI AIT BOUBIDMANE;ايت حسي وعلي ايت بوبدمان;0661847639;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01461;AIT BRAHIM;ايت ابراهيم;AIT BRAHIM BITIT;ايت ابراهيم بطيط;0661727054;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01462;AIT RBAA;ايت الربع;AIT RBAA BITIT;ايت الربع بطيط;067818710;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01463;AIT OUALAL;ايت ولال;AIT moussa hami BITIT;ايت موسى حمي بطيط;0661858430;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01464;AIT ALI BOUBKER;ايت علي بوبكر;AIT ALI BOUBKER BITIT;ايت علي بوبكر بطيط;0661736977;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01465;TIFRIT;تيفريت;TIFRIT LAQSIR;تيفريت لقصير;0661857141;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01466;SIDI CHAFI;سيدي الشافي;SIDI CHAFI LAQSIR;سيدي الشافي لقصير;0661852884;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01467;LAQSIR;لقصير;LAQSIR;لقصير;0661704167;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01468;AIN ABLOUZ;عين ابلوز;AIN ABLOUZ LAQSIR;عين ابلوز لقصير;0661851017;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01469;AL FAJR;الفجر;COOPERATIVE AL FAJR LAQSIR;تعاونية الفجر لقصير;0661-73-81-79;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01470;AKBAT SFIA;عقبة الصفية;AKBAT SFIA LAQSIR;عقبة الصفية لقصير;0671826046;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01471;AIT AMER;ايت عمرو;AIT AMER LAQSIR;ايت عمرو لقصير;0661857907;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01472;SIDI M BAREK;سيدي امبارك;SIDI M BAREK LAQSIR;سيدي امبارك لقصير;0661854915;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01473;AIT YAZEM;ايت يعزم;AIT YAZEM;ايت يعزم;0661816308;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01474;CHARIKA;الشركة;CHARIKA AIT YAAZEM;الشركة ايت يعزم;0661702719;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01475;AIN LOULA;العين الاولى;AIN LOULA AIT YAAZEM;العين الاولى ايت يعزم;061775703;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01476;BOUTHMRIT;بوتحمريت;COOPERATIVE BOUTHAMRITE CTAMCHACHATE;تعاونية بوتحمريت جماعة تامشاشاط;0661754653;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01477;AIT ABDESLAM;ايت عبد السلام;AIT ABDESLAM AIT YAAZEM;ايت عبد السلام ايت يعزم;0661858101;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01478;DAR EL KAID ALI;دار القايد علي;DAR EL KAID ALI AIT YAAZEM;دار القايد علي ايت يعزم;066185813;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01479;JAHJOUH;جحجوح;JAHJOUH;جحجوح;0661858606;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01480;AL YOUSSOUFIA;اليوسفية;JAHJOUH;جحجوح;0661745985;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01481;AIT OUKHALFEN;ايت وخلفن;OUACHGET AIT OUKHALFEN;اوشكط ايت وخلفن;0661865480;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01482;MOULILI;موليلي;MOULILI AIT OUIKHALFEN;موليلي ايت وخلفن;061716369;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01483;RAS JERRY;راس جيري;RAS JERRY agouray elhajeb;راس جيري;061730693;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01484;EL AISSAOUIA;العيساوية;EL AISSAOUIA RAS JERRI;العيساوية راس جري;- - -;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01485;SIDI BOUAMER;سيدي بوعمرو;SIDI BOUAMER RAS JERRI;سيدي بوعمرو راس جري;061790453;El Hajeb;Meknès - Tafilalet;Primaire
+ETAB_01486;E SIDI ZIANE;م. سيدي زيان;PLACE SIDI ZIANE N91;ساحة سيدي زيان الرقم 91;0618534675;Oujda Angad;l'Oriental;Primaire
+ETAB_01487;E OUM EL BANINE;م. أم البنين;4 DERB OULED AISSA;درب أولاد عيسى رقم 4;0618534674;Oujda Angad;l'Oriental;Primaire
+ETAB_01488;E IMAM EL GHAZALI;م. الإمام الغزالي;RUE BIR ANZARAN OUJDA;شارع بئر أنزران;0536-68-35-21;Oujda Angad;l'Oriental;Primaire
+ETAB_01489;E LALLA AMINA;م. للا أمينة;RUE TAiRET;طريق طايرت;0618535015;Oujda Angad;l'Oriental;Primaire
+ETAB_01490;E IBNOU TOFAIL;م. ابن طفيل;RUE TAYRET;طريق طاريت;0618535017;Oujda Angad;l'Oriental;Primaire
+ETAB_01491;E IBNOU HAZM;م. ابن حزم;RUE CHEFCHAOUEN;زنقة شفشاون;0618534672;Oujda Angad;l'Oriental;Primaire
+ETAB_01492;E HAMZA IBNOU ABD EL MOUTTALIB;م. حمزة بن ةعبد المطلب;BD CHEFCHAOUEN;شارع شفشاون;- - -;Oujda Angad;l'Oriental;Primaire
+ETAB_01493;E IBNOU EL KHATIB;م. ابن الخطيب;BOULEVARD MOURABITINE;شارع المرابطين;0618534698;Oujda Angad;l'Oriental;Primaire
+ETAB_01494;E MOULAY EL HASSAN;م. مولاي الحسن;BD MOULAY ELHASSAN;شارع مولاي الحسن;0536-68-21-46;Oujda Angad;l'Oriental;Primaire
+ETAB_01495;E MOULAY ABDELLAH;م. مولاي عبد الله;RUE ABDELLAH BELHACHMI;شارع عبد الله بلهاشمي;0536-68-29-46;Oujda Angad;l'Oriental;Primaire
+ETAB_01496;E LALLA NAZHA;م. للا نزهة;RUE ABDELLAH BELHACHMI COMMUNE OUJDA SIDI ZIANE;شارع عبد الله بلهاشمي;0618535018;Oujda Angad;l'Oriental;Primaire
+ETAB_01497;E LALLA MERYEM;م. للا مريم;RUE RABAT;طريق الرباط;0618535023;Oujda Angad;l'Oriental;Primaire
+ETAB_01498;E MOHAMMED V;م. محمد الخامس;RUE SENEGAL;طريق السينغال;0618535025;Oujda Angad;l'Oriental;Primaire
+ETAB_01499;E ABDELKRIM EL KHATTABI;م. عبد الكريم الخطابي;RUE SIDI BRAHIM N22;طريق سيدي ابراهيم الرقم 22;0536-68-38-87;Oujda Angad;l'Oriental;Primaire
+ETAB_01500;E AICHA OUM EL MOUMININE;م. عائشة أم المؤمنين;RUE ABDELKHALAK TORRES COMMUNE OUJDA SIDI ZIANE;شارع عبد الخالق الطريس وجدة سيدي زيان;0618535022;Oujda Angad;l'Oriental;Primaire

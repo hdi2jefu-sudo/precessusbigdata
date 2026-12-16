@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_02501;SOUAHEL;السواحل;DOUAR SOUAHEL COMMUNE ABDELGHAYA SOUAHEL;دوارافرسيوة جماعة عبد الغاية السواحل اكاون;0660143776;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02502;BNI AHMED;بني احمد;DOUAR BNI AHMED COMMUNE ABDELGHAYA SOUAHEL;دوار بني احمد جماعة عبد الغاية السواحل;0660143775 -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02503;TALGHOUNT;تلغونت;DOUAR TALGHOUNT COMMUNE ABDELGHAYA SOUAHEL;دوار تلغونت جماعة عبد الغاية السواحل;0660126085;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02504;IKAWEN;اكاون;DOUAR IKAWEN COMMUNE ABDELGHAYA SOUAHEL;دوار اكاون جماعة عبد الغاية السواحل;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02505;BNI HASSAN;بني حسان;DOUAR BNI HASSAN COMMUNE ABDELGHAYA SOUAHEL;دوار بني حسان جماعة عبد الغاية السواحل;035687813;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02506;AL MANSAF;المنصف;DOUAR AL MANSAF COMMUNE ABDELGHAYA SOUAHEL;دوار المنصف جماعة عبد الغاية السواحل;0652117722;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02507;TIZITCHINE;تيزي تشين;DOUAR TIZITCHINE COMMUNE MOULAY AHMED CHRIF;دوارتيزي تشين جماعة مولاي احمد الشريف;0539843141;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02508;WARG;وارك;DOUAR WARG COMMUNE MOULAY AHMED CHRIF;دواروارك جماعة مولاي احمد الشريف;0539843136;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02509;BNI TIMAN;بني تيمان;DOUAR BNI TIMAN COMMUNE MOULAY AHMED CHRIF;دواربني تيمان جماعة مولاي احمد الشريف;0667701001;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02510;ISSAGUEN;اساكن;ROUTE TETOUAN ISSAGUEN COMMUNE ISSAGUEN;طريق تطوان اساكن جماعة اساكن;0539813002;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02511;TALAROUAK;تلارواق;DOUAR TALAROUAK COMMUNE ISSAGUEN;دوار تلارواق جماعة اساكن;0660126359;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02512;AZILA;ازيلا;DOUAR AZILA COMMUNE ISSAGUEN;دوار ازيلا جماعة اساكن;0613035000;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02513;TAMSAOUT;تامساوت;DOUAR TAMSAOUT COMMUNE TAMSAOUT;دوار تامساوت جماعة نمساوت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02514;ASSOUL;اسول;DOUAR ASSOUL COMMUNE TAMSAOUT;دوار اسول جماعة نمساوت;0660143827;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02515;BARNASS;برناص;DOUAR BARNASS COMMUNE TAMSAOUT;دوار برناص جماعة نمساوت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02516;ARGUIOUEN;اركيون;DOUAR ARGUIOUEN COMMUNE TAMSAOUT;دوار اركيون جماعة نمساوت;0535786816;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02517;KETAMA;كتامة;DOUAR KETAMA COMMUNE KETAMA;دوار كتامة جماعة كتامة;0539816055;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02518;MOUYA;موية;DOUAR MOUYA COMMUNE KETAMA;دوارمويةجماعة كنامة;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02519;ATOUT;اتوت;DOUAR ATOUT COMMUNE KETAMA;دواراتوت جماعة كنامة;0660143793;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02520;TABARANTE;تبرانت;DOUAR TABARANTE COMMUNE BNI BOUCHIBET;دوار تبرانت جماعة بني بوشيبت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02521;BNI AYACH;بني عياش;DOUAR BNI AYACH COMMUNE BNI BOUCHIBET;دوار بني عياش جماعة بني بوشيبت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02522;IMOUGZEN;امكزن;DOUAR IMOUGZEN COMMUNE BNI AHMED IMOUGZEN;دوار امكزن جماعة بني احمد امكزن;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02523;MAZOUZ;مازوز;DOUAR MAZOUZ COMMUNE BNI AHMED IMOUGZEN;دوار مازوز جماعة بني احمد امكزن;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02524;TAGHZOUT;تغزوت;DOUAR TAGHZOUT COMMUNE TAGHZOUT;دوار تغزوت جماعة تغزوت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02525;BNI YAKHLEF;بني يخلف;DOUAR BNI YAKHLEF COMMUNE TAGHZOUT;دوار بني يخلف جماعة تغزوت;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02526;AIN BENAABOU;عين بنعبو;DOUAR AIN BENABOU COMMUNE SIDI BOUTMIM;دوار عين بنعبو جماعة سيدي بوتميم;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02527;EL MANZAH;المنزه;bloc i OULED OUJIH KENITRA;ابلوك i أولاد وجيه القنيطرة;0671829775;Kenitra;Gharb - Chrarda - Beni Hssen;Primaire
+ETAB_02528;IBNOU ROCHD;ابن رشد;HAY WAFA 4 ET MKHALIF AIN SBAA KENITRA;تجزئة الوفاء4 والمخاليف عين السبع القنيطرة;- - -;Kenitra;Gharb - Chrarda - Beni Hssen;Primaire
+ETAB_02529;EL BAYROUNI;البيروني;CITE L'HABITAT SAKNIA KENITRA;حي لابيطا القنيطرة;- - -;Kenitra;Gharb - Chrarda - Beni Hssen;Primaire
+ETAB_02530;KHALID IBNOU EL OUALID;خالد بن الوليد;ALIRCHAD SAKNIA KENITRA;حي الارشاد الشاكنية القنيطرة;0671816372;Kenitra;Gharb - Chrarda - Beni Hssen;Primaire
+ETAB_02531;LHAJ ALI;الحاج علي;DOUAR LHAJ ALI COMMUNE SIDI BOUTMIM;دوارالحاج علي جماعة سيدي بوتميم;- - -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02532;TCHAYEF;اتشايف;DOUAR TCHAYF COMMUNE SIDI BOUTMIM;دوار اتشايف جماعة سيدي بوتميم;0660126368;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02533;OUARSAN;ورسان;DOUAR OUARSAN COMMUNE ZARKAT;دوارورسان جماعة زرقت;039843121 -;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02534;MOULAY MEFTAH;مولاي مفتاح;DOUAR MOULAY MEFTAH COMMUNE ZARKAT;دوار مولاي مفتاح جماعة زرقت;0539843124;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02535;ZAOUIAT AL KANATER;زاوية القناطر;DOUAR ZAOUIAT AL KANATER COMMUNE BNI BOUNSAR;دوارزاوية القناطر جماعة بني بونصار;039843134;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02536;TIZI KHATTAB;تيزي خطاب;DOUAR TIZI KHATTAB COMMUNE BNI BOUNSAR;دوار تيزي خطاب جماعة بني بونصار;0539843116;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02537;BNI BOUNSAR;بني بونصار;DOUAR amaktan COMMUNE BNI BOUNSAR;دوار أمعكطان جماعة بني بونصار;0539843119;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02538;BNI BCHIR;بني بشير;DOUAR BNI BCHIR COMMUNEBNI BCHIR;دواربني بشير جماعة بني بشير;0610226468;Al Houceima;Taza - Al Hoceima - Taounate;Primaire
+ETAB_02539;AL MOURABITINE;المرابطين;HAY HIND SOUK EL ARBAA GHARB;حي هند سوق أربعاء الغرب;0661812057;Kenitra;Gharb - Chrarda - Beni Hssen;Primaire
+ETAB_02540;MOULAY ISMAIL;مولاي اسماعيل;ASSACENTREHAY MY ISMAILAV MY RACHID;مدرسة المولى اسماعيل الإبتدائية;0528-70-04-89;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02541;19 MAI;19 ماي;HAY IDARI,ASSA-CENTRE;الحي الإداري, آسا المركز;0661462287;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02542;3 MARS;3 مارس;Hay elfilahi ,ASSA-CENTRE;الحي الفلاحي , آسا المركز;061-46-67-82;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02543;OMAR IBN KHATTAB;عمر بن الخطاب;ZAGCENTRE;الزاك المركز;061-46-22-85;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02544;TARIK IBN ZIAD;طارق بن زياد;ASSACENTRE;آسا المركز;061462286;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02545;merkala;مركالة;ASSACENTREHAY TIHOUNA;تيحونا , آسا المركز;0661547108;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02546;IBN OUKOUL;ابن العقول;ZAG CENTRE;الزاك المركز;0661464471;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02547;secteur scolaire lahmada primaire;مجموعة مدارس لحمادة الابتدائية;LABOUIRATCENTRE;لبيرات المركز;0528700938;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02548;aouint torkoz;عوينة تركز;aOUINT LAHNACENTRE;عوينة لهنا المركز;0661421389;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02549;AOUINT AITOUSSA;عوينة ايتوسى;AOUINT YGHOMANE-CENTRE;عوينة ايغمان المركز;- - -;Assa Zag;Guelmim - Es - smara;Primaire
+ETAB_02550;ECOLE OUAD EDDAHAB;مدرسة وادي الدهب المستقلة;Route de marrakech cité oued Eddahabe;طريق مراكش حي وادي الدهب;0661940675;Azilal;Tadla - Azilal;Primaire
+ETAB_02551;ECOLE EL WAHDA;مدرسة الوحدة المستقلة;quartier tanout azilal COM AZILAL CERC AZILAL;حي تانوت ازيلال;0661940676;Azilal;Tadla - Azilal;Primaire
+ETAB_02552;ECOLE CENTRE AZILAL;مدرسة مركزية ازيلال المستقلة;QUARTIER ADMINISTRATIF AZILAL CENTRE;الحي الإداري أزيلال;0523-45-80-32;Azilal;Tadla - Azilal;Primaire
+ETAB_02553;ECOLE AZOURKI;مدرسة أزوركي المستقلة;HAY ELMASSIRA AZILAL COM AZILAL CERC AZILAL;حي المسيرة أزيلال;O661940678;Azilal;Tadla - Azilal;Primaire
+ETAB_02554;ECOLE BIR ANZARANE;مدرسة بئر انزران المستقلة;ANCIEN AZILAL;مدرسة بئر انزران أزيلال;0661940679;Azilal;Tadla - Azilal;Primaire
+ETAB_02555;ecole AL QUODS;مدرسة القدس المستقلة;quartier zaouiya;حي الزاوبة;0661940680;Azilal;Tadla - Azilal;Primaire
+ETAB_02556;ecole MIMOUNA;مدرسة ميمونة المستقلة;BOULEVARD ENNASR COM DEMNAT CERC DEMNAT;شارع النصر دمنات;0523506027;Azilal;Tadla - Azilal;Primaire
+ETAB_02557;ecole HAY ESSONAA;مدرسة حي الصناع التقليدية;DEMNATE CENTRE;حي الصناع دمنات;0661940683;Azilal;Tadla - Azilal;Primaire
+ETAB_02558;ECOLE CENTRE DEMNATE;المدرسة المركزية دمنات;ighir demnate;حي إغير دمنات;023-45-61-87;Azilal;Tadla - Azilal;Primaire
+ETAB_02559;ECOLE IGHIR;مدرسة اغير المستقلة;IGHIR DEMNATE;دوار إغير دمنات;0661940685-;Azilal;Tadla - Azilal;Primaire
+ETAB_02560;ECOLE SIDI SGHIR BEN MENIAR;مدرسة سيدي الصغير بن المنيار المستقلة;BZOU CENTRE;مركز ابزو سيدي الصغير بن المنيار;0661940724;Azilal;Tadla - Azilal;Primaire
+ETAB_02561;SIDI MOHAMED BEN ABDELLAH;سيدي محمد بن عبد الله;CENTRE FOUM JEMAA COM fom jemaa cerc bzou;سيدي محمد بن عبد الله فم الجمعة;0661940730;Azilal;Tadla - Azilal;Primaire
+ETAB_02562;ECOLE CENTRE FOM JEMAA;مدرسة مركزية فم الجمعة المستقلة;CENTRE FOUM JEMAA;مركز فم الجمعة;0661940731;Azilal;Tadla - Azilal;Primaire
+ETAB_02563;ECOLE AL ATLAS;مدرسة الأطلس المستقلة;CITE ADMINISTRATIVE AFOURER;الحي الإداري أفورار;0661940793;Azilal;Tadla - Azilal;Primaire
+ETAB_02564;ECOLE BELLE VUE ECOLE;مدرسة المنظر الجميل المستقلة;AFOURER CENTRE COM AFOURAR CERC OUAOUIZEGHT;افورار المركز;0661940794;Azilal;Tadla - Azilal;Primaire
+ETAB_02565;ECOLE EZZITOUNA;مدرسة الزيتونة المستقلة;AFOURER CENTRE COM AFOURAR CERC OUAOUIZEGHT;افورار المركز;0661940795;Azilal;Tadla - Azilal;Primaire
+ETAB_02566;ECOLE DAOUDI SAID;مدرسة الداودي سعيد المستقلة;QUARTIER AIT DAOUD;حي أيت داود;0668609920;Azilal;Tadla - Azilal;Primaire
+ETAB_02567;ECOLE CENTRE OUAWIZAGHT;مدرسة مركزية واويزغت المستقلة;CENTRE OUAOUIZEGHT;مركزية واويزغت;0661940807;Azilal;Tadla - Azilal;Primaire
+ETAB_02568;ECOLE EL BOUHAIRA;مدرسة البحيرة المستقلة;OUAOUIZEGHT CENTRE CERC OUAOUIZEGHT;دائرة واويزغت;0661940808;Azilal;Tadla - Azilal;Primaire
+ETAB_02569;ECOLE TAGLAOUTE;مدرسة تكلاووت المستقلة;DOUAR TAGLAOUT;دوار تكلاووت جماعة انزو;0661940767;Azilal;Tadla - Azilal;Primaire
+ETAB_02570;ECOLE AMZIZEL;مدرسة امزيزل المستقلة;quartier tizeghte;حي تيزغت دمنات;0661940686;Azilal;Tadla - Azilal;Primaire
+ETAB_02571;ECOLE TIGHARMINe;مدرسة تغرمين المستقلة;hay el bankite tigharmine;حي البانكيت تغرمين دمنات;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02572;CENTRE AIT MHAMMED;مركزية ايت امحمد;CENTRE AIT MHAMED;مركزية م/م ايت امحمد جماعة ايت امحمد;0661940698;Azilal;Tadla - Azilal;Primaire
+ETAB_02573;CENTRE TIGHBOULA;مركزية تغبولا;DOUAR TIGHBOULA;دوار تغبولا م/م ايت امحمد;212661940699;Azilal;Tadla - Azilal;Primaire
+ETAB_02574;CENTRE TAGHBALOUT;مركزية تغبالوت نعثمان;DOUAR TAGHBALOUT NOUATMAN;دوار تغبالوت نعثمان جماعة ايت امحمد;0661940700;Azilal;Tadla - Azilal;Primaire
+ETAB_02575;CENTRE TIGHZA;مركزية تغزى;DOUAR TIGHZA;دوار تغزى جماعة ايت امحمد;0661940701;Azilal;Tadla - Azilal;Primaire
+ETAB_02576;CENTRE BERNAT;برنات المركزية;DOUAR BERNAT;دوار برنات جماعة ايت محمد;0661940702;Azilal;Tadla - Azilal;Primaire
+ETAB_02577;CENTRE ZAMT;مركزية زمط;DOUAR ZAMT;دوار زمط ايت امحمد;0668362552;Azilal;Tadla - Azilal;Primaire
+ETAB_02578;CENTRE OUCHKOUL;أشكول المركزية;DOUAR OUCHKOUL;دوار اشكول جماعة ايت محمد;0661940704;Azilal;Tadla - Azilal;Primaire
+ETAB_02579;CENTRE TAKOUST;مركزبة تاكست;DOUAR TAKOUST;دوار تاكست جماعة ايت محمد;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02580;CENTRE SGAT;مركزية سكاط;SGAT CENTRE;مركز سكاط جماعة ايت عباس;06616940692;Azilal;Tadla - Azilal;Primaire
+ETAB_02581;CENTRE ANLATF;أنلاتف;DOUAR ANLATF;دوار انلاتف جماعة ايت عباس;0661940693;Azilal;Tadla - Azilal;Primaire
+ETAB_02582;CENTRE SREMT;مركزية سرمت;DOUAR SREMT;دوار سرمت ايت اعباس;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02583;CENTRE TABANT;مركزية تبانت;TABANT CENTRE com tabant cerc azilal;جماعة تبانت;0668248430;Azilal;Tadla - Azilal;Primaire
+ETAB_02584;CENTRE IFRAN;مركزية افران;DOUAR IFRAN;دوار إفران جماعة تبانت;0611215415;Azilal;Tadla - Azilal;Primaire
+ETAB_02585;CENTRE TALSNANTE;تلسنانت;DOUAR TALSNANTE AIT BOUGAMEZ;دوار تلسنانت ايت بوكماز;0661940707;Azilal;Tadla - Azilal;Primaire
+ETAB_02586;CENTRE ABACHKOU;مركزية اباشكو;DOUAR ABACHKOU;دوار اباشكو;0661940695;Azilal;Tadla - Azilal;Primaire
+ETAB_02587;CENTRE AIT M'ZALT;مركزية ايت امزالط;DOUAR AIT M'ZALT;دوار ايت امزالط جماعة ايت بواولي;062-16-84-70;Azilal;Tadla - Azilal;Primaire
+ETAB_02588;CENTRE IKHERKHOUDEN;مركزية اخرخوضن;DOUAR IKHARKOUDEN COMAGOUDI NLKHIR CERCAZILAL;دوار اخرخوضن;0661940688;Azilal;Tadla - Azilal;Primaire
+ETAB_02589;CENTRE AIT TAMETNA;مركزية ايت تمتنا;DOUAR AIT TAMETNA COM.AGOUDI NLKHAIR CERC.AZILAL;دوار ايت تمتنا جماعة اكوديد;068687811;Azilal;Tadla - Azilal;Primaire
+ETAB_02590;CENTRE TAABDIT;تعبديت;DOUAR TAABDIT com agoudi nlkhir cerc azilal;دوار تعبديت جماعة اكودي نلخير;0661940690;Azilal;Tadla - Azilal;Primaire
+ETAB_02591;CENTRE AIT SAID ASSAKA;مجموعة مدارس ايت سعيد اسكا;DOUAR AIT SAID ASSAKA;دوار ايت سعيد اسكا جماعة أكوديد;0661940691;Azilal;Tadla - Azilal;Primaire
+ETAB_02592;CENTRE TALHA;مركزية طلحة;DOUAR TALHA;دوار طلحة جماعة تامدة نومرصيد;066-07-35-65;Azilal;Tadla - Azilal;Primaire
+ETAB_02593;CENTRE AMERCID;مركزية أمرصيد;DOUAR AMERCID COM TAMDA CERC AZILAL;دوار أمرصيد جماعة تمدا;0661940709;Azilal;Tadla - Azilal;Primaire
+ETAB_02594;CENTRE TAMDA;مركزية تامدة;DOUAR TAMDA;دوار تامدة جماعة تامدة;0661940710;Azilal;Tadla - Azilal;Primaire
+ETAB_02595;CENTRE ZAOUIT AHNSAL;مركزية زاوية احنصال;ZAOUIT AHANSAL CENTRE;جماعة زاوية احنصال;0661940711;Azilal;Tadla - Azilal;Primaire
+ETAB_02596;CENTRE TIGHANIMIN;تيغانمين المركزية;DOUAR TIGHANIMIN;دوار تيغانمين زاوية احنصال;0661940712;Azilal;Tadla - Azilal;Primaire
+ETAB_02597;CENTRE TIGHIGHIT ZNATI;مركزية تغيغيت زناتي;DOUAR TIGHIGHIT ZNATI;دوار تغيغيت زناتي;0678401959;Azilal;Tadla - Azilal;Primaire
+ETAB_02598;CENTRE TISQUI;مركزية تسقي;TISQUI AIT AATAB;تسقي ايت اعتاب;0661940750;Azilal;Tadla - Azilal;Primaire
+ETAB_02599;CENTRE ASSAMSSIL;مركزية اسمسيل;DOUAR OULAD MAAMER;دوار اولاد معمر تسقي ايت اعتاب;0661940749;Azilal;Tadla - Azilal;Primaire
+ETAB_02600;CENTRE TAOUNZA;مركزية تاونزة;DOUAR TAOUNZA ait attab;دوار تاونزة ايت اعتاب;0661940748;Azilal;Tadla - Azilal;Primaire
+ETAB_02601;CENTRE AGHBALOU AIT TOTSS;مركزية اغبالو ايت طوطس;DOUAR AGHBALOU AIT TOTSS;دوار اغبالو ايت طوطس جماعة تاونزة ايت اعتاب;072-60-26-60;Azilal;Tadla - Azilal;Primaire
+ETAB_02602;CENTRE TAMRIGHTE;مركزية تمريغت;TAMRIGHTE AIT AATABE;دوار تمريغت ايت اعتاب;0661940746;Azilal;Tadla - Azilal;Primaire
+ETAB_02603;CENTRE AIT IAZEM;مركزية ايت اعزم;DOUAR AIT IAZAM COM TAOUNZA CERC BZOU;دوار ايت اعزم جماعة تاونزة;0666116933;Azilal;Tadla - Azilal;Primaire
+ETAB_02604;CENTRE AIT ATABE;مركزية ايت اعتاب;CITE ADMINISTRTIVE;الحي الإداري جماعة مولاي عيسى بن ادريس;010167170;Azilal;Tadla - Azilal;Primaire
+ETAB_02605;CENTRE SOUK LARBAA AIT ATTAB;مركزية سوق الاربعاء ايت اعتاب;CENTRE AIT ATTAB;مركز ايت اعتاب;0661940733;Azilal;Tadla - Azilal;Primaire
+ETAB_02606;CENTRE AIT WASTER;مركزية ايت واستر;DOUAR AIT WASTER AIT AATAB;دوار ايت واستر ايت اعتاب;0661940734;Azilal;Tadla - Azilal;Primaire
+ETAB_02607;CENTRE AIT IDIR NOUAMSA;مركزية ايت ايدير نوامسا;DOUAR AIT IDIR NOUAMSA;دوار ايت ايدير نوامسا;0661940735;Azilal;Tadla - Azilal;Primaire
+ETAB_02608;CENTRE MZIGAZ;م/م أمزيكاز المر كزية;DOUAR MZIGAZ COM BNI AYAT CERC BZOU;دوار امزيكاز جماعة بني عياط;0661940717;Azilal;Tadla - Azilal;Primaire
+ETAB_02609;CENTRE TANFARDA;م/م تنفردة;DOUAR TANFARDA;دوار تنفردة بني عياط;0677422962;Azilal;Tadla - Azilal;Primaire
+ETAB_02610;CENTRE LAAOUINA;مركزية لعوينة;DOUAR LAAOUINA;دوار لعوينة جماعة بني عياط;0661940852;Azilal;Tadla - Azilal;Primaire
+ETAB_02611;ECOLE TIZGUI;مدرسة تزكي المستقلة;CENTRE TIZGUI;مركزية تزكي بني عياط;0661940716;Azilal;Tadla - Azilal;Primaire
+ETAB_02612;CENTRE AIT YAHIA;مركزية ايت يحيى;DOUAR AIT YAHIA COM BNI AYAT CERC BZOU;دوار ايت يحيى بني عياط;0661940719;Azilal;Tadla - Azilal;Primaire
+ETAB_02613;CENTRE SIDI ALI BEN BRAHIM;مركزية سيدي علي بن ابراهيم;DOUAR AGARTE;دوار اكرط بني عياط;0661940720;Azilal;Tadla - Azilal;Primaire
+ETAB_02614;CENTRE IMADAHEN;مركزية امداحن;IMADAHEN COM BZOU CERC BZOU;م/م امداحن ابزو;0661940725;Azilal;Tadla - Azilal;Primaire
+ETAB_02615;CENTRE BAHI;مركزية باحي;BAHI COMBZOU CERCBZOU;باحي ابزو;068453348;Azilal;Tadla - Azilal;Primaire
+ETAB_02616;CENTRE AIT OUAGUEN;مركزية ايت واكن;DOUAR AIT OUAGUEN COM BZOU CERC BZOU;دوار ايت واكن ابزو;0668638829;Azilal;Tadla - Azilal;Primaire
+ETAB_02617;CENTRE AGHBALOU;مركزية اغبالو ابزو;AGHBALOU BZOU;اغبالو ابزو ابزو;0661940728;Azilal;Tadla - Azilal;Primaire
+ETAB_02618;CENTRE ZALGUEN;مركزية زالكن;DOUAR ZALGUEN COM BZOU;دوار زالكن ابزو;0661940729;Azilal;Tadla - Azilal;Primaire
+ETAB_02619;CENTRE ARFALA;مركزية ارفالة;ARFALA COM.ARFALA cercle bzou;مركزية ارفالة دوار ايت عصو;0661940737;Azilal;Tadla - Azilal;Primaire
+ETAB_02620;CENTRE AMASSINE;مركزية اماسين;DOUAR AMASSINE COMRFALA CERCBZOU;دوار اماسين;0661940738;Azilal;Tadla - Azilal;Primaire
+ETAB_02621;CENTRE AHL ELWAD;اهل الواد;DOUAR AHL ELOUAD;دوار اهل الواد ابزو;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02622;CENRTE AIT MALEK;مركزية ايت مالك;DOUAR AIT MALEK;دوار ايت مالك;0661940732;Azilal;Tadla - Azilal;Primaire
+ETAB_02623;CENTRE MASKAOUN;مسكاون;DOUAR MASKAOUN;دوار مسكاون بني حسان;0661940721;Azilal;Tadla - Azilal;Primaire
+ETAB_02624;CENTRE IBARAGHEN;ابراغن;DOUAR IBARAGHEN COM BNI HASSANE CERC BZOU;دوار ابراغن جماعة بني حسان;0661940722;Azilal;Tadla - Azilal;Primaire
+ETAB_02625;CENTRE TIRESTE;مركزية ترست;DOUAR TIREST;دوار ترست جماعة بني حسان;0661940723;Azilal;Tadla - Azilal;Primaire
+ETAB_02626;CENTRE TABIA;مركزية تابية;DOUAR TABIA;دوار تابية جماعة تابية;0661940741;Azilal;Tadla - Azilal;Primaire
+ETAB_02627;CENTRE TISLIT;مركزية تسليت;DOUAR TISLIT COM TABIA CERC BZOU;دوار تسليت جماعة تابية;0676429558;Azilal;Tadla - Azilal;Primaire
+ETAB_02628;CENTRE TAGALLA;مركزية تكلا;TAGALLA CENTRE COMTAGALLA CERCBZOU;مركزية تكلا;0661940714;Azilal;Tadla - Azilal;Primaire
+ETAB_02629;CENTRE OUZOUD;مركزية أزود;OUZOUD CENTRE;م/م أزود;0661940715;Azilal;Tadla - Azilal;Primaire
+ETAB_02630;CENTRE TANANAT;مركزية م/م تنانت;CENTRE DE TANANT;دوار تنانت;0661940743;Azilal;Tadla - Azilal;Primaire
+ETAB_02631;CENTRE AIT OUMRASSE;مركزية ايت امراس;DOUAR AIT OUMRASSE;دوار ايت امراس جماعة تنانت;0661940742;Azilal;Tadla - Azilal;Primaire
+ETAB_02632;CENTRE AIT NESS;ايت النص;DOUAR AIT NESS BOUHRAZEN;دوار ايت النص دائرة ابزو;052839857;Azilal;Tadla - Azilal;Primaire
+ETAB_02633;CENTRE TIZI N OUBADOU;مركزية تيزي نوبادو;DOUAR TIZI COM AIT BLAL CERC DEMNAT;دوار تيزي ايت بلال دمنات;0661940751;Azilal;Tadla - Azilal;Primaire
+ETAB_02634;CENTRE WAZENTE;مركزية وازنت;DOUAR WAZENTE;دوار وازنت جماعة واولى دمنات;0661940775;Azilal;Tadla - Azilal;Primaire
+ETAB_02635;CENTRE KHALLAD;مركزية خلاد;DOUAR KHALLAD;دوار خلاد جماعة ايت بلال دمنات;0661940752;Azilal;Tadla - Azilal;Primaire
+ETAB_02636;CENTRE OUAOULA;واولى;OUAOULA CENTRE;جما عة واولى دائرة دمنات;0661940776;Azilal;Tadla - Azilal;Primaire
+ETAB_02637;CENTRE BOUANTER;مركزية بوعنتر;DOUAR BOUANTER COM OUAOULA CERC DEMNATE;دوار بوعنتر جماعة واولى;0661940777;Azilal;Tadla - Azilal;Primaire
+ETAB_02638;CENTRE AMALOU;مركزية امالو;DOUAR tachwarite;دوار تشواريت جماعة واولى;0661940778;Azilal;Tadla - Azilal;Primaire
+ETAB_02639;CENTRE AIT MAJTEN;مركزية ايت ماجظن;KHMISS AIT MAJTEN;خميس ايت ماجظن;0661940753;Azilal;Tadla - Azilal;Primaire
+ETAB_02640;CENTRE WARIDE;مركزية وريد;DOUAR WARID Comait majeden cercdemnate;دوار وريد جماعة ايت ماجظن;0666763795;Azilal;Tadla - Azilal;Primaire
+ETAB_02641;CENTRE IFATTOUCHEN;مركزية افطوش;DOUAR TIZGUI KEROUAL COM AIT MAJDEN CERCLE DEMNATE;دوار ايت ماجظن دمنات;0661940755;Azilal;Tadla - Azilal;Primaire
+ETAB_02642;CENTRE AMOUGUEZ;مركزية اموكز;DOUAR AMOUGUEZ COM AITMAJEDEN CERC DEMNAT;دوار اموكز جماعة ايت ماجضن;0661940756;Azilal;Tadla - Azilal;Primaire
+ETAB_02643;CENTRE IWARIDEN;مركزية إيواريضن;DOUAR IWARIDEN;دوار ايواريضن دمنات;0671439734;Azilal;Tadla - Azilal;Primaire
+ETAB_02644;CENTRE TIGHADOUINE;مركزية تغدوين;DOUAR TIGHADOUINE;دوار تغدوين إيواريضن;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02645;CENTRE AZLAG;مركزية ازلاك;DOUAR AZLAG AIT ZIAD;دوار ازلاك ايت زياد جماعة سيدي بوالخلف;;Azilal;Tadla - Azilal;Primaire
+ETAB_02646;CENTRE IKISS;مركزية إكيس;DOUAR IKISS;دوار إكيس جماعة سيدي بوالخلف دمنات;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02647;CENTRE AIT ALI;مركزية ايت علي;DOUAR IZMAOUINE;دوار ازماون ايت شتاشن لوطا تفني;0661940789;Azilal;Tadla - Azilal;Primaire
+ETAB_02648;CENTRE TIZGUI;مركزية تزكي;DOUAR TIZGUI COM TIFNI CERC DEMNATE;دوار تزكي ايت شتاشن لوطا دمنات;0661940790;Azilal;Tadla - Azilal;Primaire
+ETAB_02649;CENTRE IMI N IFRI;مركزية إمي نفري;DOUAR AIT BOUZID;دوار ايت بو زيد جماعة تفني;0661940791;Azilal;Tadla - Azilal;Primaire
+ETAB_02650;CENTRE ALEMSA;مركزية المسا;DOUAR ALEMSA COM TIFNI CERC DEMNAT;دوار المسا جماعة تفني دمنات;0670679948;Azilal;Tadla - Azilal;Primaire
+ETAB_02651;CENTRE IMLIL;مركزية امليل;IMLIL CENTRE;الحي الإداري امليل دمنات;0661940771;Azilal;Tadla - Azilal;Primaire
+ETAB_02652;CENTRE BOUGHRARET;مركزية بوغرارت;DOUAR BOUGHRARET;مركزية بوغرارت جماعة إمليل دمنات;061940772;Azilal;Tadla - Azilal;Primaire
+ETAB_02653;CENTRE ESSOUR;مركزية السور;DOUAR ESSOUR;دوار السور امليل دمنات;0661940773;Azilal;Tadla - Azilal;Primaire
+ETAB_02654;CENTRE AIT MOUSSA;مركزية ايت موسى;DOUAR AIT MOUSSA;دوار ايت موسى دمنات;0661940760;Azilal;Tadla - Azilal;Primaire
+ETAB_02655;CENTRE ISSOUAL;مركزية اسوال;DOUAR ISSOUAL;دوار اسوال ايت امديس دمنات;0661940757;Azilal;Tadla - Azilal;Primaire
+ETAB_02656;CENTRE AIT TAMLIL;مركزية ايت تمليل;DOUAR AIT TAMLIL COM AIT TAMLIL CERC DEMNATE;دوار ايت تمليل دمنات;0661940766;Azilal;Tadla - Azilal;Primaire
+ETAB_02657;CENTRE TASGUENTE;مركزية تسكنت;DOUAR TASGUENTE;دوارتسكنت جماعة أيت أمديس;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02658;CENTRE TARGA;مركزية تاركا;DOUAR TARGA COM AIT OUMDIS CERCle DEMNATE;دوار تاركا جماعة ايت أمديس دمنات;0661940758;Azilal;Tadla - Azilal;Primaire
+ETAB_02659;CENTRE AIT MGOUN;مركزية ايت مكون;DOUAR TAGUELLAST;دوار إيمي نوارك ايت مكون ايت تمليل دمنات;0661940761;Azilal;Tadla - Azilal;Primaire
+ETAB_02660;centre ss megdaz;مركزية م/م مكداز;DOUAR MEGDAZ;دوار مكداز ايت تمليل;0652121325;Azilal;Tadla - Azilal;Primaire
+ETAB_02661;CENTRE ASSOUAL ISQEFEN;مركزية اسوال اسقيفن;DOUAR IMI LARBAA;دوار امي لاربع جماعة ايت تمليل;0661940763;Azilal;Tadla - Azilal;Primaire
+ETAB_02662;CENTRE TASLENT NOUMDIWAL;مركزية تسلنت نومديوال;DOUAR IMZWARNE COMMUNE AIT TAMLIL;دوار تسلنت نومديوال دمنات;0661940764;Azilal;Tadla - Azilal;Primaire
+ETAB_02663;CENTRE TASSAOUT;مركزية تساوت;BOUAACHIBA com anzou cerc demnat;جماعة انزو دمنات;0661940768;Azilal;Tadla - Azilal;Primaire
+ETAB_02664;CENTRE TAGUENDAFT;مركزية تكندافت;DOUAR TAGUENDAFT;دوار تكندافت دمنات;0661940769;Azilal;Tadla - Azilal;Primaire
+ETAB_02665;CENTRE ISKAJEN;مركزية اسكاجن;DOUAR ISKAJEN;دوار اسكاجن جماعة ابزو;0661940770;Azilal;Tadla - Azilal;Primaire
+ETAB_02666;CENTRE DAR ELJAKIR;مركزية دار الجاكير;DOUAR TAOURIRT;دوار دار الجاكير تيدلي فطواكة;0661940786;Azilal;Tadla - Azilal;Primaire
+ETAB_02667;CENTRE TIDLI;مركزية تيديلي;TIDILI FETOUAKA;جماعة تيديلي فطواكة;0648586297;Azilal;Tadla - Azilal;Primaire
+ETAB_02668;CENTRE SEMDEN;مركزية سمدن;DOUAR SEMDEN COMTIDLI FETOUAKA CERCDEMNATE;دوار سمدن فطواكة دمنات;0661940788;Azilal;Tadla - Azilal;Primaire
+ETAB_02669;CENTRE AHFOUR;مركزية م/م احفور;machyakhat ait ihda fetwaka crsy demnate;مشيخة ايت اهدى فطواكة جماعة سيدي يعقوب دمنات;0661940783;Azilal;Tadla - Azilal;Primaire
+ETAB_02670;CENTRE SIDI YAAKOUB;مركزية سيدي يغقوب;SIDI YAAKOUB COMSIDI YAAKOUB CERCDEMNATE;سيدي يعقوب جماعة سيدي يعقوب دائرة دمنات;0661940784;Azilal;Tadla - Azilal;Primaire
+ETAB_02671;CENTRE AIT MENSOUR;مركزية ايت منصور;DOUAR AIT MANSOUR;دوار ايت منصور جماعة سيدي يعقوب;0661940785;Azilal;Tadla - Azilal;Primaire
+ETAB_02672;CENTRE AIT IAAZA;مركزية ايت اعزة;DOUAR AIT IAAZA AFOURER;دوار ايت اعزة افورار;0661940796;Azilal;Tadla - Azilal;Primaire
+ETAB_02673;CENTRE AIT CHAIB;ايت شعيب;DOUAR AIT CHAIB COM AFOURAR CERC OUAOUIZEGHT;دوار ايت شعيب افورار;0661940797;Azilal;Tadla - Azilal;Primaire
+ETAB_02674;ECOLE TIMOULILT;مدرسة تيموليلت المختلطة;TIMOULILIT CENTRE;تيموليلت دائرة واويزغت;0661940820;Azilal;Tadla - Azilal;Primaire
+ETAB_02675;CENTRE AIT SRI;ايت اسري;DOUAR AIT SRI;دوار ايت اسري تيموليلت;0661940821;Azilal;Tadla - Azilal;Primaire
+ETAB_02676;CENTRE ANERGUI;مركزية انركي;ANERGUI CENTRE COM.ANERGUI CERC.OUAOUIZERTE;انركي المركز;0672996505;Azilal;Tadla - Azilal;Primaire
+ETAB_02677;CENTRE BIN ELWIDANE;بين الويدان;BIN ELWIDANE;بين الويدان;0661940802;Azilal;Tadla - Azilal;Primaire
+ETAB_02678;CENTRE AIT HELWANE;مركزية ايت حلوان;DOUAR AIT HELWANE;دوار ايت حلوان بين الويدان;;Azilal;Tadla - Azilal;Primaire
+ETAB_02679;CENTRE AGHBALOU;اغبالو نبوعلي المركزية;DOUAR INGUERT COM.BIN ALOUIDANE CERC.OUAOUIZERTE;دوار انكرت بين الويدان ازيلال;0661218277;Azilal;Tadla - Azilal;Primaire
+ETAB_02680;CENTRE ASKSI;مركزية إسكسي;DOUAR TAMDA COM ISSEKSI CERC OUAOUIZEGHT;دوار تامدة جماعة اسكسي;0662137335;Azilal;Tadla - Azilal;Primaire
+ETAB_02681;CENTRE SIDI MHEND OU MHEND;سيدي امحند اومحند;DOUAR AIT SIDI MHEND OUAOUIZERTH;دوار أيت سيدي امحند واويزغت;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02682;CENTRE ELHADADA;مركزية الحدادة;DOUAR ELHADADA;دوار الحدادة واويزغت;0668138279;Azilal;Tadla - Azilal;Primaire
+ETAB_02683;CENTRE AIT GUIRT;مركزية ايت كيرت;DOUAR AIT GUIRT;دوار ايت كيرت جماعة ايت واعرضى;0661940799;Azilal;Tadla - Azilal;Primaire
+ETAB_02684;CENTRE TIFERT;تيفرت نايت حمزة المركزية;DOUAR TIFERT N AIT HAMZA;دوار تيفرت نايت حمزة;O661940816;Azilal;Tadla - Azilal;Primaire
+ETAB_02685;CENTRE ARBIA OKABLI;مركزية اربعاء اقبلي;DOUAR ARBIA OKABLI COMMUNE AIT OKABLI;دوار اربعاء اقبلي جماعة آيت أقبلي;- - -;Azilal;Tadla - Azilal;Primaire
+ETAB_02686;CENTRE TAGLEFT;مجموعة مدارس تاكلفت;CITE ADMINISTRATIVE TAGLEFT;مركز تاكلفت واويزغت;0661940813;Azilal;Tadla - Azilal;Primaire
+ETAB_02687;CENTRE SIDI AZIZ;سيدي عزيز المركزية;DOUAR AIT SIDI AZIZ;دوار سيدي عزيز جماعة تاكلفت;0671739406;Azilal;Tadla - Azilal;Primaire
+ETAB_02688;CENTRE AIT TAMEJOUT;مركزية ايت تمجوط;DOUAR AIT TAMEJOUT;دوار ايت تمجوط جماعة تاكلفت دائرة واويزغت;0610544166;Azilal;Tadla - Azilal;Primaire
+ETAB_02689;CENTRE TABAROCHTE;مركزية تباروشت;DOUAR TAZEROUALT COMTABAROCHTE CERCOUAOUIZERTE;دوار تباروشت;0661940811;Azilal;Tadla - Azilal;Primaire
+ETAB_02690;CENTRE AIT MAZIGH;مجموعة مدارس ايت مازيغ;DOUAR AIT BAKHOUCHE;دوار ايت ايت باخوش المركزية;0661940798;Azilal;Tadla - Azilal;Primaire
+ETAB_02691;AIT ISSIMOUR;ايت سيمور;DOUAR AIT ISSIMOUR;دوار ايت سيمور جماعة ايت مازيغ;0661940798;Azilal;Tadla - Azilal;Primaire
+ETAB_02692;CENTRE TILOUGUIT;مركزية تيلوكيت;TILOUGUIT CENTRE COM TILOUGUIT CERC OUAOUIZEGHT;تيلوكيت المركز واويزغت;0661940817;Azilal;Tadla - Azilal;Primaire
+ETAB_02693;CENTRE IMI NOUARG;مركزية إمي نوارك;DOUAR IMI NOUREG COM TILOUGGUITE CERC OUAOUIZEGHT;دوار إمي نوارك جماعة تيلوكيت واويزغت;0661940818;Azilal;Tadla - Azilal;Primaire
+ETAB_02694;CENTRE AIT HSSAINE;ايت احساين;DOUAR AIT HSSAINE;دوار ايت احساين جماعة تيلوكيت;0661940819;Azilal;Tadla - Azilal;Primaire
+ETAB_02695;OUED EL MAKHAZINE;م.واد المخازن;HAY RMILA BENI MELLAL;بلدية بني ملال;0661059462;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02696;AL HAY ASSINAI;م. الحي الصناعي;AL HAY ASSINAI BENI MELLAL;بلدية بني ملال;0661940563;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02697;ESSAOMAA;م. الصومعة;HAY ESSAOUMAA BENI MELLAL;بلدية بني ملال;074909457;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02698;AZZAYTOUNA;م. الزيتونة;HAY SI SALEM BENI MELLAL;بلدية بني ملال;0661940565;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02699;AL IMAM CHAFIAI;م الإمام الشافعي;BOULEVARD CHAOUKI 2;بلدية بني ملال;0661940566;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02700;ECOLE 11 JANVIER;م 11 يناير;PLACE AYT TISLIT BENI MELLAL;بلدية بني ملال;0661940567;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02701;AL HOUDA ATLAS;م الهدى اطلس;HAY takadoum BENI MELLAL;بلدية بني ملال;074909459;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02702;BAB FTOUH;م باب افتوح;HAY BAB FTOUH BENI MELLAL;بلدية بني ملال;0661940569;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02703;AIN ASSERDOUNE;م عين اسردون;HAY MOHAMMADI RUE BAGHDAD BENI MELLAL;الحي المحمدي شارع بغداد بني ملال;0661940570;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02704;AL AMRYA;م العامرية;HAY AL AMRYA BENI MELLAL;بلدية بني ملال;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02705;MSALLA CHARKYA;م.المصلى الشرقية;BLED BEN ADDI BENI MELLAL;بلدية بني ملال;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02706;MOHAMMADYA;م المحمدية;HAY MEDIOULA BENI MELLAL;بلدية بني ملال;0661940572;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02707;OURYER;م اورير;OURYER BENI MELLAL;بلدية بني ملال;0661940573;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02708;AL MANDAR AL JAMIL;م المنظر الجميل;AL HAY AL IDARI BENI MELLAL;بلدية بني ملال;074909463;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02709;BAB FTOUH GARçONS;م.باب افتوح بنين;HAY BAB FTOUH BENI MELLAL;بلدية بني ملال;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02710;NAHDA;م النهضة;OULED HAMDANE BENI MELLAL;شارع ابن خلدون اولاد حمدان بني ملال;0661940575;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02711;AL KADI AYAD;م القاضي عياض;HAY HOUDA BENI MELLAL;بلدية بني ملال;0661940576;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02712;MSALLA AL GHARBYA;م المصلى الغربية;HAY BEN ADDI BENI MELLAL;بلدية بني ملال;0674909466;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02713;AL KASSIMYA;م القاسمية;HAY HOUDA BENI MELLAL;بلدية بني ملال;0661940578;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02714;IBNOU AL HAYTEM;م ابن الهيثم;OULAD AYAD BENI MELLAL;بلدية بني ملال;0661940579;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02715;KHALID IBNOU AL OUALID;م خالد بن الوليد;quartier elmohammadi 2 beni mellal;الحي المحمدي 2 بني ملال;0661940580;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02716;OTMAN IBNOU AFFANE;م عثمان بن عفان;HAY ELAMAL OULED HAMDANE BENI MELLAL;بلدية بني ملال;0661940581;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02717;ANWAL;م انوال;OULED AYAD BENI MELLAL;بلدية بني ملال;0661940582;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02718;DAKHLA;م الداخلة;RUE DAKHLA SOUK SEBT;بلدية سوق السبت;0661940624;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02719;ECOLE MOULAY RACHID;مدرسة مولاي رشيد;RUE HASSAN II SOUK SEBT;بلدية سوق السبت;0661940625;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02720;EL INARA;م الإنارة;SOUK SEBT;بلدية سوق السبت;074909479;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02721;AL IRFANE;م العرفان;SOUK SEBT;بلدية سوق السبت;0661940627;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02722;EL ANOUAR;م الأنوار;SOUK SEBT;بلدية سوق السبت;0661940628;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02723;ECOLE EL ANDALOUSS;م الأندلس;SOUK SEBT;بلدية سوق السبت;0661940629;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02724;AL IMAM MALEK;م الإمام مالك;HAY SAADA FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940596;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02725;ZERKTOUNI;م الزرقطوني;RUE MY DRISS FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940597;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02726;LAKOUACEM;م القواسم;HAY LAKOUCEM FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940598;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02727;IBNOU ROCHD;م ابن رشد;FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940599;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02728;EL KHANSA;م الخنساء;AL HAY AL IDARI FQUIH BEN SALAH;الحي الاداري الفقيه بن صالح;0661940600;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02729;IBNOU ZAYDOUNE;م ابن زيدون;FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940601;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02730;ERRAJA;م الرجاء;RUE MY DRISS FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940602;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02731;ALLAL BEN ABDELLAH;م علال بن ع الله;FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940603;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02732;AL IMAM AL BOUKHARI;م الإمام البخاري;FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940604;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02733;MOUSSA IBNOU NOUSSAYR;م موسى بن نصير;FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940605;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02734;OULED SIDI CHENANE 1;م.أولاد سيدي شنان 1;OULED CHENNANE FQUIH BEN SALAH;بلدية الفقيه بن صالح;0661940606;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02735;HASSAN IBNOU TABET;م حسان بن ثابت;HAY ZOUHOUR FQUIH BEN SALAH;حي الزهور بلدية الفقيه بن صالح;0661940607;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02736;SMARA;م السمارة;KASBA TADLA;بلدية قصبة تادلة;074909499;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02737;OBBAD EL MAJJATI;م عباد المجاطي;KASBA TADLA;بلدية قصبة تادلة;0661940613;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02738;ECOLE CENTRALE FILLES;م البنات المركزية;RUE SIDI BELKACEM KASBA TADLA;بلدية قصبة تادلة;0661940614;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02739;ABOU EL KASSIM CHARKI;م ابوالقاسم الشرقي;RUE SIDI BELKACEM KASBAT TADLA;بلدية قصبة تادلة;0661940615;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02740;SEMGUET;م سمكت;HAY BOUDRAE KASBA TADLA;بلدية قصبة تادلة;0661940616;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02741;OUM ERRABIE;م ام الربيع;HAY EL HAJRA KASBA TADLA;بلدية قصبة تادلة;0661940617;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02742;IBNOU ZOHR;م ابن زهر;BOULIVARD IBNOU ZOHR KASBA TADLA;بلدية قصبة تادلة;0661940618;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02743;IBN BATTOUTA;م ابن بطوطة;ZAOUIAT CHEIKH;بلدية زاوية الشيخ;0661940631;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02744;EL JADIDA ZAOUIAT CHEIKH;م الجديدة زاوية شيخ;RUE TAMDA ZAOUIAT CHEIKH;بلدية زاوية الشيخ;0678689951;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02745;OUM EL MOUMININE;م ام المؤمنين;CENTRE EL KSIBA;بلدية القصيبة;0661940592;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02746;EL KSIBA AL GHARBYA;م القصيبة الغربية;CENTRE EL KSIBA;بلدية القصيبة;0674909508;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02747;KSIBA CHARKYA;م القصيبة الشرقية;quartier administratif elksiba;الحي الاداري بالقصيبة;0661940594;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02748;CENTRALE OULED AYAD;م المركزية أ. عياد;CENTRE OULED AYAD;بلدية اولاد عياد;0661940620;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02749;ESSAFA;م الصفاء;OULED AYAD;بلدية اولاد عياد;0661940621;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02750;OULED GNAOU;م أولاد اكناو;OULED GNAOU;جماعة اولاد كناو;0661940636;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02751;OULED BOUBKER;م أولاد بوبكر;OULED BOUBKER COMMUNE OULED GNAOU;جماعة اولاد كناو;0661940637;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02752;ALI IBNOU ABI TALEB;م علي بن ابي طالب;OULED M BAREK;جماعة اولاد امبارك;0661940639;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02753;OULED MBAREK AUTONOME;م اولاد امبارك المستقلة;ROUTE TIMOULILTE OULED M BAREK;جماعة اولاد امبارك;074909517;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02754;OULED YAICH;م اولاد ايعيش;OULED YAICH CENTRE;جماعة اولاد إعيش;074909521;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02755;OUED DERNA;م وادي درنة;OULED YAICH CENTRE;جماعة اولاد إعيش;066888981;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02756;EL BAZZAZA;م البزازة;EL BAZZAZA COMMUNE OULED YAICH;جماعة اولاد إعيش;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02757;SIDI JABER;مدرسة سيدي جابر;SIDI JABER;جماعة سيدي جابر;0674909526;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02758;HAMZA IBNOU ABDELMOTTALEB;م حمزة بن عبد المطلب;SIDI JABER CENTRE;جماعة سيدي جابر;0661940648;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02759;OULED SI MIMOUNE;م أولاد سـي مـيـمـــون;OULED SI MIMOUNE COMMUNE SIDI JABER;جــمــاعــة ســيـدي جــابـــر;0661940649;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02760;ECOLE 6 NOVEMBRE;م 6 نونبر;DAR OULD ZIDOUH CENTRE;جماعة دار ولد زيدوح;0661940653;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02761;OULED ABDENBI;م اولاد عبد النبي;DAR OULD ZIDOUH CENTRE;جماعة دار ولد زيدوح;0661940654;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02762;HAD BUMOUSSA;م حد بوموسى;HAD BOUMOUSSA CENTRE;جماعة حد بوموسى;0661940658;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02763;OULED ATTOU;م أولاد عطو;OULED ATTOU COMMUNE SIDI HAMMADI;اولاد عطو جماعة سيدي حمادي;0661940870;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02764;OULED BOUAZZA;م أولاد بوعزة;OULED BOUAZZA COMMUNE OULED BOURAHMOUNE;جماعة اولاد بورحمون;0661940664;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02765;NGAR;م الـنـكــــار;NGAR COMMUNE SIDI AISSA BEN ALI;جماعة سيدي عيسى;0661940865;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02766;ECOLE OULED ZMAM;مدرسة اولاد ازمام;OULED ZMAM SOUK SEBT OULED NEMMA;جماعة اولاد ازمام - سوق السبت اولاد النمة;0661940670;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02767;HAL MARBAA;م اهل المربع;CENTRE HAL MARBAA COMMUNE HAL MARBAA;جماعة اهل المربع;0661940911;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02768;ecole fquih ben salah elgharbia;مدرسة الفقيه بن صالح الغربية;FQUIH ben salah elgharbia commune krifate;الفقيه بن صالح الغربية جماعة الكريفات;0661940914;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02769;ECOLE BRADIA CENTRE;م.الـــبـــراديـــــــة المركزية;CENTRE BRADIA COMMUNE BRADIA;جـمــاعـــة الـبـــراديـــــة;0661940905;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02770;OULED DRISS;م. اولاد ادريس;OULED DRISS COMMUNE BRADIA;جماعة البرادية;0661940906;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02771;OULED YOUSSEF;م اولاد يوسف;CENTRE OULED YOUSSEF COMMUNE OULED YOUSSEF;جماعة اولاد يوسف;0661940954;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02772;MGHILA CENTRE;مركزية امغيلة;MGHILA BENI MELLAL;بلدية بني ملال;0661940583;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02773;AIT TISLIT CENTRE;مركزية ايت تسليت;AIT TISLIT BENI MELLAL;بلدية بني ملال;074909477;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02774;ZAOUIAT CHEKH CENTRE;مركزية زاوية الشيخ;quartier TADAOUT;حي تداوت;0661940633;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02775;S/S OULED AYAD CENTRE;مركزية م/م أولاد عياد;OULED AYAD BENI MOUSSA;بلدية اولاد عياد;0661940622;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02776;LFATH CENTRE;مركزية الفتح;LFATH LAYAYTA COMMUNE OULED GNAOU;جماعة اولاد كناو;0661940638;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02777;DAHRA 2 CENTRE;مركزية الظهرة;DAHRA 2 COMMUNE OULED M BAREK;جماعة اولاد امبارك;0661940641;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02778;AIT BOUJOU CENTRE;مركزية ايت بوجو;AIT BOUJOU COMMUNE FOUM OUDI;جماعة فوم اودي;0674909519;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02779;AIT AMIR CENTRE;مركزية ايت عمير;AIT AMIR COMMUNE FOUM OUDI;جماعة فوم اودي;0661115753;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02780;ZOUAIR CENTRE;مركزية الزواير;ZOUAIR COMMUNE OULED YAICH;جماعة اولاد إعيش;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02781;OULED SIMOUR;اولاد السيمور;OULED SIMOUR COMMUNE OULED YAICH;جماعة اولاد إعيش;0661940646;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02782;KARYA NAMOUDAJYA CENTRE;مركزية القرية النموذجية;KARYA NAMOUDAJYA COMMUNE SIDI JABER;جماعة سيدي جابر;0661940650;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02783;BOUHJAR CENTRE;مركزية بوحجر;BOUHJAR COMMUNE SIDI JABER;جماعة سيدي جابر;0661940651;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02784;LAKRAKEB CENTRE;مركزية القراقب;LAKRAKEB 1 COMMUNE SIDI JABER;جماعة سيدي جابر;0661940652;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02785;LAMGHARIR CENTRE;مركزية المغارير;LAMGHARIR COMMUNE DAR OLD ZIDOUH;جماعة دار ولد زيدوح;0661940655;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02786;OULED SLIMANE CENTRE;مركزية أولاد اسليمان;OULED SLIMANE COMMUNE DAR OLD ZIDOUH;جماعة دار ولد زيدوح;0661940656;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02787;OULED NIFAOUI;أولاد النيفاوي;OULED NIFAOUI COMMUNE DAR OLD ZIDOUH;جماعة دار ولد زيدوح;0678749037;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02788;TARMAST CENTRE;مركزية تارماست;TARMAST COMMUNE HAD BOUMOUSSA;جماعة حد بوموسى;0661940659;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02789;OULED AL AFIA CENTRE;مركزية أولاد العافية;OULED EL AFYA COMMUNE HAD BOUMOUSSA;جماعة حد بوموسى;0661940660;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02790;OULED RMICH CENTRE;مركزية اولاد ارميش;OULRD RMICH COMMUNE HAD BOUMOUSSA;جماعة حد بوموسى;0661940661;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02791;CENTRE OULED AISSA ELOUAD;مركزية أولاد عيسى الواد;OULED AISSA COMMUNE HAD BOUMOUSSA;جماعة حد بوموسى;0661940661;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02792;OULED SOLTANE CENTRE;مركزية أولاد سلطان;OULED SOLTANE COMMUNE HAD BOUMOUSSA;جماعة حد بوموسى;0661940662;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02793;SAKIA AL HAMRA CENTRE;مركزية الساقية الحمراء;OULED MBAREK COMMUNE HAD BOUMOUSSA;جماعة حد بو موسى ، دائرة سوق السبت;0661940663;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02794;KRAZZA CENTRE;مركزية الكرازة;KRAZZA COMMUNE SIDI HAMMADI;جماعة سيدي حمادي;0661940871;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02795;OULED SAID CENTRE;مركزية أولاد سعيد;OULED SAID COMMUNE SIDI HAMMADI;جماعة سيدي حمادي;0661940872;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02796;LAHBABIS CENTRE;مركزية لحبابيس;LAHBABIS COMMUNE SIDI HAMMADI;جماعة سيدي حمادي;0661940873;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02797;EL MAGHREB EL ARABI;مركزية المغرب العربي;SIDI KHRISS COMMUNE SIDI HAMMADI;جماعة سيدي حمادي;0661940874;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02798;ROUAJEH CENTRE;مركزية الرواجح;ROUAJEH COMMUNE OULED BOURAHMOUNE;جماعة اولاد بورحمون;0661940665;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02799;OULED BOURAHMOUNE CENTRE;مركزية أولاد بورحمون;ComunE OULED BOURAHMOUNE;جماعة اولاد بورحمون;0661940666;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02800;OULED ILLOUL CENTRE;مركزية اولاد يلول;OULED ILLOUL COMMUNE OULED NACER;جماعة اولاد ناصر;0661940667;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02801;OULED JABRI CENTRE;مركزية اولاد الجابري;OULED JABRI COMMUNE OULED NACER;جماعة اولاد ناصر;074909550;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02802;OULED FREJ CENTRE;مركزية أولاد افرج;OULED FREJ COMMUNE OULED NACER;جماعة اولاد ناصر;074909551;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02803;LAKHLALTA;لخلالطة;LAKHLALTA COMMUNE OULED NACER;جماعة اولاد ناصر;0666205377;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02804;AIN ZERKA CENTRE;مركزية العين الزرقاء;CENTRE SIDI AISSA;جماعة سيدي عيسى;0661940866;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02805;OULED MRAH CENTRE;مركزية أولاد امراح;OULED MRAH COMMUNE SIDI ISSA BEN ALI;جماعة سيدي عيسى;0661940867;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02806;AL INBIATE CENTRE;مركزية الإنبعاث;CENTRE SIDI AISSA BEN ALI;جماعة سيدي عيسى;0661940868;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02807;DAROUA;مركزيةالدروة;DAROUA COMMUNE SIDI AISSA BEN ALI;جماعة سيدي عيسى;074909556;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02808;ALMARKAZ ALFILAHI CENTRE;مركزية المركز الفلاحي;ALMARKAZ ALFILAHI OZZIF COMMUNE OULED ZMAM;جماعة اولاد زمام;074909557;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02809;DAR EL FALLAH CENTRE;مركزية دار الفلاح;DAR EL FALLAH COMMUNE OULED ZMAM;جماعة اولاد زمام;074909558;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02810;MASGHOUNA CENTRE;مركزية مسغونة;MASGHOUNA COMMUNE OULED ZMAM;جماعة اولاد زمام;0661940673;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02811;LAMRABTA CENTRE;مركزية المرابطة;LAMRABTA COMMUNE OULED ZMAM;جماعة اولاد زمام;- - -;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02812;TAZIZAOUTE CENTRE;مركزية تازيزاوت;CENTRE AGHBALA;جماعة اغبالة;0661940875;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02813;MALWIYA CENTRE;مركزية ملوية;quartier administratif commune aghbala;الحي الإداري جماعة أغبالة;0661940876;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02814;TIZI CENTRE;مركزية تيزي نسلي;CENTRE TIZI NISLY COMMUNE TIZI NISLY;تيزي نسلي;0661940895;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02815;TIHOUNA AIT IDIR;مركزية تحونة ايت ايدير;TIHOUNA AIT IDIR COMMUNE TIZI N ISLY;تيزي نسلي;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02816;BOUTFERDA CENTRE;مركزية بوتفردة;BOUTFERDA COMMUNE BOUTFERDA;جماعة بوتفردة;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02817;TINGUERF CENTRE;م/م تنكارف;COMMUNE BOUTFERDA;جماعة بوتفردة;071332975;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02818;BEN CHARROU CENTRE;مركزية بن شرو;BEN CHEROU COMMUNE NAOUR;جماعة ناوور;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02819;NAOUR CENTRE;ناوور;CENTRE NAOUR COMMUNE NAOUR;جماعة ناوور;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02820;AIT IKKOU CENTRE;مركزية ايت ايكو;AIT IKKOU COMMUNE DIR EL KSIBA;جماعة دير القصيبة;074909562;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02821;OUSSAFROU CENTRE;مركزية اوصفرو;OUSFARROU COMMUNE DIR EL KSIBA;جماعة دير القصيبة;0661940882;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02822;IMHIOUACH CENTRE;مركزية امهواش;IMHIOUACH COMMUNE DIR EL KSIBA;امهواش جماعة دير القصيبة;074909563;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02823;TIFTUITE CENTRE;مركزية تفطيويت;TIFTUITE COMMUNE DIR EL KSIBA;جماعة دير القصيبة;074909564;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02824;IGHRAM LAALAM CENTRE;مركزية اغرم لعلام;IGHRAM LAALAM COMMUNE DIR EL KSIBA;جماعة دير القصيبة;074909565;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02825;FOUM EL ANCEUR CENTRE;مركزية فم العنصر;CENTRE FOUM EL ANCEUR;جماعة فم العنصر;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02826;ADOUZ CENTRE;مركزية ادوز;ADOUZ COMMUNE FOUM EL ANCEUR;أدوز جماعة فم العنصر;0661940887;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02827;AIN EL GHAZI;عين الغازي;AIN EL GHAZI COMMUNE BENI MELLAL;جماعة بني ملال;0661940966;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02828;TANOUGHA CENTRE;مركزية تانوغة;CENTRE TANOUGHA COMMUNE TANOUGHA;تانوغة;074909567;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02829;TAGHZIRT CENTRE;مركزية تاكزيرت;CENTRE TAGHZIRT COMMUNE TAGHZIRT;ايت وودي تاكزيرت;0661940890;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02830;FARIATA CENTRE;مركزية فرياطة;FARIATA COMMUNE TAGHZIRT;تاكزيرت;072547284;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02831;FOUM ZAOUIA CENTRE;مركزية فم الزاوية;FOUM ZAOUIA COMMUNE TAGHZIRT;تاكزيرت;0674909569;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02832;AIT HBIBI CENTRE;مركزية ايت حبيبي;AIT HBIBI COMMUNE TAGHZIRT;تاكزيرت;0661940893;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02833;TIBIHIT CENTRE;مركزية تبهيت;DOUAR TIBIHIT COMMUNE AIT OUM ELBAKHT;جماعة ايت ام البخت;0661940877;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02834;TARDA CENTRE;م/م طاردة;TARDA COMMUNE AIT OUM EL BEKHT;جماعة ايت ام البخت;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02835;OULED YAALA CENTRE;مركزية اولاد يعلى;OULED YAALA COMMUNE HAL MARBAA;جماعة اهل المربع;0661940912;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02836;OULED RGUIA CENTRE;مجموعة مدارس اولاد اركيعة;OULED RGUIAA COMMUNE HAL MARBAA;جماعة اهل المربع;0661940913;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02837;OULED ABDOUNE;مركزية اولاد عبدون;OULED ABDOUNE COMMUNE KRIFATE;جماعة الكريفات;0661940915;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02838;LAKRIFATE CENTRE;مركزية الكريفات;CENTRE LAKRIFATE COMMUNE LAKRIFATE;جماعة الكريفات;0661940916;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02839;OULED BOKHADDOU CENTRE;مركزية اولاد بوخدو;OULED BOKHADDOU COMMUNE KRIFATE;أولاد بوخدو - جماعة الكريفات;0661940917;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02840;LAGRINE;الكرين;LAGRINE COMMUNE FQUIH BEN SALAH;الكرين جماعة الفقيه بن صالح;- - -;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02841;OULED ABDELLAH CENTRE;مركزية اولاد عبد الله;OULED ABDELLAH COMMUNE AL KHALFIA;جماعة الخلفية;0661940897;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02842;OULED HASSOUNE CENTRE;مركزية اولاد حسون;OULED HASSOUNE COMMUNE AL KHALFIA;جماعة الخلفية;074909581;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02843;OULED GHANEM CENTRE;مركزية اولاد غانم;OULED GHANEM COMMUNE BRADIA;جماعة البرادية;074909583;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02844;OULED ALI CENTRE;مركزية اولاد علي;OULED ALI COMMUNE BRADIA;جماعة البرادية أولاد علي;0661940908;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02845;LAAJANNA CENTRE;مركزية العجانة;LAAJANNA COMMUNE BRADIA;جماعة البرادية;0661940909;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02846;HAL SOUSS 1 CENTRE;مركزية اهل سوس;HAL SOUSS 1 COMMUNE BRADIA;جماعة البرادية;0661940910;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02847;OULED ISSA CENTRE;مركزية اولاد عيسى;OULED ISSA COMMUNE BNI CHEGDALE;جماعة بني شكدال;0661940899;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02848;KHMIS CENTRE;مركزية الخميس;KHMIS COMMUNE BNI CHEGDALE;جماعة بني شكدال;0661940900;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02849;OULED AHMED CENTRE;مركزية اولاد احمد;OULED AHMED COMMUNE BNI CHEGDALE;جماعة بني شكدال;068497761;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02850;BNI OUKIL CENTRE;مركزية بني وكيل;CENTRE BNI OUKIL COMMUNE BNI OUKIL;بني وكيل;0661940902;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02851;OULED ZYANE 1 CENTRE;مركزية اولاد زيان;OULED ZYANE 1 COMMUNE BNI OUKIL;بني وكيل;0661940903;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02852;LACHHOUB 1 CENTRE;مركزيةالشهب;LACHHOUB 1 COMMUNE BNI OUKIL;بني وكيل;074909592;Fkih ben salah;Tadla - Azilal;Primaire
+ETAB_02853;GUETTAYA CENTRE;مركزية كطاية;CENTRE GUETTAYA COMMUNE GUETTAYA;جماعة كطاية;0661940918;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02854;MEJJATE CENTRE;مركزية مجاط;MEJJATE COMMUNE GUETTAYA;جماعة كطاية;0661940919;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02855;AIT ALI CENTRE;مركزية ايت علي;AIT ALI COMMUNE GUETTAYA;جماعة كطاية;;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02856;AIT ROUADI CENTRE;مركزية ايت الرواضي;AIT ROUADI COMMUNE SEMGUET;جماعة سمكت;074909598;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02857;ecole BERRAKA;مركزية براكة;COMMUNE KASBAT TADLA;حي براكة جماعة قصبة تادلة;0661940619;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02858;AIN BOUGHALIA;عين بوغالية;AIN BOUGHALIA COMMUNE SEMGUET;جماعة سمكت;- - -;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02859;OULED HMAMA CENTRE;مركزية اولاد احمامة;OULED HMAMA COMMUNE OULED YOUSSEF;جماعة اولاد يوسف;0661940922;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02860;OULED SMAIL CENTRE;مركزية اولاد اسماعيل;OULED SMAIL COMMUNE OULED SAID L OUED;جماعة اولاد اسعيد;0661940923;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02861;OULED SAID CENTRE;مركزية اولاد سعيد;CENTRE OULED SAID L OUED COMMUNE OULED SAID L OUED;جماعة اولاد اسعيد;0661940924;Beni Mellal;Tadla - Azilal;Primaire
+ETAB_02862;ECOLE IBN ZAIDOUNE;مدرسة ابن زيدون;RUE SIDI EL GHAZOUANI;زنقة سيدي الغزواني;023-29-13-23;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02863;S/S ERRAZI CENTRE;م/م الرازي المركزية;RUE HOUMANE FATOIKI COMMUNE BEN SLIMANE;زنقة حمان الفطواكي;0523-29-13-45;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02864;ECOLE EL JOULANE;مدرسة الجولان;HAY MOHAMMADI;الحي المحمدي;0523297235;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02865;ECOLE EL FADILA;مدرسة الفضيلة;AVENUE HASSAN 2 COMMUNE BEN SLIMANE;شارع الحسن الثاني;0523297341;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02866;ECOLE LALLA HASSNA;مدرسة الأميرة للا حسناء;AVENUE LALLA AICHA LES JARDINS;شارع للاعائشة حي الحدائق;06-722-251-56;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02867;ECOLE EL FARABI;مدرسة الفارابي;RUE DGHAGHIA COMMUNE BEN SLIMANE;زنقة الدغاغية;0523298591;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02868;ECOLE EL MOUSTAKBAL;مدرسة المستقبل;HAY LALLA MARIEM;حي للا مريم;0523298592;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02869;ECOLE ESSALAM;مدرسة السلام;RUE CASABLANCA HAY ESSALAM COMMUNE BEN SLIMANE;زنقة الدار البيضاء حي السلام;0523297355;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02870;ECOLE EL MOHAMMADIA;مدرسة المحمدية;AV ALLAL BEN ABDELLAH;شارع علال بن عبد الله;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02871;ECOLE ABDELLAH GUENNOUN;مدرسة عبد الله كنون;BOULEVARD BIR ANZARANE;شارع بئر انزران;0537745850;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02872;ECOLE IBN ROCHD;مدرسة ابن رشد;QUARTIER INDUSTRIEL;الحي الصناعي;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02873;S/S SEHB LAASSEL CENTRE;م/م سهب العسل المركزية;COMMUNE ZIAIDA BEN SLIMANE;جماعة الزيايدة;0641992193;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02874;MOULAY RACHID;مولاي رشيد;CENTRE BNI YAKHLEF COMMUNE BNI YAKHLEF;مركز بني يخلف جماعة بني يخلف;0523335165;Mohammadia;Grand Casablanca;Primaire
+ETAB_02875;ss EL WAHDA;م/م الوحدة;CENTRE BNI YAKHLEF COMMUNE BNI YAKHLEF;مركز بني يخلف جماعة بني يخلف;0670876026;Mohammadia;Grand Casablanca;Primaire
+ETAB_02876;S/S EL MAHATA CENTRE;م/م المحطة المركزية;DOUAR AAMARA KASBA COMMUNE BOUZNIKA;دوار اعمارة القصبة جماعة بوزنيقة;- -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02877;S/S FEDALATE CENTRE;م/م فضالات المركزية;JEMAA FEDALATE ROUTE 106 COMMUNE FDALATE;جمعة فضالات الطريق 106 جماعة فضالات;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02878;SS CAID HAMMOUDA CENTRE;م/م القائد حمودة المركزية;LAKHMIS HALLOUTA COMMUNE FEDALATE;دوار سوق الخميس جماعة فضالات;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02879;SS OULEDYAHYA CENTRE;م/م أولاد يحيى المركزية;DOUAR LAAOUANESSE COMMUNE OULED YAHYA LOUTA;دوار لعوانس جماعة اولاد يحيى لوطا;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02880;S/S ELWAHDA CENTRE;م/م الوحدة المركزية;DOUAR RHAHLA COMMUNE OULED YAHYA LOUTA;دوار الرحاحلة جماعة اولاد يحيى لوطا;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02881;S/S BENT ABBOU CENTRE;م/م بنت عبو المركزية;DOUAR BNI KARZAZ BENT ABBOU COMMUNE OULED YAHYA LO;دوار بني كرزاز بنت عبو جماعة اولاد يحيى لوطا;0641991635;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02882;SS HAD OULAD ZIANE CENTRE;م/م أحد أولاد زيان المركزية;HAD OULED ZIANE COMMUNE MOUALINE EL OUED;احد اولاد زيان جماعة موالين الواد;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02883;S/S OULED MOUMEN CENTRE;م/م اولاد مومن المركزية;DOUAR OULED MOUMEN COMMUNE MOUALINE EL OUED;دوار اولاد مومن جماعة موالين الواد;0641992101;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02884;S/S SIDI AHMED MAJDOUB CENTRE;م/م سيدي احمد المجدوب المركزية;SAHMED MAJDOUB COMMUNE MOUALINE EL OUED;سيدي احمد المجدوب جماعة موالين الواد;0672220293;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02885;S/S CAID EL MAKKI CENTRE;م/م القائد المكي المركزية;DOUAR OULED EL MEKI COMMUNE AHLAF;دوار القائد المكي جماعة احلاف;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02886;S/S DAR CHEIKH HAJJAJ CENTRE;م/م دار الشيخ حجاج المركزية;DAR CHAIKH HAJJAJ COMMUNE AHLAF;دار الشيخ حجاج جماعة احلاف;0672220377;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02887;S/S BIR KATARA CENTRE;م/م بئر قطارة المركزية;DOUAR braighite COMMUNE AHLAF;دوارابريغيث جماعة احلاف;0641991637;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02888;S/S AIN BOUCHENI CENTRE;م/م عين بوشني المركزية;DOUAR AIN BOUCHENI COMMUNE AHLAF;دوار عين بوشني جماعة احلاف;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02889;SS MELLILA CENTRE;م/م مليلة المركزية;CENTRE JEMAA MELLILA COMMUNE MELLILA;مركز جمعة مليلة جماعة مليلة;0523586086;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02890;S/S OULED AISSA CENTRE;م/م اولاد عيسى المركزية;DOUAR OULED OUDA COMMUNE MELLILA;دوار اولاد عودة جماعة مليلة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02891;S/S OULED CHAOUI CENTRE;م/م اولاد الشاوي المركزية;DOUAR OULED CHAOUI COMMUNE MELLILA;دوار اولاد الشاوي جماعة مليلة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02892;S/S LAKHBIZIYINE CENTRE;م/م الخبيزيين المركزية;DOUAR LAKHBIZYINE COMMUNE MELLILA;دوار الخبيزيين جماعة مليلة;O641992077;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02893;S/S TOUALAA CENTRE;م/م الطوالع المركزية;CENTRE TOUALAA COMMUNE OULED ALI TOUALAA;مركز الطوالع جماعة اولاد علي الطوالع;0641990755;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02894;SS AL INBIAAT Centre;م/م الانبعات المركزية;DOUAR MAKRATE COMMUNE OULED ALI TOUALAA;دوار المكرط جماعة اولاد علي الطوالع;0672220391;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02895;SS OULAD ALI CENTRE;م/م أولاد علي المركزية;DOUAR MGOUNE COMMUNE RDADNA OULED MALEK;دوار مكون جماعة الردادنة اولاد مالك;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02896;S/S OULED BEN SMAIL CENTRE;م/م اولاد بن اسماعيل المركزية;OULED BEN SMAIL COMMUNE RDADNA OULED MALEK;اولاد بن اسماعيل جماعة الردادنة اولاد مالك;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02897;S/S TLAT ZIAIDA CENTRE;م/م ثلاثاء الزيايدة المركزية;SOUK TLET ZIAIDA COMMUNE ZIAIDA;سوق ثلاثاء الزيايدة جماعة الزيايدة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02898;S/S AIN CHGUIGUA CENTRE;م/م عين الشكيكة المركزية;DOUAR CHGUIGUA COMMUNE ZIAIDA;دوار الشكيكة جماعة الزيايدة;0672225239;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02899;S/S AHAD FRIDE CENTRE;م/م احد فريد المركزية;DOUAR OULED YOUNESS COMMUNE ZIAIDA;دوار اولاد يونس جماعة الزيايدة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02900;SS AL FIDA Centre;م/م الفداء المركزية;DOUAR OULED KHLIFA COMMUNE ZIAIDA;دوار اولاد خليفة جماعة الزيايدة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02901;SS SEFROU CENTRE;م/م صفرو المركزية;DOUAR LAMCHAARYINE COMMUNE ziaida;دوارالمشعريين جماعة الزيايدة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02902;SS BENABETE CENTRE;م/م بنابت المركزية;DOUAR OULED TALEB COMMUNE ain tizgha;دوار اولاد الطالب جماعة عين تيزغة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02903;SS LABSABASS CENTRE;م/م لبسابس المركزية;DOUAR LAHSASNA LABSABASS COMMUNE ain tizgha;دوار لحساسنة لبسابس جماعة عين تيزغة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02904;S/S LAAYOUNE CENTRE;م/م العيون المركزية;DOUAR LAAYOUNE COMMUNE AIN TIZGHA;دوار العيون جماعة عين تيزغة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02905;SS AL MAJD Centre;م/م المجد المركزية;DOUAR EL KOUDIA COMMUNE AIN TIZGHA;دوار الكدية جماعة عين تيزغة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02906;SS BNI OURA CENTRE;م/م بني ورة المركزية;DOUAR BNI AISSI COMMUNE AIN TIZGHA;دوار بني عيسي جماعة عين تيزغة;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02907;S/S SIDI KHDIM CENTRE;م/م سيدي اخديم المركزية;DOUAR OULED AACHICH COMMUNE ECHERRAT;دوار اولاد عشيش جماعة الشراط;0672221280;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02908;S/S IBN TOUFAIL CENTRE;م/م ابن طفيل المركزية;CENTRE SIDI BETTACHE COMMUNE SIDI BETTACHE;مركز سيدي بطاش جماعة سيدي بطاش;0641992048;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02909;S/S FOUZAR CENTRE;م/م فوزار المركزية;FOUZAR COMMUNE SIDI BETTACHE;فوزار جماعة سيدي بطاش;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02910;SS AL MANSSOURIA CENTRE;م/م المنصورية المركزية;PONT BLONDAN COMMUNE MANSOURIA;قنطرة بلاتدان جماعة المنصورية;0523330036 -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02911;S/S JAPPOUJA;م/م الجبوجة;DOUAR BNI RACHED COMMUNE MANSOURIA;دوار بني راشد جماعة المنصورية;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02912;SS BNI AMEUR CENTRE;م/م بني عامر المركزية;DOUAR BNI AMEUR COMMUNE MANSOURIA;دوار بني عامر جماعة المنصورية;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02913;AIN TEKKI;عين تكي;DOUAR AIN TEKKI COMMUNE BNI YAKHLEF mohammedia;دوار عين تكي جماعة بني يخلف المحمدية;0672869345;Mohammadia;Grand Casablanca;Primaire
+ETAB_02914;SIDI MOUSSA BEN ALI;سيدي موسى بن علي;SIDI MOUSSA BEN ALI COMMUNE SIDI MOUSSA BEN ALI;سيدي موسى بن علي;0673272816;Mohammadia;Grand Casablanca;Primaire
+ETAB_02915;SIDI LARBI;سيدي العربي;SIDI LARBI COMMUNE SIDI MOUSSA BEN ALI;سيدي العربي جماعة س موسى بن علي;0673272804;Mohammadia;Grand Casablanca;Primaire
+ETAB_02916;SIDI MOUSSA EL MAJDOUB;سيدي موسى المجدوب;SIDI MOUSSA EL MAJDOUB COMMUNE SMOUSSA EL MAJDOUB;دوار س م المجدوب جماعة س م المجدوب;0673272830;Mohammadia;Grand Casablanca;Primaire
+ETAB_02917;OUM ERRAYATE;ام الرايات;rp 1 KM 254 COMMUNE SM EL MAJDOUB;ط ر رقم 1 كلم 25,4 جماعة سيدي موسى المجدوب;0523335887;Mohammadia;Grand Casablanca;Primaire
+ETAB_02918;S/S BIR ENNASRE CENTRE;م/م بئر النصر المركزية;CENTRE BIR ENNASR COMMUNE BIR ENNASR;مركز بئر النصر جماعة بئر النصر;0641991636;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02919;S/S SIDI MOUSSA CENTRE;م/م سيدي موسى المركزية;DOUAR SIDI MOUSSA COMMUNE BIR ENNASR;دوار سيدي موسى جماعة بئر النصر;- - -;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02920;S/S BIR EL MEKKI CENTRE;م/م بئر المكي المركزية;DOUAR OULAD CHMICHA COMMUNE BIR ENNASR;دوار أولاد اشميشة جماعة بئر النصر;0672225364;Benslimane;Chaouia - Ourdigha;Primaire
+ETAB_02921;BOULEMANE CENTRALE;بولمان المركزية;QUARTIER ADMINISTRATIF BOULEMANE CENTRE;الحي الاداري بولمان المركز;0660146550;Boulmane;Fès - Boulmane;Primaire
+ETAB_02922;ALLAL BEN ABDELLAH;علال بن عبد الله;BOULEMANE CENTRE;بولمان المركز;0660146551;Boulmane;Fès - Boulmane;Primaire
+ETAB_02923;YOUSSEF BEN TACHFINE;بوسف بن تاشفين;MISSOUR CENTRE Bd hassan 2;شارع الحسن الثاني مبسور المركز;0660146552;Boulmane;Fès - Boulmane;Primaire
+ETAB_02924;IBN ROCHD 1;ابن رشد 1;MISSOUR CENTRE;ميسور المركز;0660146553;Boulmane;Fès - Boulmane;Primaire
+ETAB_02925;EL FARABI;الفارابي;MISSOUR CENTRE;ميسور المركز;0660146554;Boulmane;Fès - Boulmane;Primaire
+ETAB_02926;IGLI;اكلي;HAY IGLI COMMUNE MISSOUR;حي اكلي جماعة ميسور;0660146555;Boulmane;Fès - Boulmane;Primaire
+ETAB_02927;EL AMAL;الامل;QUARTIER DELQODS COMMUNE MISSOUR;حي القدس جماعة ميسور;0660146557;Boulmane;Fès - Boulmane;Primaire
+ETAB_02928;IGLI AL JANOUBI;اكلي الجنوبي;DOUAR IGLI SUD COMMUNE MISSOUR;دوار اكلي الجنوبي جماعة ميسور;0660146558;Boulmane;Fès - Boulmane;Primaire
+ETAB_02929;OKBA BEN NAFIA;عقبة بن نافع;RUE TAOUNAT OUTAT EL HAJ CENTRE;زنقة تاونات اوطاط الحاج المركز;0660146559;Boulmane;Fès - Boulmane;Primaire
+ETAB_02930;MOULOUYA ELOUSTA;ملوية الوسطى;hay el harcha;حي الحرشة;0660146561;Boulmane;Fès - Boulmane;Primaire
+ETAB_02931;IMAM MALIK;الامام مالك;OUTAT EL HAJ CENTRE;اوطاط الحاج المركز;0660146562;Boulmane;Fès - Boulmane;Primaire
+ETAB_02932;HALIMA SAADIA;حليمة السعدية;OUTAT EL HAJ CENTRE;اوطاط الحاج المركز;0660146563;Boulmane;Fès - Boulmane;Primaire
+ETAB_02933;EL QUARTI;الكرطي;DOUAR EL QUARTI COMMUNE OUTAT EL HAJ;دوار الكرطي جماعة اوطاط الحاج;0660146564;Boulmane;Fès - Boulmane;Primaire
+ETAB_02934;IMMOUZZAR MARMOUCHA;ايموزار مرموشة;IMOUZER MARMOUCHA CENTRE;ايموزار مرموشة المركز;0660146565;Boulmane;Fès - Boulmane;Primaire
+ETAB_02935;TAZELMAT;تازلماط;AV HASSAN 1ER BOULEMANE COMMUNE BOULMANE;شارع الحسن الاول بولمان جماعة بولمان;0660146566;Boulmane;Fès - Boulmane;Primaire
+ETAB_02936;GUIGOU CENTRE;كيكو المركز;DOUAR AIT FRIGOU COMMUNE GUIGOU;دوار ايت فريكو جماعة كيكو;0660146567;Boulmane;Fès - Boulmane;Primaire
+ETAB_02937;TIGHBOULA;تيغبولة;DOUAR TIGHBOULA COMMUNE GUIGOU;دوارتيغبولة جماعة كيكو;0660146568;Boulmane;Fès - Boulmane;Primaire
+ETAB_02938;IFKIRNE;افقيرن;DOUAR AIT OUTMANE COMMUNE SARGHINA;دوار ايت عثمان جماعة سرغينة;0660146569;Boulmane;Fès - Boulmane;Primaire
+ETAB_02939;AIT BEN MOUSSA;ايت بنموسى;DOUAR TIGHARMATINE AIT BEN MOUSSA COMMUNE SERGHINA;دوار تيغرماتين ايت بنموسى حماعة سرغينة;0660146570;Boulmane;Fès - Boulmane;Primaire
+ETAB_02940;ENJIL AIT LAHCEN;انجيل ايت لحسن;ENJIL AIT LAHCEN CENTRE COMMUNE ENJIL;دوار انجيل ايت لحسن جماعة انجيل;0660146571;Boulmane;Fès - Boulmane;Primaire
+ETAB_02941;ENJIL IKHATARN;انجيل اختارن;ENJIL IKHATAREN CENTRE COMMUNE ENJIL;انجيل اختارن المركز جماعة انجيل;0660146572;Boulmane;Fès - Boulmane;Primaire
+ETAB_02942;AACHLOUJ;عشلوج;DOUAR AACHLOUJ COMMUNE ENJIL;دوار عشلوج جماعة انجيل;0660146573;Boulmane;Fès - Boulmane;Primaire
+ETAB_02943;AIT EL AAZ;ايت العز;AIT EL AAZ IMOUZER MARMOUCHA;ايت العز ايموزار مرموشة;0660146574;Boulmane;Fès - Boulmane;Primaire
+ETAB_02944;AIT MOUMMOU;ايت مومو;DOUAR AIT MOUMOU COMMUNE AIT BAZZA;دوار ايت مومو جماعة ايت بازة;0660146575;Boulmane;Fès - Boulmane;Primaire
+ETAB_02945;AIT IMANE;ايت ايمان;DOUAR AIT IMANE COMMUNE AIT BAZZA;دوار ايت ايمان جماعة ايت بازة;0660146576;Boulmane;Fès - Boulmane;Primaire
+ETAB_02946;ALMIS MARMOUCHA;الميس مرموشة;DOUAR ALMIS MARMOUCHA COMMUNE ALMIS MARMOUCHA;دوار الميس مرموشة جماعة الميس مرموشة;0660146579;Boulmane;Fès - Boulmane;Primaire
+ETAB_02947;OUAOULZEMT;واولزمت;DOUAR OUAOULZEMT COMMUNE TALZEMT;دوار واولزمت جماعة تالزمت;0660146580;Boulmane;Fès - Boulmane;Primaire
+ETAB_02948;ARANIOUB;ارانيوب;ARANIOUB CENTRE COMMUNE TALZEMT;ارانيوب المركز جماعة تالزمت;0660146581;Boulmane;Fès - Boulmane;Primaire
+ETAB_02949;EL MERS;المرس;EL MERS CENTRE;المرس المركز;0660146582;Boulmane;Fès - Boulmane;Primaire
+ETAB_02950;OUMJNIBA;ام اجنيبة;DOUAR OUM JNIBA COMMUNE EL MERS;دوار ام اجنيبة جماعة المرس;0660146583;Boulmane;Fès - Boulmane;Primaire
+ETAB_02951;AIT BEN CHRIF;ايت بن الشريف;DOUAR AIT BEN CHRIF COMMUNE EL MERS;دوار ايت بن الشريف جماعة المرس;0660146518;Boulmane;Fès - Boulmane;Primaire
+ETAB_02952;BOUAASSEM;بوعاصم;SKOURA CENTRE COMMUNE SKOURA M'DAZ;سكورة المركز جماعة سكورة امداز;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02953;ICH NAAKI;اشنعكي;DOUAR ICH NAAKI COMMUNE SKOURA M'DAZ;دوار اشنعكي جماعة سكورة امداز;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02954;SIDI MAHYOU;سيدي محيو;DOUAR SIDI MAHYOU COMMUNE SKOURA M DAZ;دوار سيدي محيو جماعة سكورة امداز;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02955;TAJJINE;تاجين;DOUAR TAJJINE COMMUNE SKOURA MDAZ;دوار تاجين جماعة سكورة امداز;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02956;LAKSABI CENTRE;لقصابي المركز;LAKSABI CENTRE COMMUNE LAKSABI MOULOUYA;لقصابي المركز جماعة لقصابي ملوية;035-58-13-27;Boulmane;Fès - Boulmane;Primaire
+ETAB_02957;AIT BLAL;ايت بلال;DOUAR AIT BLAL COMMUNE LAKSABI MOULOUYA;دوار ايت بلال جماعة لقصابي ملوية;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02958;ISSARRAREN;اسرارن;DOUAR ISSARRAREN COMMUNE LAKSABI MOULOUYA;دوار اسرارن جماعة لقصابي ملوية;0660146512;Boulmane;Fès - Boulmane;Primaire
+ETAB_02959;SAIDA;اسعيدة;DOUAR SAIDA COMMUNE KSABI MOULOUYA;دوار اسعيدة جماعة لقصابي ملوية;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02960;TAOURIRT;تاوريرت;DOUAR TAOURIRT COMMUNE KSABI MOULOUYA;دوار تاوريرت جماعة لقصابي ملوية;-0660146514;Boulmane;Fès - Boulmane;Primaire
+ETAB_02961;BOUSSELLAM;بوسلام;DOUAR BOUSSELLAM COMMUNE LAKSABI MOULOUYA;دوار بوسلام جماعة لقصابي ملوية;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02962;OUIZEGHT;ويزغت;DOUAR OUIZEGHT COMMUNE OUIZEGHT;دوار ويزغت جماعة ويزغت;0660146516;Boulmane;Fès - Boulmane;Primaire
+ETAB_02963;MAGDOUL OULAD YOUSSEF;مكدول اولاد يوسف;DOUAR MAGDOUL OULAD YOUSSEF COMMUNE OUIZEGHT;دوار مكدول اولاد يوسف جماعة ويزغت;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02964;TAGOURAST;تاكوراست;DOUAR TAGOURAST COMMUNE OUIZEGHT;دوار تاكوراست جماعة ويزغت;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02965;SIDI BOUTAYEB;سيدي بوطيب;DOUAR SIDI BOUTAYEB COMMUNE SIDI BOUTAYEB;دوار سيدي بوطيب جماعة سيدي بوطيب;0660146523;Boulmane;Fès - Boulmane;Primaire
+ETAB_02966;OULAD SGUIR;اولاد اسكير;DOUAR OULAD SGUIR COMMUNE SIDI BOUTAYEB;دوار اولاد اسكير جماعة سيدي بوطيب;0660146524;Boulmane;Fès - Boulmane;Primaire
+ETAB_02967;OULAD BOUZAZIA;اولاد بوزازية;DOUAR OULAD BOUZAZIA COMMUNE SIDI BOUTAYEB;دوار اولاد بوزازية جماعة سيدي بوطيب;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02968;OULAD BOUKHALFA;اولاد بوخالفة;DOUAR OULAD BOUKHALFA COMMUNE SIDI BOUTAYEB;دوار اولاد بوخالفة جماعة سيدي بوطيب;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02969;GAA JABER;كاع جابر;DOUAR GAA JABER COMMUNE SIDI BOUTAYEB;دوار كاع جابر جماعة سيدي بوطيب;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02970;OULAD ALI;اولاد علي;DOUAR OULAD ALI OU YOUSSEF;دوار اولاد علي اويوسف;0660146527;Boulmane;Fès - Boulmane;Primaire
+ETAB_02971;TSIOUANT SOUFLA;اتسيوانت السفلى;DOUAR TSIOUANT ESSOUFLA COMMUNE OULAD ALI OU YOUSS;دوار اتسيوانت السفلى جماعة اولاد علي اويوسف;0660146529;Boulmane;Fès - Boulmane;Primaire
+ETAB_02972;TSIOUANT AL OULYA;اتسيوانت العليا;DOUAR TSIOUANT AL OULYA COMMUNE OULAD ALI;دوار اتسيوانت العليا جماعة اولاد علي;0660146530;Boulmane;Fès - Boulmane;Primaire
+ETAB_02973;EL OURJANE;العرجان;DOUAR OULAD KADDOUR COMMUNE EL OURJANE;دوار اولاد قدور جماعة العرجان;0660146531;Boulmane;Fès - Boulmane;Primaire
+ETAB_02974;TASSA;تاسة;TASSA CENTRE COMMUNE EL OURJANE;تاسة المركز جماعة العرجان;0660146532;Boulmane;Fès - Boulmane;Primaire
+ETAB_02975;TISSAF;تيساف;TISSAF CENTRE COMMUNE TISSAF;تيساف المركز جماعة تيساف;0660146533;Boulmane;Fès - Boulmane;Primaire
+ETAB_02976;MALLAHA;الملاحة;DOUAR EL MALLAHA COMMUNE TISSAF;دوار الملاحة جماعة تيساف;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02977;OUTAT ZITOUN;اوطاط الزيتون;DOUAR OULAD MELLOUK COMUNE ERMILA;دوار اولاد ملوك جماعة الرميلة;0660146535;Boulmane;Fès - Boulmane;Primaire
+ETAB_02978;OULED AABBOU;اولاد عبو;DOUAR AHL OUTAT COMMUNE ERMILA;دوار اهل اوطاط جماعة الرميلة;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02979;TAGGOUR EL GHARBIA;تكور الغربية;DOUAR TAGGOUR COMMUNE ERMILA;دوار تكور جماعة الرميلة;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02980;TANDIT 1;تانديت 1;DOUAR TANDIT 18 COMMUNE LAFRITISSA;دوار تانديت 18 جماعة لقريطيسة;035686838;Boulmane;Fès - Boulmane;Primaire
+ETAB_02981;TANDIT 22;تانديت22;DOUAR TANDIT 22 COMMUNE LAFRITISSA;دوار تانديت 22 جماعة لفريطيسة;0660146538;Boulmane;Fès - Boulmane;Primaire
+ETAB_02982;TANDIT 30;تانديت30;DOUAR TANDIT 30 COMMUNE FRITISSA;دوار تانديت30 جماعة لفريطيسة;0660146539;Boulmane;Fès - Boulmane;Primaire
+ETAB_02983;TANDIT 26;تانديت26;DOUAR TANDIT 26 COMMUNE FRITISSA;دوار تانديت26 جماعة لفريطيسة;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02984;AAYOUCH;عيوش;DOUAR AAYOUCH COMMUNE FRITISSA;دوار عيوش جماعة لفريطيسة;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02985;ESKHOUNA;السخونة;DOUAR ESKHOUNA COMMUNE FRITISSA;دوار السخونة جماعة الفريطيسة;0660146541;Boulmane;Fès - Boulmane;Primaire
+ETAB_02986;TANDIT 11;تانديت 11;TANDIT 11 BP 67COMMUNE FRITISSA;تانديت11 ص.ب 67جماعة لفريطيسة;0535686824;Boulmane;Fès - Boulmane;Primaire
+ETAB_02987;TANDIT 14;تانديت 14;DOUAR TANDIT 14 COMMUNE FRITISSA;دوار تانديت 14 جماعة لفريطيسة;0663656460;Boulmane;Fès - Boulmane;Primaire
+ETAB_02988;BELSAFRAT;بلصفرات;DOUAR BELSAFRAT COMMUNE FRITISSA;دوار بلصفرات جماعة الفريطيسة;0671815521;Boulmane;Fès - Boulmane;Primaire
+ETAB_02989;LAFRITISSA;لفريطيسة;DOUAR LAFRITISSA COMMUNE FRITISSA;دوار لفريطيسة جماعة لفريطيسة;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02990;OULAD AAYD;اولاد عايد;DOUAR OULAD AAYD COMMUNE FRITISSA;دوار اولاد عايد جماعة لفريطيسة;0660146544;Boulmane;Fès - Boulmane;Primaire
+ETAB_02991;BELKASMAT;بلقاسمات;DOUAR BELKASMAT COMMUNE FRITISSA;دوار بلقاسمات جماعة لفريطيسة;0671815603;Boulmane;Fès - Boulmane;Primaire
+ETAB_02992;RAGGOU;ركو;DOUAR RAGGOU COMMUNE FRITISSA;دوار ركو جماعة لفريطيسة;- - -;Boulmane;Fès - Boulmane;Primaire
+ETAB_02993;EL BIKRI;البكري;AVENUE MOULAY LHASSAN AZEMMOUR;نهج مولاي الحسن الأول;68616837;El Jadida;Doukala - Abda;Primaire
+ETAB_02994;IBN HAMDISSE;ابن حمديس;AVENUE MOULAY eLHASSANE I AZEMMOUR;شارع مولاي الحسن الأول;0523347251;El Jadida;Doukala - Abda;Primaire
+ETAB_02995;LALLA AICHA EL BAHRIA;للا عائشة البحرية;BOULEVARD MOHAMED V AZEMMOUR;شارع محمد الخامس;063780658;El Jadida;Doukala - Abda;Primaire
+ETAB_02996;MAHDI IBN TOUMERT;المهدي بن تومرت;ROUTE DE LA PLAGE AZEMMOUR;طريق الشاطئ;0661224953;El Jadida;Doukala - Abda;Primaire
+ETAB_02997;EL FAKIH ERRADI;الفقيه الراضي;CITE EL AMAL RUE 8 AZEMMOUR;حي الأمل;0661129374;El Jadida;Doukala - Abda;Primaire
+ETAB_02998;EL IMAM MALEK;الإمام مالك;LOTISSEMENT OUM ERRABIAA AZEMMOUR;تجزئة أم الربيع;0661163942;El Jadida;Doukala - Abda;Primaire
+ETAB_02999;ETTRII MIXTE;التريعي مختلطة;BOULEVARD MOHAMED ETTRII EL JADIDA;شارع محمد التريعي;0661169562;El Jadida;Doukala - Abda;Primaire
+ETAB_03000;ETTRII FILLES;التريعي بنات;BOULEVARD 20 AOUT RUE SI MOHAMED ESSAADI EL JADIDA;شارع 20 غشت درب محمد الشيخ السعدي;0661349308;El Jadida;Doukala - Abda;Primaire

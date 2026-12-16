@@ -1,0 +1,604 @@
+[
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 4,
+    "nb_avec_telephone": 4
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 89,
+    "nb_avec_telephone": 77
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 212,
+    "nb_avec_telephone": 151
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 211,
+    "nb_avec_telephone": 174
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 51,
+    "nb_avec_telephone": 50
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 96,
+    "nb_avec_telephone": 90
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 255,
+    "nb_avec_telephone": 235
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 172,
+    "nb_avec_telephone": 169
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 46,
+    "nb_avec_telephone": 43
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 5,
+    "nb_avec_telephone": 3
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 99,
+    "nb_avec_telephone": 90
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 129,
+    "nb_avec_telephone": 60
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 246,
+    "nb_avec_telephone": 204
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 53,
+    "nb_avec_telephone": 49
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 4,
+    "nb_avec_telephone": 4
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 75,
+    "nb_avec_telephone": 72
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 178,
+    "nb_avec_telephone": 114
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 176,
+    "nb_avec_telephone": 100
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 45,
+    "nb_avec_telephone": 43
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 5,
+    "nb_avec_telephone": 5
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 190,
+    "nb_avec_telephone": 173
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 56,
+    "nb_avec_telephone": 41
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 451,
+    "nb_avec_telephone": 394
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 3,
+    "nb_avec_telephone": 3
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 123,
+    "nb_avec_telephone": 113
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 6,
+    "nb_avec_telephone": 3
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 47,
+    "nb_avec_telephone": 43
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 62,
+    "nb_avec_telephone": 55
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 107,
+    "nb_avec_telephone": 95
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 40,
+    "nb_avec_telephone": 37
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 21,
+    "nb_avec_telephone": 19
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 0
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 63,
+    "nb_avec_telephone": 56
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 19,
+    "nb_avec_telephone": 19
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 7,
+    "nb_avec_telephone": 7
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 165,
+    "nb_avec_telephone": 133
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 616,
+    "nb_avec_telephone": 395
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 311,
+    "nb_avec_telephone": 228
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 2,
+    "nb_avec_telephone": 0
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 84,
+    "nb_avec_telephone": 63
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 4,
+    "nb_avec_telephone": 4
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 135,
+    "nb_avec_telephone": 126
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 158,
+    "nb_avec_telephone": 131
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 527,
+    "nb_avec_telephone": 476
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 84,
+    "nb_avec_telephone": 80
+  },
+  {
+    "REGION": "Oued Ed - dhab - Lagouira",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 9,
+    "nb_avec_telephone": 9
+  },
+  {
+    "REGION": "Oued Ed - dhab - Lagouira",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 24,
+    "nb_avec_telephone": 22
+  },
+  {
+    "REGION": "Oued Ed - dhab - Lagouira",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 7,
+    "nb_avec_telephone": 7
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 152,
+    "nb_avec_telephone": 129
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 104,
+    "nb_avec_telephone": 83
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 342,
+    "nb_avec_telephone": 308
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 100,
+    "nb_avec_telephone": 86
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 35,
+    "nb_avec_telephone": 30
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 164,
+    "nb_avec_telephone": 151
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 617,
+    "nb_avec_telephone": 559
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 471,
+    "nb_avec_telephone": 409
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 8,
+    "nb_avec_telephone": 8
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 109,
+    "nb_avec_telephone": 102
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 7,
+    "nb_avec_telephone": 7
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 71,
+    "nb_avec_telephone": 65
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 101,
+    "nb_avec_telephone": 90
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 234,
+    "nb_avec_telephone": 217
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 38,
+    "nb_avec_telephone": 37
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 2,
+    "nb_avec_telephone": 2
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 133,
+    "nb_avec_telephone": 119
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 346,
+    "nb_avec_telephone": 254
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 330,
+    "nb_avec_telephone": 293
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 68,
+    "nb_avec_telephone": 62
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 4,
+    "nb_avec_telephone": 4
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 106,
+    "nb_avec_telephone": 97
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 297,
+    "nb_avec_telephone": 215
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 225,
+    "nb_avec_telephone": 188
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 48,
+    "nb_avec_telephone": 41
+  },
+  {
+    "REGION": "l'Oriental",
+    "CYCLE": "Collegial",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "l'Oriental",
+    "CYCLE": "Collegial",
+    "milieu": "Urbain",
+    "nb_etablissements": 116,
+    "nb_avec_telephone": 102
+  },
+  {
+    "REGION": "l'Oriental",
+    "CYCLE": "Primaire",
+    "milieu": "Rural",
+    "nb_etablissements": 144,
+    "nb_avec_telephone": 96
+  },
+  {
+    "REGION": "l'Oriental",
+    "CYCLE": "Primaire",
+    "milieu": "Urbain",
+    "nb_etablissements": 408,
+    "nb_avec_telephone": 330
+  },
+  {
+    "REGION": "l'Oriental",
+    "CYCLE": "Qualifiant",
+    "milieu": "Rural",
+    "nb_etablissements": 1,
+    "nb_avec_telephone": 1
+  },
+  {
+    "REGION": "l'Oriental",
+    "CYCLE": "Qualifiant",
+    "milieu": "Urbain",
+    "nb_etablissements": 69,
+    "nb_avec_telephone": 66
+  }
+]

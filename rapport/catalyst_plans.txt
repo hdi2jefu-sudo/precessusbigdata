@@ -1,0 +1,315 @@
+================================================================================
+PLANS D'EXECUTION CATALYST - PROJET BIG DATA SPARK (MENPS MAROC)
+================================================================================
+
+1. DEMONSTRATION DU PREDICATE PUSHDOWN ET DU COLUMN PRUNING (PARQUET)
+--------------------------------------------------------------------------------
+Requete :
+  SELECT ID_ETAB, NOM_ETABLISSENTFR, PROVINCE, CYCLE
+  FROM etablissements
+  WHERE REGION = 'Sous - Massa - Draa' AND milieu = 'Rural'
+
+Commentaire technique :
+- Column Pruning (Elagage de colonnes) : Dans l'operateur `Scan parquet`,
+  `ReadSchema` ne contient que les 6 colonnes strictement necessaires au filtre
+  et a la projection (`ID_ETAB`, `NOM_ETABLISSENTFR`, `PROVINCE`, `REGION`, `CYCLE`,
+  `milieu`). Les colonnes `NOM_ETABLISSENTAR`, `ADRESSEFR`, `ADRESSEAR`,
+  `TELEPHONE`, `has_phone` et `ingestion_ts` ne sont jamais lues depuis le disque.
+- Predicate Pushdown (Descente de predicats) : Dans `PushedFilters`, Spark
+  pousse les filtres `IsNotNull(REGION)`, `EqualTo(REGION, Sous - Massa - Draa)`,
+  `IsNotNull(milieu)` et `EqualTo(milieu, Rural)` directement au lecteur Parquet.
+  Les row-groups ne satisfaisant pas les statistiques min/max sont ignores avant
+  meme la deserialisation en memoire JVM.
+
+Plan Catalyst (mode='formatted') :
+== Physical Plan ==
+* Project (4)
++- * Filter (3)
+   +- * ColumnarToRow (2)
+      +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [6]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+Batched: true
+Location: MetadataLogFileIndex [/Users/zouhair/Documents/processus_bigdata/data/processed_parquet]
+PushedFilters: [EqualTo(REGION,Sous - Massa - Draa), EqualTo(milieu,Rural)]
+ReadSchema: struct<ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,REGION:string,CYCLE:string,milieu:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [6]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+
+(3) Filter [codegen id : 1]
+Input [6]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+Condition : ((REGION#7 = Sous - Massa - Draa) AND (milieu#10 = Rural))
+
+(4) Project [codegen id : 1]
+Output [4]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, CYCLE#8]
+Input [6]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+
+
+2. PLAN D'EXECUTION : RATIO D'ACCES AU SECONDAIRE PAR PROVINCE
+--------------------------------------------------------------------------------
+Commentaire technique :
+- `HashAggregate` en deux phases (partielle avant `Exchange` puis finale apres
+  `Exchange hashpartitioning(REGION, PROVINCE, 8)`), respectant
+  `spark.sql.shuffle.partitions = 8`.
+- `ReadSchema` ne lit que `PROVINCE`, `REGION`, `CYCLE`, `milieu`.
+
+Plan Catalyst (mode='formatted') :
+== Physical Plan ==
+AdaptiveSparkPlan (17)
++- == Final Plan ==
+   * Sort (11)
+   +- AQEShuffleRead (10)
+      +- ShuffleQueryStage (9), Statistics(sizeInBytes=9.9 KiB, rowCount=82)
+         +- Exchange (8)
+            +- * HashAggregate (7)
+               +- AQEShuffleRead (6)
+                  +- ShuffleQueryStage (5), Statistics(sizeInBytes=31.1 KiB, rowCount=320)
+                     +- Exchange (4)
+                        +- * HashAggregate (3)
+                           +- * ColumnarToRow (2)
+                              +- Scan parquet  (1)
++- == Initial Plan ==
+   Sort (16)
+   +- Exchange (15)
+      +- HashAggregate (14)
+         +- Exchange (13)
+            +- HashAggregate (12)
+               +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [4]: [PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+Batched: true
+Location: MetadataLogFileIndex [/Users/zouhair/Documents/processus_bigdata/data/processed_parquet]
+ReadSchema: struct<PROVINCE:string,REGION:string,CYCLE:string,milieu:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [4]: [PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+
+(3) HashAggregate [codegen id : 1]
+Input [4]: [PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [5]: [partial_sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END), partial_count(1), partial_sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)]
+Aggregate Attributes [5]: [sum#81L, sum#82L, sum#83L, count#84L, sum#85L]
+Results [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+
+(4) Exchange
+Input [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+Arguments: hashpartitioning(REGION#7, PROVINCE#6, 8), ENSURE_REQUIREMENTS, [plan_id=354]
+
+(5) ShuffleQueryStage
+Output [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+Arguments: 0
+
+(6) AQEShuffleRead
+Input [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+Arguments: coalesced
+
+(7) HashAggregate [codegen id : 2]
+Input [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [5]: [sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END), count(1), sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)]
+Aggregate Attributes [5]: [sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#57L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#58L, count(1)#59L, sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)#63L]
+Results [8]: [REGION#7, PROVINCE#6, sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L AS nb_primaire#50L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#57L AS nb_collegial#51L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#58L AS nb_qualifiant#52L, count(1)#59L AS total_etab#53L, round((cast((sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#57L + sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#58L) as double) / if ((cast(sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L as double) = 0.0)) null else cast(sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L as double)), 4) AS ratio_secondaire_primaire#54, round(((100.0 * cast(sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)#63L as decimal(20,0))) / cast(count(1)#59L as decimal(20,0))), 2) AS pct_rural#55]
+
+(8) Exchange
+Input [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: rangepartitioning(ratio_secondaire_primaire#54 ASC NULLS FIRST, nb_primaire#50L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=382]
+
+(9) ShuffleQueryStage
+Output [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: 1
+
+(10) AQEShuffleRead
+Input [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: coalesced
+
+(11) Sort [codegen id : 3]
+Input [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: [ratio_secondaire_primaire#54 ASC NULLS FIRST, nb_primaire#50L DESC NULLS LAST], true, 0
+
+(12) HashAggregate
+Input [4]: [PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [5]: [partial_sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END), partial_count(1), partial_sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)]
+Aggregate Attributes [5]: [sum#81L, sum#82L, sum#83L, count#84L, sum#85L]
+Results [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+
+(13) Exchange
+Input [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+Arguments: hashpartitioning(REGION#7, PROVINCE#6, 8), ENSURE_REQUIREMENTS, [plan_id=333]
+
+(14) HashAggregate
+Input [7]: [REGION#7, PROVINCE#6, sum#86L, sum#87L, sum#88L, count#89L, sum#90L]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [5]: [sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END), count(1), sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)]
+Aggregate Attributes [5]: [sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#57L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#58L, count(1)#59L, sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)#63L]
+Results [8]: [REGION#7, PROVINCE#6, sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L AS nb_primaire#50L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#57L AS nb_collegial#51L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#58L AS nb_qualifiant#52L, count(1)#59L AS total_etab#53L, round((cast((sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#57L + sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#58L) as double) / if ((cast(sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L as double) = 0.0)) null else cast(sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#56L as double)), 4) AS ratio_secondaire_primaire#54, round(((100.0 * cast(sum(CASE WHEN (milieu#10 = Rural) THEN 1 ELSE 0 END)#63L as decimal(20,0))) / cast(count(1)#59L as decimal(20,0))), 2) AS pct_rural#55]
+
+(15) Exchange
+Input [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: rangepartitioning(ratio_secondaire_primaire#54 ASC NULLS FIRST, nb_primaire#50L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=336]
+
+(16) Sort
+Input [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: [ratio_secondaire_primaire#54 ASC NULLS FIRST, nb_primaire#50L DESC NULLS LAST], true, 0
+
+(17) AdaptiveSparkPlan
+Output [8]: [REGION#7, PROVINCE#6, nb_primaire#50L, nb_collegial#51L, nb_qualifiant#52L, total_etab#53L, ratio_secondaire_primaire#54, pct_rural#55]
+Arguments: isFinalPlan=true
+
+
+3. PLAN D'EXECUTION : CLASSEMENT REGIONAL AVEC FENETRE RANK()
+--------------------------------------------------------------------------------
+Commentaire technique :
+- Double etape : agregation par `(REGION, PROVINCE)` puis repartitionnement par
+  `REGION` (`Exchange hashpartitioning(REGION, 8)`) et tri local
+  (`Sort [REGION ASC, total_etab DESC]`) avant l'operateur `Window` (`rank()`).
+
+Plan Catalyst (mode='formatted') :
+== Physical Plan ==
+AdaptiveSparkPlan (25)
++- == Final Plan ==
+   * Sort (16)
+   +- AQEShuffleRead (15)
+      +- ShuffleQueryStage (14), Statistics(sizeInBytes=8.0 KiB, rowCount=82)
+         +- Exchange (13)
+            +- Window (12)
+               +- * Sort (11)
+                  +- AQEShuffleRead (10)
+                     +- ShuffleQueryStage (9), Statistics(sizeInBytes=7.3 KiB, rowCount=82)
+                        +- Exchange (8)
+                           +- * HashAggregate (7)
+                              +- AQEShuffleRead (6)
+                                 +- ShuffleQueryStage (5), Statistics(sizeInBytes=28.6 KiB, rowCount=320)
+                                    +- Exchange (4)
+                                       +- * HashAggregate (3)
+                                          +- * ColumnarToRow (2)
+                                             +- Scan parquet  (1)
++- == Initial Plan ==
+   Sort (24)
+   +- Exchange (23)
+      +- Window (22)
+         +- Sort (21)
+            +- Exchange (20)
+               +- HashAggregate (19)
+                  +- Exchange (18)
+                     +- HashAggregate (17)
+                        +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [3]: [PROVINCE#6, REGION#7, CYCLE#8]
+Batched: true
+Location: MetadataLogFileIndex [/Users/zouhair/Documents/processus_bigdata/data/processed_parquet]
+ReadSchema: struct<PROVINCE:string,REGION:string,CYCLE:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [3]: [PROVINCE#6, REGION#7, CYCLE#8]
+
+(3) HashAggregate [codegen id : 1]
+Input [3]: [PROVINCE#6, REGION#7, CYCLE#8]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [4]: [partial_count(1), partial_sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)]
+Aggregate Attributes [4]: [count#154L, sum#155L, sum#156L, sum#157L]
+Results [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+
+(4) Exchange
+Input [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+Arguments: hashpartitioning(REGION#7, PROVINCE#6, 8), ENSURE_REQUIREMENTS, [plan_id=648]
+
+(5) ShuffleQueryStage
+Output [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+Arguments: 0
+
+(6) AQEShuffleRead
+Input [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+Arguments: coalesced
+
+(7) HashAggregate [codegen id : 2]
+Input [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [4]: [count(1), sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)]
+Aggregate Attributes [4]: [count(1)#128L, sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#129L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#130L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#131L]
+Results [6]: [REGION#7, PROVINCE#6, count(1)#128L AS total_etab#124L, sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#129L AS nb_primaire#125L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#130L AS nb_collegial#126L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#131L AS nb_qualifiant#127L]
+
+(8) Exchange
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: hashpartitioning(REGION#7, 8), ENSURE_REQUIREMENTS, [plan_id=692]
+
+(9) ShuffleQueryStage
+Output [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: 1
+
+(10) AQEShuffleRead
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: coalesced
+
+(11) Sort [codegen id : 3]
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: [REGION#7 ASC NULLS FIRST, total_etab#124L DESC NULLS LAST], false, 0
+
+(12) Window
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: [rank(total_etab#124L) windowspecdefinition(REGION#7, total_etab#124L DESC NULLS LAST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rang_regional#123], [REGION#7], [total_etab#124L DESC NULLS LAST]
+
+(13) Exchange
+Input [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: rangepartitioning(REGION#7 ASC NULLS FIRST, rang_regional#123 ASC NULLS FIRST, PROVINCE#6 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=731]
+
+(14) ShuffleQueryStage
+Output [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: 2
+
+(15) AQEShuffleRead
+Input [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: coalesced
+
+(16) Sort [codegen id : 4]
+Input [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: [REGION#7 ASC NULLS FIRST, rang_regional#123 ASC NULLS FIRST, PROVINCE#6 ASC NULLS FIRST], true, 0
+
+(17) HashAggregate
+Input [3]: [PROVINCE#6, REGION#7, CYCLE#8]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [4]: [partial_count(1), partial_sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), partial_sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)]
+Aggregate Attributes [4]: [count#154L, sum#155L, sum#156L, sum#157L]
+Results [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+
+(18) Exchange
+Input [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+Arguments: hashpartitioning(REGION#7, PROVINCE#6, 8), ENSURE_REQUIREMENTS, [plan_id=617]
+
+(19) HashAggregate
+Input [6]: [REGION#7, PROVINCE#6, count#158L, sum#159L, sum#160L, sum#161L]
+Keys [2]: [REGION#7, PROVINCE#6]
+Functions [4]: [count(1), sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END), sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)]
+Aggregate Attributes [4]: [count(1)#128L, sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#129L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#130L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#131L]
+Results [6]: [REGION#7, PROVINCE#6, count(1)#128L AS total_etab#124L, sum(CASE WHEN (CYCLE#8 = Primaire) THEN 1 ELSE 0 END)#129L AS nb_primaire#125L, sum(CASE WHEN (CYCLE#8 = Collegial) THEN 1 ELSE 0 END)#130L AS nb_collegial#126L, sum(CASE WHEN (CYCLE#8 = Qualifiant) THEN 1 ELSE 0 END)#131L AS nb_qualifiant#127L]
+
+(20) Exchange
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: hashpartitioning(REGION#7, 8), ENSURE_REQUIREMENTS, [plan_id=620]
+
+(21) Sort
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: [REGION#7 ASC NULLS FIRST, total_etab#124L DESC NULLS LAST], false, 0
+
+(22) Window
+Input [6]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L]
+Arguments: [rank(total_etab#124L) windowspecdefinition(REGION#7, total_etab#124L DESC NULLS LAST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rang_regional#123], [REGION#7], [total_etab#124L DESC NULLS LAST]
+
+(23) Exchange
+Input [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: rangepartitioning(REGION#7 ASC NULLS FIRST, rang_regional#123 ASC NULLS FIRST, PROVINCE#6 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=624]
+
+(24) Sort
+Input [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: [REGION#7 ASC NULLS FIRST, rang_regional#123 ASC NULLS FIRST, PROVINCE#6 ASC NULLS FIRST], true, 0
+
+(25) AdaptiveSparkPlan
+Output [7]: [REGION#7, PROVINCE#6, total_etab#124L, nb_primaire#125L, nb_collegial#126L, nb_qualifiant#127L, rang_regional#123]
+Arguments: isFinalPlan=true

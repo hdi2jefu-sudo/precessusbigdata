@@ -1,0 +1,740 @@
+[
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "PROVINCE": "Settat",
+    "total_etab": 210,
+    "nb_primaire": 169,
+    "nb_collegial": 24,
+    "nb_qualifiant": 17,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "PROVINCE": "Khouribga",
+    "total_etab": 177,
+    "nb_primaire": 124,
+    "nb_collegial": 36,
+    "nb_qualifiant": 17,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "PROVINCE": "Berrechid",
+    "total_etab": 103,
+    "nb_primaire": 73,
+    "nb_collegial": 18,
+    "nb_qualifiant": 12,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Chaouia - Ourdigha",
+    "PROVINCE": "Benslimane",
+    "total_etab": 77,
+    "nb_primaire": 57,
+    "nb_collegial": 15,
+    "nb_qualifiant": 5,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "PROVINCE": "El Jadida",
+    "total_etab": 192,
+    "nb_primaire": 144,
+    "nb_collegial": 33,
+    "nb_qualifiant": 15,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "PROVINCE": "Safi",
+    "total_etab": 181,
+    "nb_primaire": 132,
+    "nb_collegial": 33,
+    "nb_qualifiant": 16,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "PROVINCE": "Sidi bennour",
+    "total_etab": 121,
+    "nb_primaire": 94,
+    "nb_collegial": 18,
+    "nb_qualifiant": 9,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Doukala - Abda",
+    "PROVINCE": "Youssoufia",
+    "total_etab": 76,
+    "nb_primaire": 57,
+    "nb_collegial": 13,
+    "nb_qualifiant": 6,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "PROVINCE": "Fès",
+    "total_etab": 255,
+    "nb_primaire": 161,
+    "nb_collegial": 61,
+    "nb_qualifiant": 33,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "PROVINCE": "Sefrou",
+    "total_etab": 107,
+    "nb_primaire": 79,
+    "nb_collegial": 18,
+    "nb_qualifiant": 10,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "PROVINCE": "Boulmane",
+    "total_etab": 105,
+    "nb_primaire": 81,
+    "nb_collegial": 16,
+    "nb_qualifiant": 8,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Fès - Boulmane",
+    "PROVINCE": "Moulay Yacoub",
+    "total_etab": 66,
+    "nb_primaire": 54,
+    "nb_collegial": 9,
+    "nb_qualifiant": 3,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "PROVINCE": "Kenitra",
+    "total_etab": 231,
+    "nb_primaire": 168,
+    "nb_collegial": 40,
+    "nb_qualifiant": 23,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "PROVINCE": "Sidi Kacem",
+    "total_etab": 164,
+    "nb_primaire": 122,
+    "nb_collegial": 25,
+    "nb_qualifiant": 17,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Gharb - Chrarda - Beni Hssen",
+    "PROVINCE": "Sidi slimane",
+    "total_etab": 84,
+    "nb_primaire": 64,
+    "nb_collegial": 14,
+    "nb_qualifiant": 6,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Sidi Bernoussi",
+    "total_etab": 113,
+    "nb_primaire": 65,
+    "nb_collegial": 28,
+    "nb_qualifiant": 20,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Casablanca Anfa",
+    "total_etab": 92,
+    "nb_primaire": 54,
+    "nb_collegial": 25,
+    "nb_qualifiant": 13,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Ain Sebaa_Hay Mohammadi",
+    "total_etab": 85,
+    "nb_primaire": 53,
+    "nb_collegial": 20,
+    "nb_qualifiant": 12,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Mohammadia",
+    "total_etab": 81,
+    "nb_primaire": 52,
+    "nb_collegial": 16,
+    "nb_qualifiant": 13,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Nouaceur",
+    "total_etab": 81,
+    "nb_primaire": 58,
+    "nb_collegial": 13,
+    "nb_qualifiant": 10,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Hay Hassani",
+    "total_etab": 77,
+    "nb_primaire": 45,
+    "nb_collegial": 20,
+    "nb_qualifiant": 12,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Moulay R'chid_Sidi Otmane",
+    "total_etab": 77,
+    "nb_primaire": 46,
+    "nb_collegial": 21,
+    "nb_qualifiant": 10,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Al fida_Mers Sultan",
+    "total_etab": 74,
+    "nb_primaire": 46,
+    "nb_collegial": 18,
+    "nb_qualifiant": 10,
+    "rang_regional": 8
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Ben Msik",
+    "total_etab": 52,
+    "nb_primaire": 32,
+    "nb_collegial": 11,
+    "nb_qualifiant": 9,
+    "rang_regional": 9
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Mediouna",
+    "total_etab": 51,
+    "nb_primaire": 31,
+    "nb_collegial": 11,
+    "nb_qualifiant": 9,
+    "rang_regional": 10
+  },
+  {
+    "REGION": "Grand Casablanca",
+    "PROVINCE": "Ain Chok",
+    "total_etab": 45,
+    "nb_primaire": 25,
+    "nb_collegial": 12,
+    "nb_qualifiant": 8,
+    "rang_regional": 11
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "PROVINCE": "Guelmim",
+    "total_etab": 100,
+    "nb_primaire": 61,
+    "nb_collegial": 20,
+    "nb_qualifiant": 19,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "PROVINCE": "Tata",
+    "total_etab": 85,
+    "nb_primaire": 63,
+    "nb_collegial": 13,
+    "nb_qualifiant": 9,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "PROVINCE": "Tantan",
+    "total_etab": 35,
+    "nb_primaire": 21,
+    "nb_collegial": 8,
+    "nb_qualifiant": 6,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "PROVINCE": "Es - smara",
+    "total_etab": 22,
+    "nb_primaire": 13,
+    "nb_collegial": 6,
+    "nb_qualifiant": 3,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Guelmim - Es - smara",
+    "PROVINCE": "Assa Zag",
+    "total_etab": 20,
+    "nb_primaire": 11,
+    "nb_collegial": 6,
+    "nb_qualifiant": 3,
+    "rang_regional": 5
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "PROVINCE": "Laayoune",
+    "total_etab": 75,
+    "nb_primaire": 46,
+    "nb_collegial": 14,
+    "nb_qualifiant": 15,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "PROVINCE": "Boujdour",
+    "total_etab": 20,
+    "nb_primaire": 12,
+    "nb_collegial": 5,
+    "nb_qualifiant": 3,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Laayoune - Boujdour - Sakia Al Hamra",
+    "PROVINCE": "Tarfaya",
+    "total_etab": 9,
+    "nb_primaire": 6,
+    "nb_collegial": 2,
+    "nb_qualifiant": 1,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "PROVINCE": "Marrakech",
+    "total_etab": 317,
+    "nb_primaire": 218,
+    "nb_collegial": 63,
+    "nb_qualifiant": 36,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "PROVINCE": "Al Haouz",
+    "total_etab": 204,
+    "nb_primaire": 170,
+    "nb_collegial": 23,
+    "nb_qualifiant": 11,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "PROVINCE": "Chichaoua",
+    "total_etab": 191,
+    "nb_primaire": 165,
+    "nb_collegial": 17,
+    "nb_qualifiant": 9,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "PROVINCE": "Essaouira",
+    "total_etab": 191,
+    "nb_primaire": 154,
+    "nb_collegial": 27,
+    "nb_qualifiant": 10,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "PROVINCE": "El Kelaa Des Sraghna",
+    "total_etab": 157,
+    "nb_primaire": 117,
+    "nb_collegial": 27,
+    "nb_qualifiant": 13,
+    "rang_regional": 5
+  },
+  {
+    "REGION": "Marrakech - Tensift - Al Haouz",
+    "PROVINCE": "Rehamna",
+    "total_etab": 125,
+    "nb_primaire": 103,
+    "nb_collegial": 15,
+    "nb_qualifiant": 7,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "PROVINCE": "Meknes",
+    "total_etab": 245,
+    "nb_primaire": 168,
+    "nb_collegial": 47,
+    "nb_qualifiant": 30,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "PROVINCE": "Errachidia",
+    "total_etab": 209,
+    "nb_primaire": 158,
+    "nb_collegial": 33,
+    "nb_qualifiant": 18,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "PROVINCE": "Khenifra",
+    "total_etab": 154,
+    "nb_primaire": 124,
+    "nb_collegial": 16,
+    "nb_qualifiant": 14,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "PROVINCE": "Midelt",
+    "total_etab": 137,
+    "nb_primaire": 111,
+    "nb_collegial": 16,
+    "nb_qualifiant": 10,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "PROVINCE": "El Hajeb",
+    "total_etab": 91,
+    "nb_primaire": 70,
+    "nb_collegial": 14,
+    "nb_qualifiant": 7,
+    "rang_regional": 5
+  },
+  {
+    "REGION": "Meknès - Tafilalet",
+    "PROVINCE": "Ifrane",
+    "total_etab": 73,
+    "nb_primaire": 54,
+    "nb_collegial": 13,
+    "nb_qualifiant": 6,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "Oued Ed - dhab - Lagouira",
+    "PROVINCE": "Oued Ed - dahab",
+    "total_etab": 36,
+    "nb_primaire": 22,
+    "nb_collegial": 8,
+    "nb_qualifiant": 6,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Oued Ed - dhab - Lagouira",
+    "PROVINCE": "Aousserd",
+    "total_etab": 4,
+    "nb_primaire": 2,
+    "nb_collegial": 1,
+    "nb_qualifiant": 1,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "PROVINCE": "Salé",
+    "total_etab": 230,
+    "nb_primaire": 135,
+    "nb_collegial": 56,
+    "nb_qualifiant": 39,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "PROVINCE": "Khemisset",
+    "total_etab": 196,
+    "nb_primaire": 151,
+    "nb_collegial": 29,
+    "nb_qualifiant": 16,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "PROVINCE": "Rabat",
+    "total_etab": 137,
+    "nb_primaire": 82,
+    "nb_collegial": 33,
+    "nb_qualifiant": 22,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Rabat - Salé - Zemmour - Zaer",
+    "PROVINCE": "Skhirate Temara",
+    "total_etab": 136,
+    "nb_primaire": 78,
+    "nb_collegial": 34,
+    "nb_qualifiant": 24,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Taroudant",
+    "total_etab": 338,
+    "nb_primaire": 277,
+    "nb_collegial": 38,
+    "nb_qualifiant": 23,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Tinghir",
+    "total_etab": 159,
+    "nb_primaire": 122,
+    "nb_collegial": 24,
+    "nb_qualifiant": 13,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Agadir Ida Outanane",
+    "total_etab": 155,
+    "nb_primaire": 105,
+    "nb_collegial": 33,
+    "nb_qualifiant": 17,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Ouarzazate",
+    "total_etab": 143,
+    "nb_primaire": 120,
+    "nb_collegial": 16,
+    "nb_qualifiant": 7,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Chtouka Ait Baha",
+    "total_etab": 138,
+    "nb_primaire": 110,
+    "nb_collegial": 18,
+    "nb_qualifiant": 10,
+    "rang_regional": 5
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Zagoura",
+    "total_etab": 137,
+    "nb_primaire": 96,
+    "nb_collegial": 24,
+    "nb_qualifiant": 17,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Tiznit",
+    "total_etab": 126,
+    "nb_primaire": 103,
+    "nb_collegial": 12,
+    "nb_qualifiant": 11,
+    "rang_regional": 7
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Inzegane Ait Melloul",
+    "total_etab": 124,
+    "nb_primaire": 83,
+    "nb_collegial": 27,
+    "nb_qualifiant": 14,
+    "rang_regional": 8
+  },
+  {
+    "REGION": "Sous - Massa - Draa",
+    "PROVINCE": "Sidi ifni",
+    "total_etab": 84,
+    "nb_primaire": 72,
+    "nb_collegial": 7,
+    "nb_qualifiant": 5,
+    "rang_regional": 9
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "PROVINCE": "Azilal",
+    "total_etab": 197,
+    "nb_primaire": 152,
+    "nb_collegial": 33,
+    "nb_qualifiant": 12,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "PROVINCE": "Beni Mellal",
+    "total_etab": 136,
+    "nb_primaire": 99,
+    "nb_collegial": 19,
+    "nb_qualifiant": 18,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Tadla - Azilal",
+    "PROVINCE": "Fkih ben salah",
+    "total_etab": 119,
+    "nb_primaire": 84,
+    "nb_collegial": 26,
+    "nb_qualifiant": 9,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "Tanger Assilah",
+    "total_etab": 197,
+    "nb_primaire": 141,
+    "nb_collegial": 38,
+    "nb_qualifiant": 18,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "Larache",
+    "total_etab": 165,
+    "nb_primaire": 134,
+    "nb_collegial": 21,
+    "nb_qualifiant": 10,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "Tetouan",
+    "total_etab": 163,
+    "nb_primaire": 122,
+    "nb_collegial": 28,
+    "nb_qualifiant": 13,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "Chefchaouen",
+    "total_etab": 158,
+    "nb_primaire": 129,
+    "nb_collegial": 18,
+    "nb_qualifiant": 11,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "Ouezzane",
+    "total_etab": 110,
+    "nb_primaire": 85,
+    "nb_collegial": 14,
+    "nb_qualifiant": 11,
+    "rang_regional": 5
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "M'diq Fnidaq",
+    "total_etab": 51,
+    "nb_primaire": 35,
+    "nb_collegial": 10,
+    "nb_qualifiant": 6,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "Tanger - Tetouan",
+    "PROVINCE": "Fahs Anjra",
+    "total_etab": 36,
+    "nb_primaire": 30,
+    "nb_collegial": 6,
+    "nb_qualifiant": 0,
+    "rang_regional": 7
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "PROVINCE": "Taounate",
+    "total_etab": 231,
+    "nb_primaire": 179,
+    "nb_collegial": 39,
+    "nb_qualifiant": 13,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "PROVINCE": "Taza",
+    "total_etab": 200,
+    "nb_primaire": 154,
+    "nb_collegial": 30,
+    "nb_qualifiant": 16,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "PROVINCE": "Al Houceima",
+    "total_etab": 182,
+    "nb_primaire": 134,
+    "nb_collegial": 33,
+    "nb_qualifiant": 15,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "Taza - Al Hoceima - Taounate",
+    "PROVINCE": "Guercif",
+    "total_etab": 67,
+    "nb_primaire": 55,
+    "nb_collegial": 8,
+    "nb_qualifiant": 4,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Nador",
+    "total_etab": 182,
+    "nb_primaire": 137,
+    "nb_collegial": 29,
+    "nb_qualifiant": 16,
+    "rang_regional": 1
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Oujda Angad",
+    "total_etab": 166,
+    "nb_primaire": 119,
+    "nb_collegial": 28,
+    "nb_qualifiant": 19,
+    "rang_regional": 2
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Berkane",
+    "total_etab": 98,
+    "nb_primaire": 71,
+    "nb_collegial": 18,
+    "nb_qualifiant": 9,
+    "rang_regional": 3
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Driouch",
+    "total_etab": 89,
+    "nb_primaire": 70,
+    "nb_collegial": 11,
+    "nb_qualifiant": 8,
+    "rang_regional": 4
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Taourirt",
+    "total_etab": 85,
+    "nb_primaire": 66,
+    "nb_collegial": 13,
+    "nb_qualifiant": 6,
+    "rang_regional": 5
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Figuig",
+    "total_etab": 68,
+    "nb_primaire": 53,
+    "nb_collegial": 7,
+    "nb_qualifiant": 8,
+    "rang_regional": 6
+  },
+  {
+    "REGION": "l'Oriental",
+    "PROVINCE": "Jerada",
+    "total_etab": 51,
+    "nb_primaire": 36,
+    "nb_collegial": 11,
+    "nb_qualifiant": 4,
+    "rang_regional": 7
+  }
+]

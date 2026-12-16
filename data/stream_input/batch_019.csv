@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_09001;AL MASSIRA 3;المسيرة 3;HAY AL MASSIRA 3;حي المسيرة 3;0669113849;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09002;ABDESLAM EL MASTARI;عبد السلام المستاري;HAY AL MASSAR;حي المسار;;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09003;AL AFAK;الآفاق;OULED BA SAADA;أولاد با سعادة;;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09004;BOURJ EZZAYTOUNE;برج الزيتون;lotissement alaman m hamid;تجزئة الأمان حي المحاميد;0654829959;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09005;AL AZZOUZIA;العزوزية;HAY AL AZZOUZIA;حي العزوزية;0654829954;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09006;YACOUB ELMANSOUR;يعقوب المنصور;HARHOURA;الهرهورة;;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09007;ALBATHAE;البطحاء;HAY ANNASR;حي النصر;0679798575;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09008;MOUAD BNOU JABAL;معاذ بن جبل;AIN ATIG CENTRE;مركز عين عتيق;0679798562;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09009;COLLEGE IQADDAR;ثانوية إقدار الإعدادية;AL OMRANE 1;العمران 1;0610302275;El Hajeb;Meknès - Tafilalet;Collegial
+ETAB_09010;LAHBIB HABBOUHA;الحبيب حبوها;HAY EL WAHDA;حي الوحدة;;Es - smara;Guelmim - Es - smara;Collegial
+ETAB_09011;abou oubaida bnou al jarrah;أبو عبيدة بن الجراح;COMMUN SEDINA;جماعة صدينة;;Tetouan;Tanger - Tetouan;Collegial
+ETAB_09012;abdellah guennoun;عبد الله كنون;COMMUN SAHTRYINE;جماعة السحتريين;0655791201;Tetouan;Tanger - Tetouan;Collegial
+ETAB_09013;mouaad bnou jabal;معاذ بن جبل;commun jbel lehbib;جماعة جبل الحبيب;;Tetouan;Tanger - Tetouan;Collegial
+ETAB_09014;Mohamed abid al jabiri;محمد عابد الجابري;HAY TABOULA;حي طبولة;0655791198;Tetouan;Tanger - Tetouan;Collegial
+ETAB_09015;Saad ibn abi ouakass;سعد بن أبي وقاص;HAY KOELMA;حي كويلمة;;Tetouan;Tanger - Tetouan;Collegial
+ETAB_09016;college moaad bnou jabal;ثانوية معاد بن جبل الإعدادية;hay chouhada;حي الشهداء;0666205387;Beni Mellal;Tadla - Azilal;Collegial
+ETAB_09017;IBN ZAIDOUN;ابن زيدون;EL KHANDAQ IBRANE;الخندق ابران;;M'diq Fnidaq;Tanger - Tetouan;Collegial
+ETAB_09018;ABDELKHALEK TORRES;عبد الخالق الطريس;Douar Frasou;دوار فراسو;0655790827;M'diq Fnidaq;Tanger - Tetouan;Collegial
+ETAB_09019;LYCEE COLLEGIAL IBN SINAE;ثانوية ابن سيناء الاعدادية;HAY AZMMOUR ERRACHIDIA;حي أزمور الرشيدية;;Errachidia;Meknès - Tafilalet;Collegial
+ETAB_09020;LYcée collégial ennahda;الثانوية الإعدادية النهضة;hay elmajd;حي المجد;0654827131;Rehamna;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09021;Lycee collègial oulad moumna;الثانوية الاعدادية اولاد مومنة;oulad moumna;اولاد مومنة;;Chichaoua;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09022;Lycée collégial Lalla Aziza;الثانوي الإعدادية للا عزيزة;Lalla Aziza;للا عزيزة;;Chichaoua;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09023;Lycée collégial Gmassa;الثانوية الإعدادية كماسة;Gmassa;جماعة كماسة شيشاوة;0654827086;Chichaoua;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09024;Lycée collégial Hay Lhassani;الثانوية الإعدادية الحي الحسني;Hay Lhassani Chichaoua;الحي الحسني شيشاوة;;Chichaoua;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09025;lycée collégial Assif Almal;الثانوية الإعدادية أسيف المال;Assif Almal;أسيف المال;;Chichaoua;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09026;ESSAADA;السعادة;DOUAR OULED MOSBAH ROUIF;دوار أولاد مصباح الرويف;0671814864;Kenitra;Gharb - Chrarda - Beni Hssen;Collegial
+ETAB_09027;ANNAHDA;النهضة;SIDI AYYACH CENTRE;سيدي عياش المركز;06671814837;Kenitra;Gharb - Chrarda - Beni Hssen;Collegial
+ETAB_09028;SAFSAFE;الصفصاف;COMMUNE EL M SAADA;جماعة المساعدة;;Sidi slimane;Gharb - Chrarda - Beni Hssen;Collegial
+ETAB_09029;AZZOHOUR;الزهور;LALLA MIMOUNA CENTRE;للاميمونة المركز;0671815213;Kenitra;Gharb - Chrarda - Beni Hssen;Collegial
+ETAB_09030;ben msim;بن الصميم;commune de ben smim route de meknes;جماعة بن الصميم طريق مكناس;0667989009;Ifrane;Meknès - Tafilalet;Collegial
+ETAB_09031;boufekrane;بوفكران;boufekrane;بوفكران;;Meknes;Meknès - Tafilalet;Collegial
+ETAB_09032;Lycée Collègiale ibn sina;الثانوية الإعدادية ابن سينا;bab berred;باب برد;0655790851;Chefchaouen;Tanger - Tetouan;Collegial
+ETAB_09033;el mansour;المنصور;quartier chahdia el mansour;حي الشهدية المنصور;0666259402;Meknes;Meknès - Tafilalet;Collegial
+ETAB_09034;ATTASSAMOH;التسامح;SIDI TAIBI CENTRE;مركز سيدي الطيبي;;Kenitra;Gharb - Chrarda - Beni Hssen;Collegial
+ETAB_09035;Youssef bnou tachfine;يوسف بن تاشفين;ERRICH;الريش;0667504690;Midelt;Meknès - Tafilalet;Collegial
+ETAB_09036;MZIZL;مزيزل;MZIZL;مزيزل;;Midelt;Meknès - Tafilalet;Collegial
+ETAB_09037;LYEE COLLEGIAL PRINCE HERITIER MOULAY EL HASSAN;ثانوية ولي العهد مولاي الحسن الإعدادية;HAY AL QODS;حي القدس;;Tantan;Guelmim - Es - smara;Collegial
+ETAB_09038;CPI Nzalt Laadam;المركب التربوي المندمج انزالت لعظم;CR Nzalt Laadam;جماعة انزالت لعظم;0654828071;Rehamna;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09039;AL MANFALOUTI;المنفلوطي;HAY ANNAHDA;حي النهضة;;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09040;LYCEE COLLEGIAL BADR;ثانوية بدر الإعدادية;DOUAR FOUM TLIT;دوار فم تليت;;Tata;Guelmim - Es - smara;Collegial
+ETAB_09041;BADR;بدر;Hay AL Omran;حي العمران;;Nador;l'Oriental;Collegial
+ETAB_09042;FATIMA THAMI;فاطمة التهامي;DOUAR LAMZABIYINE;دوار لمزبيين;0665984032;Ain Chok;Grand Casablanca;Collegial
+ETAB_09043;Abdelah Elhadaoui;عبد الله الحداوي;Errahma;الرحمة دار بوعزة;;Nouaceur;Grand Casablanca;Collegial
+ETAB_09044;C MOULAY SLIMANE;اعدادية مولاي اسليمان;SEDRET BOU AMOUD;سدرة بوعمود;;Oujda Angad;l'Oriental;Collegial
+ETAB_09045;C ABDELMALEK SAADI;اعدادية عبدالمالك السعدي;HAY ANNAJD;حي النجد;;Oujda Angad;l'Oriental;Collegial
+ETAB_09046;ABDELAZIZ MEZINE BELFQUIH;عبد العزيز مزيان بلفقيه;HAY HASSANI;الحي الحسني;0673273232;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09047;OUSSEF IBN TACHFINE;يوسف بن تاشفين;LISSASFA3 KM9 HAY HASSANI;ليساسفة 3 كلم 9 الحي الحسني;;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09048;AICHA OUM AL mouminine;عائشة أم المؤمنين;QUARTIER BENSAFFAR SEFROU;حي بنصفار صفرو;0660139662;Sefrou;Fès - Boulmane;Collegial
+ETAB_09049;TAHA HSSINE;طه حسين;lotissement ALAMANE 1;تجزئة الأمان 1;0661901709;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Collegial
+ETAB_09050;laHacen El Youssi;لحسن اليوسي;boulevard Ismailia montfleurie II;شارع الإسماعيلية الزهور 2;;Fès;Fès - Boulmane;Collegial
+ETAB_09051;Annasr;النصر;aouinat El hajjaj;عوينات الحجاج;0660139614;Fès;Fès - Boulmane;Collegial
+ETAB_09052;ibnou sina;ابن سينا;lqliaa;القليعة;0666538540;Inzegane Ait Melloul;Sous - Massa - Draa;Collegial
+ETAB_09053;eLMAJD;المجد;HAY ELMOHMMADI OUARZAZATE;الحي المحمدي ورزازات;;Ouarzazate;Sous - Massa - Draa;Collegial
+ETAB_09054;ABDELKRIM ELKHTTABI;عبد الكريم الخطابي;HAY SIDI DAOUD OUARZAZATE;حي سيدي داوود;0661403908;Ouarzazate;Sous - Massa - Draa;Collegial
+ETAB_09055;ibnou hanbal;ابن حنبل;quartier erramel Tarrast inezgane;حي الرمل تراست إنزكان;;Inzegane Ait Melloul;Sous - Massa - Draa;Collegial
+ETAB_09056;ABDELKARIM AL KHATTABI;عبد الكريم الخطابي;DEBDOU;دبدو;;Taourirt;l'Oriental;Collegial
+ETAB_09057;al imam achafii;الامام الشافعي;douar askjour;دوار اسكجور;0661452521;Zagoura;Sous - Massa - Draa;Collegial
+ETAB_09058;HAMMANE FATOUAKI;حمان الفطواكي;HAY MOUJNIBA TAOURIRT;حي موجنيبة تاوريرت;;Taourirt;l'Oriental;Collegial
+ETAB_09059;Lycée Collégial TALGJOUNT;الثانوية الإعدادية تالكجونت;commune Talgjount;جماعة تالكجونت;;Taroudant;Sous - Massa - Draa;Collegial
+ETAB_09060;C Oukba bnou Nafiaa;اعدادية عقبة بن نافع;Commune Tadrart;جماعة تدرارت;0661580096;Agadir Ida Outanane;Sous - Massa - Draa;Collegial
+ETAB_09061;ELIA ABOU MADI;إليا أبو ماضي;ABOUAB MARRAKECH SUD;أبواب مراكش - الجنوب;;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09062;AL IZDIHAR;الازدهار;HAY AL IZDIHAR;حي الازدهار;;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09063;JBEL GUELIZ;جبل جليز;AZLI SUD;أزلي الجنوبي;0606779598;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09064;AL BAYROUNI;البيروني;HAY AL IZDIHAR;حي الازدهار;;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09065;COMPLEXE PEDA TAMANSOURTE;المركب التربوي تمنصورت;TAMANSOURTE;تمنصورت;;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09066;FEDOUA TOUKANE;فدوى طوقان;ABOUAB MARRAKECH SUD;أبواب مراكش - الجنوب;0654738650;Marrakech;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09067;CPI Bouchane;المركب التربوي المندمج بوشان;CR Bouchane;جماعة بوشان;0654828066;Rehamna;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09068;CPI Lamharra;لملركب التربوي المندمج لمحرة;CR Lamharra;جماعة لمحرة;;Rehamna;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09069;college MATARKA;إعدادية معتركة;centre de la commune de MATARKA;مركز جماعة معتركة;;Figuig;l'Oriental;Collegial
+ETAB_09070;JABIR IBN HAYANE;جابر بن حيان;SOUK AAM;سوق عام;0654827098;Essaouira;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09071;MAHMOUD DAROUICH;محمود درويش;MESKALA;مسكالة;;Essaouira;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09072;Collège Jnane Deroua;إعدادية جنان الدروة;Groupement Saada Deroua;مجمع السعادة;0522532721;Berrechid;Chaouia - Ourdigha;Collegial
+ETAB_09073;BOUZMOU;بوزمو;BOUZMOU;بوزمو;;Midelt;Meknès - Tafilalet;Collegial
+ETAB_09074;LYCEE EL JADIDA COLLEGIAL;الثانوية الجديدة الإعدادية;HAY LYCEE;حي الليسي;;Guelmim;Guelmim - Es - smara;Collegial
+ETAB_09075;IBN TOUFAIL;ابن طفيل;DR AIT HAMZA;دوار ايت حمزة;0671562777;Boulmane;Fès - Boulmane;Collegial
+ETAB_09076;KHALID BNOU ALWALID;خالد بن الوليد;KASBAT AL AMINE2 HAY HASSANI;قصبة الأمين2 الحي الحسني;;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09077;College ouled Aissa;اعدادية اولاد عيسى;Com ouled Aissa;جماعة هولاد عيسى;;Khouribga;Chaouia - Ourdigha;Collegial
+ETAB_09078;College IBN ALKHATIB;ثانوية ابن الخطيب الإعدادية;hay raja FKIH BEN SALAH;حي الرجاء الفقيه بن صالح;;Fkih ben salah;Tadla - Azilal;Collegial
+ETAB_09079;AMINA BENT WAHB;أمنة بنت وهب;SIDI MOUMEN;سيدي مومن;;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09080;MALIKA ELFASSI;مليكة الفاسي;HAY ANASSI;حي أناسي;;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09081;KHEMISSET;الخميسات;LOT CDG;تجزئة صندوق الإيداع والتدبير;;Khemisset;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09082;abi dar al ghifari;أبي ذرالغفاري;hay al fath;حي الفتح;0660479512;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09083;COLLEGE tanant;ثانوية تنانت الاعدادية;centre commune tanant;مركز جماعة تنانت;0666092177;Azilal;Tadla - Azilal;Collegial
+ETAB_09084;collège SENADA;اعدادية سنادة;Commune SENADA;جماعة سنادة اقليم الحسيمة;;Al Houceima;Taza - Al Hoceima - Taounate;Collegial
+ETAB_09085;Collège ANNASR;اعدادية النصر;imzouren;امزورن;;Al Houceima;Taza - Al Hoceima - Taounate;Collegial
+ETAB_09086;CPI JAAFRA;المركب التربوي المندمج الجعافرة;Commune Jaafra;جماعة الجعافرة;;Rehamna;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09087;lycée collège AL HOUCINE BNOU ALI;الثانوية الإعدادية الحسين ابن علي;CENTRE AIN CHKEF;مركز عين السقف;;Moulay Yacoub;Fès - Boulmane;Collegial
+ETAB_09088;ESSAIDIYINE;السعديين;COMMUNE SAADLA CERCLE HRARA;جماعة الصعادلة دائرة حرارة;0662292361;Safi;Doukala - Abda;Collegial
+ETAB_09089;Abdellah El aroui;عبد الله العروي;Ouled sidi ali ben youssef;أولاد سيدي علي بن يوسف;;El Jadida;Doukala - Abda;Collegial
+ETAB_09090;EL KHAWARIZMI;الخوارزمي;OUTAT EL HAJ;أوطاط الحاج;;Boulmane;Fès - Boulmane;Collegial
+ETAB_09091;col BADR;الثانوية الإعدادية بدر;QUARTIER MESNANA;حي مسنانة;;Tanger Assilah;Tanger - Tetouan;Collegial
+ETAB_09092;Collège TIFNOUT;اعدادية تفنوت;Douar AMZERKO Tifnout;دوار امزركو تفنوت;0661570478;Taroudant;Sous - Massa - Draa;Collegial
+ETAB_09093;LYCEE COLLEGIAL ENNASR;ثانوية النصر الإعدادية;MTAL;امطل;0662473223;Sidi bennour;Doukala - Abda;Collegial
+ETAB_09094;TARIK IBN ZIAD;طارق بن زياد;QUARTIER SELLALINE;حي السلالين;;Larache;Tanger - Tetouan;Collegial
+ETAB_09095;COLLEGE ALMAGHRIB ALJADID;ثانوية المغرب الجديد الإعدادية;LOTISSEMENT AL MAGHIRIB ALJADID;تجزئة المغرب الجديد;0611194205;Larache;Tanger - Tetouan;Collegial
+ETAB_09096;Lycee Collegial Sidi Hajjaj;الثانوية الإعدادية سيدي حجاج;Sidi Hajjaj;سيدي حجاج;;Settat;Chaouia - Ourdigha;Collegial
+ETAB_09097;Lycee Collegial Ouled Bouali Nouaja;الثانوية الإعدادية اولاد بوعلي النواجة;Ouled Bouali Nouaja;اولاد بوعلي النواجة;0661335706;Settat;Chaouia - Ourdigha;Collegial
+ETAB_09098;COLLEGE JABER BNOU HAYANE;ثانوية جابر بن حيان الإعدادية;BD HASSAN II AZILAL;شارع الحسن الثاني أزيلال;0677851278;Azilal;Tadla - Azilal;Collegial
+ETAB_09099;college rif;إعدادية الريف;COMMUNE IHADADDENE;جماعة احدادن;;Nador;l'Oriental;Collegial
+ETAB_09100;al jawahir;الجواهر;zouagha;زواغة;;Fès;Fès - Boulmane;Collegial
+ETAB_09101;COLLEGE AIN CHGAG;إعدادية عين الشكاك;CENTRE COMMUNE AIN CHGAG;مركز جماعة عين الشكاك;;Sefrou;Fès - Boulmane;Collegial
+ETAB_09102;Lakssiba;القصيبة;Boulaâouane;بولعوان;;El Jadida;Doukala - Abda;Collegial
+ETAB_09103;collège anoual;اعدادية أنوال;lamrissa;المريسة;;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09104;college elandalos;اعدادية الأندلس;sale tabriket;سلا تابريكت;;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09105;collège Med zefzaf;اعدادية محمد الزفزاف;sale tabriket;سلا تابريكت;;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09106;collège almouhit;اعدادية المحيط;sale bouknadel;سلا بوقنادل;;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09107;lycée oum errabii;ثانوية ام الربيع;sale laayayda;سلا العيايدة;;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09108;college AL IMAM AL GHAZALI;ثانوية الإمام الغزالي الإعدادية;OULED AYAD CENTRE;مركز بلدية أولاد عياد;;Fkih ben salah;Tadla - Azilal;Collegial
+ETAB_09109;C. Al Khalil;اعدادية الخليل;Quartier Tilila;حي تليلا;;Agadir Ida Outanane;Sous - Massa - Draa;Collegial
+ETAB_09110;C Ramallah;اعدادية رام الله;Quartier Tadart Anza Al Oulya;حي تدارت انزا العليا;0662491659;Agadir Ida Outanane;Sous - Massa - Draa;Collegial
+ETAB_09111;Complexe Educatif taha hsin;المركب التربوي طه حسين;centre mejji;مركز مجي;;Essaouira;Marrakech - Tensift - Al Haouz;Collegial
+ETAB_09112;IBNOU TOUMART;ابن تومرت;HAY ALJADID;الحي الجديد;;Tarfaya;Laayoune - Boujdour - Sakia Al Hamra;Collegial
+ETAB_09113;SALAH EDDINE ALAYOUBI;صلاح الدين الايوبي;CENTRE AKHFENIR;مركز اخفنير;;Tarfaya;Laayoune - Boujdour - Sakia Al Hamra;Collegial
+ETAB_09114;Lycée Collégial El Maghreb Al Arabie;الثانوية الإعدادية المغرب العربي;hay al ouifaq bloc g;حي الوفاق بلوك ج;0661673764;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Collegial
+ETAB_09115;Lycée Collégial Outhmane Ibn Aafane;الثانوية الإعدادية عثمان بن عفان;madinat al ouahda bloc f;مدنية الوحدة بلوك ف;0661671862;Laayoune;Laayoune - Boujdour - Sakia Al Hamra;Collegial
+ETAB_09116;Ahmed elmansour eddahbi;أحمد المنصور الذهبي;oued makhazine;وادي المخازن;;Kenitra;Gharb - Chrarda - Beni Hssen;Collegial
+ETAB_09117;abd aziz amine;الثانوية الإعدادية عبد العزيز أمين;OUED EDDAHAB LAAYAYDAa;واد الذهب جماعة العيايدة;;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09118;MOUAD BEN JABEL;معاد بن جبل;26 RUE BEN TAIB EL ALAMI HAY ELMANARE AGDAL RIAD;26 زنقة الطيب العلمي ـ حي المنار ـ أكدال الرياض;0679798640;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09119;AL IMAM ALBOUKHARI;الإمام البخاري;AV BINE ALOUIDANE AGDAL RIAD;شارع بين الويدان أكدال;0679798649;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09120;AL IRFANE;العرفان;AV BENABDELLAH RAGRAGUI MADINAT ALIRFAN AGDAL RIAD;شارع بنعيد الله الركراكي مدينة العرفان - أكدال;0537779198;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09121;IBN TOUFAIL;ابن طفيل;AV MED ELYAZIDI READ AGDAL;شارع محمد اليازيدي القطاع 9 حي الرياض;0679798634;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09122;OMAR BEN KHATTEB;عمر بن الخطاب;Avenue saphora secteur 24 hay ryad rabat;شارع صفورا سكتور 24 حي الرياض الرباط;0679798625;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09123;YAACOUB ALMANSOUR;يعقوب المنصور;38 RUE MEK HASSAN;38 زنقة مكة;0537707065;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09124;LALLA AICHA;للا عائشة;RUE MY ALI CHRIF HASSANE;زنقة مولاي علي الشريف حسان;0679798648;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09125;MOUHAMMED BENABDESLAM SAIH;محمد بن عبد السلام السايح;BAB CHALLAH HASSANE;باب شالة حسان;0679798644;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09126;ATTAWHID;التوحيد;BAB EL MALLAH HASSANE;باب الملاح حسان;0679798637;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09127;AL MARHREB ALKABIR;المغرب الكبير;AV HASSAN 2 HASSANE N 414;شارع الحسن الثاني رقم 414;0679798635;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09128;MOHAMMED VI;محمد السادس;RUE MBARK EL BAKAY KEBIBAT;زنقة امبارك البكاي القبيبات;0679798639;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09129;IBN KHALDOUNE;ابن خلدون;AV GRAND MAGREB HASSANE;شارع المغرب العربي حسان;0679798636;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09130;AL MOUHIT;المحيط;n1 AV EL CONGO OCEAN HASSANE;رقم 1 شارع الكونغو المحيط حسان;0679798643;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09131;LALLA KENZA;للا كنزة;AV ABDELKRIM EL KHATABI HASSANE;شارع عبدالكريم الخطابي حي المحيط;0679798642;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09132;TADILI;التادلي;AV LILE DES ARABES N27 HASSANE;شلرع جزيرة العرب 27 حسان;0679798638;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09133;TALHA BNOU OUBAID ALLAH;طلحة بن عبيد الله;HAY NAHDA 1;حي النهضة 1;0679798646;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09134;MOUHAMED AZARKTOUNI;محمد الزرقطوني;HAY NAHDA 2 YOUSSOUFIA;حي النهضة2 اليوسفية;0679798647;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09135;LAARBI ALBANNAY;العربي البناي;ROUTE OUAD AKRACHE TAKADOUM YOUSSOUFIA;طريق واد عكراش التقدم اليوسفية;0679798629;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09136;AL KHAWARIZMI;الخوارزمي;HAY EL MAOIDA YOUSSOUFIA YOUSSOUFIA;حي المودة اليوسفية;0679798627;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09137;AMROU ALEM;عمرو عالم;RUE BANI MALLEK YOUSSOUFIA;زنقة بني مالك اليوسفية;0679798626;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09138;IBN ZIDOUNE;ابن زيدون;RUE BNI MALEK HAY EL IDARI YOUSSOUFIA;زنقة بني مالك الحي الإداري اليوسفية;0679798645;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09139;OUM ALBANINE;أم البنين;AV TADLA HAY MABELA YOUSSOUFIA;شارع تادلة حي مابيلا اليوسفية;0679798628;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09140;HALIMA SAADIA;حليمة السعدية;AV SIDI MED BEN ABDELLAH YAACOUB MANSOUR;شارع سيدي محمد بن عبد الله يعقوب المنصور;0679798631;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09141;IBN BASSAM;ابن بسام;HAY ECHABAB YAACOUB MANSOUR;حي الشباب يعقوب المنصور;0679798630;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09142;AL JOULANE;الجولان;AV SIDI MED BEN ABDELLAH YAACOUB MANSOUR;شارع سيدي محمد بن عبدالله حي الأحباس يعقوب المنصو;0679798633;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09143;CHAHID ALLAL BEN AHMED IMIK;الشهيد علال بن احمد إميك;RUE 5 HAY LAHBASSE YAACOUB MANSOUR;حي الأحباس الزنقة 5 جماعة يعقوب المنصور;0679798632;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09144;SIDI MADANI BELHOUSNI;سيدي المدني بلحسني;AV EL MAJD QUARTIER INDUSTRIEL YAACOUB MANSOUR;شارع المجد الحي الصناعي يعقوب المنصور;0679798653;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09145;ABDELAZIZ DINIA;عبدالعزيز دينية;HAY AL AMAL 3 YAACOUB MANSOUR;حي الأمل 3 إضافي يعقوب المنصور;0679798652;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09146;BIR ANZARANE;بئر أنزران;HAY EL MANZAH AVe EL MASSIRA YACOUB MANSOUR;حي المنزه جماعة يعقوب المنصور الرباط;0679798654;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09147;ABI HOURAIRA;ابي هريرة;secteur j3 LOT HAJ SLYMAN;سكتور ج3 تجزئة الحاج سليمان;0679798655;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09148;ABI LHASSAN ELMARINI;ابي الحسن المريني;LABUITAT YAACOUB ELMANSOUR;شارع المستقبل البيتات;0679798651;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09149;ALAMIRA AICHA;الأميرة عائشة;ROUTE OILJA YOUSSOUFIA YOUSSOUFIA;طريق الولجة اليوسفية;0660958643;Rabat;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09150;COLLEGE IBNO ROCHD;إبن رشد;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي إسماعيل جماعة بطانة;06660191388;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09151;OMAR IBN EL KHATTAB;إعدادية عمر بن الخطاب;RUE BEN GUERIR COMMUNE DE BETTANA;طريق إبن جرير بطانة;037-80-70-54;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09152;HAMZA IBN ABDELMOUTTALEB;الثانوية الإعدادية حمزة بن عبد المطلب;AV ALMASSIRA ALKHADRA COMMUNE DE BETTANA;شارع المسيرة الخضراء جماعة بطانة;0679798690;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09153;EL JAHID;إعدادية الجاحظ;AV. ALBOUGHAZ HAY ESSALAM COMMUNE DE BETTANA;شارع البوغاز حي السلام جماعة بطانة;037-80-92-76;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09154;KHALID IBN EL WALID;إعدادية خالد بن الوليد;HAY ESSALAM COMMUNE DE BETTANA;حي السلام جماعة بطانة;037-80-75-02;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09155;IMAM ALI;إعدادية الإمام علي;HAY ESSALAM COMMUNE DE BETTANA;حي السلام جماعة بطانة;0679798687;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09156;LALLA HASNA;إعدادية للا حسناء;AV LALLA HASNA COMMUNE BAB LAMRISSA;شارع للا حسناء باب سبتة المريسة;0679798671;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09157;ABDELAZIZ BEN CHAKROUN;إعدادية بن شقرون;SIDI YEDDER COMMUNE BAB LAMRISSA;سيدي يدر المريسة;0679-79-86-72;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09158;IBN ABBAD;إعدادية إبن عباد;AV 2 MARS COMMUNE bab LAMRISSA;شارع 2مارس باب الخميس لمريسة;0679798673;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09159;ABDERRAHMAN HAJJI;إعدادية عبد الرحمان حجي;SIDI MOUSSA COMMUNE BAB LAMRISSA;سيدس موسى المريسة;0679798674;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09160;MOHAMED ZERKTOUNI;إعدادية محمد الزرقطوني;COLLEGE BOUKNADEL CENTRE COMMUNE DE BOUKNADEL;مركز بوقنادل;0679798700;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09161;OKBA IBN NAFIE;إعدادية عقبة بن نافع;SANIAT HAMMANI SIDI MOUSSA COMMUNE BAB LAMRISSA;سانية حماني سيدي موسى باب لمريسة;0679 79 86 75;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09162;AHMED ENNASSIRI;أحمد الناصري;AV. MY YOUSSEF COMMUNE DE TABRIQUET;شارع م, يوسف تابريكت;0679798676;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09163;EL WAHDA;الثانوية إعدادية الوحدة;AV MOHAMED V COMMUNE DE TABRIQUET;شارع محمد الخامس تابريكت;0537-86-20-83;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09164;YOUSSEF IBN TACHAFINE;إعدادية يوسف بن تاشفين;HAY AL MAZRAA COMMUNE DE TABRIQUET;المزرعة تابريكت;079-79-86-82;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09165;secondaire collegial MOuAD iBNOU JABAL;الثانوية الإعدادية معاد بن جبل;HAY ALMAZRAA COMMUNE DE TABRIQUET;حي المزرعة تابريكت;0679798684;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09166;L. C. OUED EL MAKHAZINE;الثانوية الاعدادية وادي المخازن;AV. MOHAMED V COMMUNE DE TABRIQUET;حي كريمة تابريكت سلا;0679798678;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09167;college ahmed balafrij;الثانوية الإعدادية أحمد بلافريج;HAY ALINBIAAT COMMUNE DE TABRIQUET;حي الانبعاث سلا;0679798677;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09168;CHAHID HOCINE BNOU ALI;إعدادية الشهيد الحسين;HAY ALINBIAAT COMMUNE DE TABRIQUET;حي الإنبعاث تابريكت;0679798679;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09169;ESSMARA;إعدادية السمارة;DAR ELHAMRA COMMUNE DE TABRIQUET;الدار الحمراء تابريكت;0679798683;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09170;col essayeda alhorra;إعدادية السيدة الحرة;HAY ARRAHMA SECT 1 COMMUNE DE TABRIQUET;حي الرحمة س,1 تابريكت;0679-79-86-80;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09171;ALLAMA MOHAMED BEN ALI DOUKKALI;إعدادية بنعلي الدكالي;HAY OUAD EDDAHAB COMMUNE LAYAYDA;واد الذهب العيايدة;037-80-74-53;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09172;IMAM AL BOUKHARI;إعدادية الإمام البخاري;OUAD EDDAHAB COMMUNE LAYAYDA;واد الذهب العيايدة;0537875486;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09173;SIDI MOHAMED BEN ABDELLAH;الثانوية الاعدادية سيدي محمد بن عبد الله;ALAARJAT ROUTE DE MEKNES COMMUNE DE SHOUL;طريق مكناس جماعة السهول العرجات;037828189;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09174;college LAAYOUN;الثانوية الإعدادية العيون;AV MY RACHID COMMUNE DE HSAINE;القرية جماعة احصين;0679798697;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09175;IMAM MALEK;إعدادية الإمام مالك;secteur3 hay safae karia sale;سكتور3 حي الصفاء القرية سلا;0679798692;Salé;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09176;MOHAMMED BEN ZAKOUR;محمدبن زاكور;HAY oid dahabe rue ahmed hanssali;شارع أحمد الحنصالي - حي واد الذهب;0679798722;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09177;11 JANVIER;11 يناير;HAY alin biaat TEMARA;حي الانبعاث تمارة;079 79 87 10;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09178;IBN BATTOUTA;ابن بطوطة;MASSIRA 1 TEMARA;المسيرة 1 تمارة;0679798703;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09179;ABDELLAH GUENNOUNE;عبد الله كنون;quartier oued eddahab lot abi horayra TEMARA;حي واد الذهب تجزئة أبي هريرة تمارة;0537643883;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09180;IBN KHALDOUNE;ابن خلدون;CITE FIRDAOUS TEMARA;حي الفردوس تمارة;0679798706;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09181;EL KHAOUARIZMI;الخوارزمي;MAGHREB ARABI MASSIRA 2 TEMARA;المسيرة 2 حي االمعمورة تمارة;0679798715;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09182;EL IDRISSI;الادريسي;RUE DE LA GARE ONCF;طريق محطة القطار;0679798718;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09183;AL IMAM MALEK;الإمام مالك;AIN ATIG CENTRE;عين عتيق المركز;079798712;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09184;SIDI YAHYA ZAER;إعدادية سيدي يحيى زعير;SIDI YAHYA ZAER CENTRE;سيدي يحيى المركز;0679798704;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09185;MOUHA OUHAMMOU ZAIANI;موحى احمو الزياني;MERS EL KHEIR CENTRE;مرس الخير المركز;0660191326;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09186;EL MEHDI BEN ABOUD;المهدي بن عبود;AIN AOUDA CENTRE;عين العودة المركز;0679798713;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Collegial
+ETAB_09187;ABDERRAHMAN BNOU AOUF;عبد الرحمان بن عوف;BD GRANDE CEINTURE ROUTE AZEMOUR COMMUNE ANFA;شارع سيدي عبد الرحمان عين الدئاب;0522-39-28-67;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09188;MOULAY YOUSSEF;مولاي يوسف;1 RUE DASCARTES COMMUNE SIDI BELYAUT;1 زنقة ديكارت جماعة سيدي بليوط;0522-22-33-29;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09189;HALIMA;حليمة;35 RUE NICHKARA RAHAL COMMUNE SIDI BELYOUT;رقم 35 زنقة نشكرة رحال - جماعة سيدي بليوط;0522-30-23-76;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09190;MOHAMED ABDOUH;محمد عبده;RUE ALI IBN ABI TALIB COMMUNE SIDI BELYout;زنقة علي بن ابي طالب جماعة سيدي بليوط;0522-22-09-03;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09191;OUM AYMANE;أم ايمن;2 BD DE PARIS COMMUNE SIDI BELYOUT;2 شارع باريس ساحة وادي المخازن جماعة سيدي بليوط;0522-27-95-48;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09192;MOULAY SLIMANE ALAOUI;مولاي سليمان العلوي;PLACE KHANDAK RUE ZERHOUNE COMMUNE SIDI BELYOUT;زنقة زرهون بنجدية جماعة سيدي بليوط;0522-22-00-85;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09193;IBN KHALDOUNE;ابن خلدون;57 RUE MED BEN BRAHIM EL MARRAKCHI COMM SI BELYOUT;57 زنقة بن ابراهيم المراكشي جماعة سيدي بليوط;0522-22-36-02;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09194;ACH CHABBI;الشابي;RUE ALI BEN ABI TALIB COMMUNE SIDI BELYOUT;زنقة علي بن أبي طالب جماعة سيدي بليوط;;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09195;AL BAYROUNI;البيروني;RUE IBN JOUHAIR ELHANK COMMUNE ANFA;زنقة ابن جهير العنق جماعة أنفا;0522-36-90-53;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09196;ANFA;انفا;RUE BIOGRA BD TMARA COMMUNE ANFA;زنقة بويكرا شارع تمارة جماعة انفا;0522-36-00-34;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09197;AL MANAR;المنار;BD TANTAN ELHANK COMMUNE ANFA;شارع طانطان العنق جماعة انفا;0522-36-52-83;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09198;AL OUAFA;الوفاء;10 RUE DINDOCHINE BD ZIRAOUI COMMUNE SIDI BELYAUT;10 زنقة الهند الصينية سا الزيراوي جماعة سيدي بلوط;022-27-80-83;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09199;ZERKTOUNI;الزرقطوني;334 BD ZERKTOUNI COMMUNESIDI BELYAUT;334 شارع الزرقطوني جماعة سيدي بليوط;0522-27-64-49;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09200;IBN BATTOUTA;ابن بطوطة;78 BD EL HANK COMMUNE SIDI BELYAUT;78 شارع العنق جماعة سيدي بليوط;0522-22-06-57;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09201;AL IDRISSI;الإدريسي;114 BD MOULAY YOUSSEF COMMUNE SIDI BELYAUT;114 شارع مولاي يوسف جماعة سيدي بليوط;0522-22-07-36;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09202;IBN TOFAIL;ابن طفيل;54 RUE DE LA NORMANDIE COMMUNE MAARIF;54 زنقة نورماندي جماعة المعاريف;;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09203;IBN HABOUS;ابن حبوس;27 BD AL MASSIRA AL KHADRA COMMUNE MAARIF;27 شارع المسيرة الخضراء جماعة المعاريف;0522-25-17-62;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09204;BADR;بدر;RUE 1 LOTS LES ARENES MAARIF COMMUNE MAARIF;1 زنقة لزاغين المعاريف جماعة المعاريف;0522-25-29-13;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09205;IBN SINA;ابن سينا;1 RUE MUSTAPHA PITCHOU COMMUNE MAARIF;1 زنقة مصطفى بيتشو جماعة المعاريف;0522-36-20-82;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09206;GHANDI;غاندي;RUE ABOU HASSAN SAGHIR MAARIF COMMUNE MAARIF;زنقة أبو حسن صغير المعاريف جماعة المعاريف;0522-25-59-34;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09207;KHADIJA OUM AL MOUMININE;خديجة أم المؤمنين;1 RUE RODIN PALMIER COMMUNE MAARIF;1 زنقة النخيل جماعة المعاريف;0522-25-47-98;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09208;FATIMA AAZIR ANNAJD;فاطمة اعزير النجد;RUE FRANCOIS PONSARD COMMUNE MAARIF;زنقة فرانسوا بونصار جماعة المعاريف;0522-25-36-05;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09209;S I B A W E I H;سيبويه;Bd STENDHAL MAARIF COMMUNE MAARIF;شارع ستاندال- ج. المعاريف;0522-23-73-15;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09210;AN NASR;النصر;BD ANWAL HAY RAJA COMMUNE MAARIF;شارع انوال حي الرجاء جماعة المعاريف;0522-86-00-10;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09211;2 MARS;2 مارس;AVENUE 2MARS COMMUNE MAARIF;شارع 2 مارس جماعة المعاريف;0522860008;Casablanca Anfa;Grand Casablanca;Collegial
+ETAB_09212;ZINEB ANNAFZAOUIA;زينب النفزاوية;HAY MIMOUNA IDRISSIA 4;حي ميمونة الإدريسية 4;022815165;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09213;IBN MESKAOUAIH;ابن مسكويه;IDRISSIA 2 HAY MIMOUNA;حي ميمونة الإدريسية 2;022815310;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09214;SMARA;السمارة;IDRISSIA 2 BOULEVARD B;الادريسية 2 شارع ب;0522815173;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09215;MERIEME AL FIHRIA;مريم الفهرية;RUE SRAGHNA;زنقة السراغنة;022280850;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09216;AL JAHID;الجاحظ;68, derb chorfa & tolba;درب الشرفاء و الطلبة الزنقة 68;022281085;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09217;MOHAMED VI;محمد السادس;7, RUE TRIPOLI;زنقة 7 حي طرابلس;022282204;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09218;AL IMAM ALI;الإمام علي;BD MOUDIBOU KEITA AIN ESSEK;شارع موديبوكيتا عين الصك;0522283938;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09219;AL GHAZALI;الغزالي;SIDI MAAROUF 3 BD MOUDIBOU KEITA;سيدي معروف 3 شارع موديبوكيتا;022280245;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09220;AL ANDALOUS;الأندلس;HAY EL MASJID RUE H;زنقة ه حي المسجد;022280026;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09221;ATTAHADI;التحدي;DERB EL KITRE 2 RUE 11 L ERMITAGE;درب المتر 2 زنقة 11 لارميطاج;022280297;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09222;AL MANSOUR ADDAHBI;المنصور الدهبي;DERB EL KABIR RUE LA CROIX;درب الكبير شارع لاكروى;0522801043;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09223;MOHAMED CHIKH;محمد الشيخ;DERB EL KABIR RUE LA CROIX;درب الكبير شارع لاكروى;0522832535;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09224;LAAYOUNE;العيون;DERB EL KABIR RUE LA CROIX;درب الكبير شارع لاكروى;0522812065;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09225;RABIA AL ADAOUIA;رابعة العدوية;RUE ELMASJID N 2;2 زنقة المسجد;0522305319;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09226;AL KASTALANI;القسطلاني;182 RUE AL IMAM AL KASTALANI;182 شارع القسطلاني;022304539;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09227;IBN TACHFINE;ابن تاشفين;153, RUE LAHCEN OUIDDER;153 زنقة لحسن اويدار;022306886;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09228;KHNATA BENT BEKKAR;اخناثة بنت بكار;174 RUE EL HADJ OMAR RIFFI;174 زنقة الحاج عمر الريفي;0522301215;Al fida_Mers Sultan;Grand Casablanca;Collegial
+ETAB_09229;IBNOU ROCHD;ابن رشد;RUE DAVeSNEs roches noires;زنقة دافيسنس الصخور السوداء;022403373;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09230;FAKI STATI;فاقي السطاتي;BD ALFOUARAT hay aadil;شارع الفوارات حي عادل;0661728345;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09231;AL FAKIH AL QORI;الفقيه القري;BD LAQOUTA SIDI MOUMEN laqdim;شارع لاكوطا سيدي مومن القديم;;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09232;SALAHEDDINE AL AYOUBI;صلاح الدين الأيوبي;BD VITALIS LAVILLETE HAY MOHAMMADI;زنقة قيطاليس لافيليث الحي المحمدي;0522-62-36-62;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09233;AL MOUSTAKBAL;المستقبل;66BD LA GRANDE CEINTURE HAY MOHAMMADI;رقم 66 شارع الحزام الكبير الحي المحمدي;0661736107;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09234;ESSAKIA ALHAMRA;الساقية الحمراء;BD LA GRANDE CEINTURE HAY MOHAMMADI;شارع الحزام الكبير الحي المحمدي;0522-60-17-03;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09235;IBNOU ABDOUNE;ابن عبدون;BD LA GRANDE CEINTURE HAY MOHAMMADI;شارع الحزام الكبير الحي المحمدي;0522-60-15-43;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09236;HOUMANE AL FATOUAKI;حمان الفطواكي;BD LA GRANDE CEINTURE rue karanfal HAY MOHAMMADI;شارع الحزام الكبير زنقة القرنفل الحي المحمدي;0661731988;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09237;CHABI;الشابي;RUE ABOUBAKR OUAHRANI LAVILLETE HAY MOHAMMADI;لافيليث الحي المحمدي;0522636655;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09238;AL MOUTANABI;المتنبي;30RUE JULES CESAR ROCHES NOIRES;رقم 30 زنقة جيل سيزار الصخور السوداء;0522-24-11-18;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09239;BRAHIM ROUDANI;ابراهيم الروداني;BOULEVARD BAHMAD rue guiz1;شارع أبا حماد زنقة كيز 1;022401914;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09240;IMAME ECHAFII;الإمام الشافعي;BD LA GRANDE CEINTURE HAY ADIL;شارع الحزام الكبير حي عادل;0522-60-16-88;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09241;LALLA ASMAA;للا أسماء;rue ASSANAOUBAR AIN SEBAA;ممر الصنوبر عين السبع;022-35-07-34;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09242;IBNOU EL ATIR;ابن الأثير;LOTDAR LAMANE HAY MOHAMMADI;دار لمان الحي المحمدي;022-62-29-58;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09243;AL MAKDISSI;المقدسي;BD KHALED BNOU ALWALID AIN SEBAA;شارع خالد بن الوليد عين السبع;0522-35-97-25;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09244;IBNOU HANI;ابن هانئ;LOTCHABAB AIN SEBAA;حي الشباب عين السبع;022-73-20-34;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09245;JAMAL EDDINE AL KAFTI;جمال الدين القفطي;BD ARRIDANE AIN SEBAA;ممر الريضان عين السبع;0522673773;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Collegial
+ETAB_09246;MOULAY ABDELWAHED ALAOUI;مولاي عبد الواحد العلوي;BD HOUSSINE SOUSSI carriere toma SIDI MOUMEN;لشارع الحسين السوسي كريان طوما سيدي مومن;0522-75-49-00;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09247;SIDI MOUMEN;سيدي مومن;rue13 bloc 6 SIDI MOUMEN jdid;الزنقة 13 المجموعة 6 سيدي مومن الجديد;0522709373;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09248;IBNOU HAZM;ابن حزم;BD LAKOUTTA JARDIN HOUMANE SIDI MOUMEN;شارع لاكوطا حديقة حمان سيدي مومن;0522701344;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09249;MOULAY ABDERAHMANE;مولاي عبدالرحمان;BD 2 MARS HAY INARA AIN CHOCK;شارع 2 مارس حي الانارة عين الشق;022-21-31-89;Ain Chok;Grand Casablanca;Collegial
+ETAB_09250;LAHCEN OUIDER;لحسن اويدار;HAY MY ABDALLAH BD EL QODS AIN CHOK;شارع القدس حي مولاي عبداله;0522-21-48-73;Ain Chok;Grand Casablanca;Collegial
+ETAB_09251;EL HOUSNA;الحسنى;HAY MY ABDELLAH;حي مولاي عبداله زنقة 31;022-21-12-86;Ain Chok;Grand Casablanca;Collegial
+ETAB_09252;FATIMA AL FIHRIA;فاطمة الفهرية;HAY RMILA RUE 14 AIN CHOK;حي الرميلة زنقة 14;0522-21-30-34;Ain Chok;Grand Casablanca;Collegial
+ETAB_09253;IBN MAJA;ابن ماجة;HAY MY ABDELLAH;حي مولاي عبدالله;0522-21-28-17;Ain Chok;Grand Casablanca;Collegial
+ETAB_09254;IMAM EL JAZOULI;الإمام الجزولي;28 BD WAD TASSAOUT OULFA;شارع واد تاساوت الألفة الحي الحسني;0522-90-86-22;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09255;IBNOU HICHAM;ابن هشام;RUE 7 DERB CHADIA HAY HASSANI;زنقة 7 درب شادية الحي الحسني;0522-90-33-07;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09256;EL IDRISSI;الإدريسي;BD BNOU EL HAITAM HAY HASSANI;الحي الحسني ،شارع بن الهيتم;0522-90-31-57;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09257;IBN EL MOUAKIT;ابن المؤقت;2 RUE NESRINE HAY ERRAHA;2 زنقة نسرين حي الراحة;0522-36-59-80;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09258;EL HANAA;الهناء;32 RUE EL KOUTOUBIA HAY EL HANA;32 زنقة الكتبية حي الهناء;0522-36-65-84;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09259;ABDELLAH GUENNOUNE;عبد الله كنون;HAY MAZOULA RUE 4n4 hay hassani casablanca;رقم 4زنقة 4 مازولا الحي الحسني البيضاء;0522-91-51-26;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09260;MALOUIA;ملوية;rue 64 EL WIFAK 2 OULFA;الزنقة 64 الوفاق 2 الألفة;0666810855;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09261;IBN ABBAD;ابن عباد;EL AZHARI - OULFA;الأزهري الولفة;0522902004;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09262;ABOU BAKR ESSEDIK;ابوبكر الصديق;SIDI MAAROUF OULED HADDOU;سيدي معروف اولاد حدو;0522-33-50-98;Ain Chok;Grand Casablanca;Collegial
+ETAB_09263;TAWFIK ELHAKIM;توفيق الحكيم;ZAOUIA NOUACEUR;الزاوية النواصر;0522590463;Nouaceur;Grand Casablanca;Collegial
+ETAB_09264;BOUSKOURA;بوسكورة;BOUSKOURA CENTRE KM 18;بوسكورة المركز كلم 18;0661725404;Nouaceur;Grand Casablanca;Collegial
+ETAB_09265;DAR BOUAZZA;دار بوعزة;DAR BOUAZZA;دار بوعزة;0522-29-02-08;Nouaceur;Grand Casablanca;Collegial
+ETAB_09266;ECHAHID AHMED BEN MOHAMMED ERRACHDI;الشهيد أحمد بن محمد الراشدي;COMMUNE OULED SALEH;جماعة اولاد صالح;0661725163;Nouaceur;Grand Casablanca;Collegial
+ETAB_09267;EDDAKHLA;الداخلة;EL HAY EL IDARI NOUACEUR;الحي الإداري النواصر;0522-53-97-13;Nouaceur;Grand Casablanca;Collegial
+ETAB_09268;ABOU KACEM EZZAYANI 1;ابو القاسم الزياني;bd toubkal LISSASFA alaoulia EL OULFA;شارع توبقال لساسفة ا العليا الألفة;0522650364;Hay Hassani;Grand Casablanca;Collegial
+ETAB_09269;TARIK;طارق;BLD AL MOUTANA IBN HARITA SIDI BERNOUSSI;شارع المثنى ابن حارثة سيدي البرنوصي;0522-73-54-09;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09270;ABDELKRIM ELKHATTABI;عبد الكريم الخطابي;AVENUE SOUHAIB ERROUMI SIDI BERNOUSSI;شارع سهيب الرومي سيدي البرنوصي;0522-73-21-24;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09271;lycee collegial errachid;ثانوية الرشيدالاعدادية;avenue AHMED AHERRASS MANSOUR 2 SIDI BERNOUSSI;شارع احمد اهراس المنصور 2 سيدي البرنوصي;0522-73-15-29;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09272;SAFI EDDINE EL HILLI;صفي الدين الحلي;bd mbarek ben boubker hammadi hay el qods;شارع مبارك بن بوبكر حمادي حي القدس سيدي البرنوصي;0522-73-63-09;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09273;TIT MELLIL;تيط مليل;MUNICIPALITE TIT MELLIL;بلدية تيط مليل;0522331140;Mediouna;Grand Casablanca;Collegial
+ETAB_09274;ELHANSALI;الحنصالي;DOUAR SKOUILA AHL LOGHLAM BERNOUSSI;دوار السكويلة أهل الغلام سيدي البرنوصي;0522-73-60-25;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09275;HASSAN II;الحسن الثاني;HAY AL AZHAR AHL LOGHLAM sidi moumen;حي الأزهار أهل الغلام سيدي مومن;0522-75-28-23;Sidi Bernoussi;Grand Casablanca;Collegial
+ETAB_09276;AIN HARROUDA;عين حرودة;AIN HARROUDA;جماعة عين حرودة;0522332152;Mohammadia;Grand Casablanca;Collegial
+ETAB_09277;OUAD EL MAKHAZINE;وادي المخازن;PK 17 MUNICIPALITE AIN HARROUDA;جماعة عين حرودة;0522332503;Mohammadia;Grand Casablanca;Collegial
+ETAB_09278;LABRAHMA;البراهمة;DOUAR ELBRAHMA;دوار البراهمة;0522332930;Mohammadia;Grand Casablanca;Collegial
+ETAB_09279;EL KADI AYYAD;القاضي عياض;HAY ERRAHMA RUE 5 MOULAY RACHID;حي الرحمة زنقة 5 مولاي رشيد;0522-70-97-48;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09280;ALLAL AL FASSI;علال الفاسي;BD Abouhoraira Sidi othman;شارع أبو هريرة سيدي عثمان;0522370674;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09281;ALLAL BEN ABDELLAH;علال بن عبد الله;AVENUE DRISS EL HARTI SIDI OTHMANE;محج إدريس الحارثي سيدي عثمان;0668424261;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09282;ABDELKHALEK TORES;عبد الخالق الطريس;HAY MOHAMED BELARBI EL ALAOUI MABROUKA Rue 78;زنقة 78 حي محمد بلعربي العلوي مبروكة;022-37-06-55;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09283;EZZALLAKA;الزلاقة;RUE 4 SIDI OTHMANE2;زنقة 4 سيدي عثمان 2;022-37-15-24;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09284;MOHAMED BELARBI EL ALAOUI;محمد بلعربي العلوي;AVENUE ENNIL SIDI OTHMANE;شارع النيل سيدي عثمان;022-37-37-64;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09285;LALLA MERYEM;للا مريم;ESSALAMA 3 SIDI OTHMANE;حي السلامة 3 سيدي عثمان;0522-37-14-87;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09286;ERRACHID;الرشيد;HAY BOURNAZEL MOULAY RACHID;حي بورنازيل مولاي رشيد;022-72-90-71;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09287;EL FARABI;الفارابي;HAY ESSADRI MOULAY RACHID;حي السدري مولاي رشيد;022-70-80-22;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09288;EL AKID EL ALLAM;العقيد العلام;HAY MASSIRA 3 AVENUE EL AKID EL ALLAM;حي المسيرة 3 شارع العقيد العلام;0522-70-54-76;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09289;ABDALLAH BEN YASSINE;عبد الله بن ياسين;HAY ESSADRI RUE66 MOULAY RACHID;حي السدري الزنقة 66 مولاي رشيد;0522-70-66-01;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09290;IFRIQUIA;إفريقيا;GROUPE 4 HAY MOULAY RACHID;المجموعة 4 حي مولاي رشيد;022-70-51-02;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09291;ABI DER ELGHIFARI;أبي ذر الغفاري;GROUPE 6 Bd OKBA BNO NAFII HAY MOULAY RACHID;مجموعة 6 شارع عقبة بن نافع حي مولاي رشيد;0522-70-73-38;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09292;20 AOUT;20 غشت;AVENUE ABDELKADER ESSAHRAOUI HAY MASSIRA 3;شارع عبد القادر الصحراوي حي المسيرة 3;0522-70-26-78;Moulay R'chid_Sidi Otmane;Grand Casablanca;Collegial
+ETAB_09293;KHALID BEN EL OUALID;خالد بن الوليد;JAMILA 5 RUE 189 N 8 CD ESBATA BD OUED EDDAHAB;جميلة 5 زنقة 189 رقم 8 ق ج اسباتة شارع وادي الذهب;0522371504;Ben Msik;Grand Casablanca;Collegial
+ETAB_09294;MOHAMED BELHASSANE EL OUAZZANI;محمد بلحسن الوزاني;AV makdad LAHRIZI CITE DJEMAA;شارع مقداد الحريزي;0522382983;Ben Msik;Grand Casablanca;Collegial
+ETAB_09295;IBN EL MOATAZ;ابن المعتز;JAMILA 5 N 166 CITE DJEMAA;جميلة 5 رقم 166 قرية الجماعة;0522291375;Ben Msik;Grand Casablanca;Collegial
+ETAB_09296;ABI INAN;أبو عنان;AV ESSAKIA ELHAMRA SBATA JAMILA 4 CD;شارع الساقية الحمراء اسباتة جميلة 4 ق ج;0522380275;Ben Msik;Grand Casablanca;Collegial
+ETAB_09297;ALLAL ERRAHMANI;علال الرحماني;BD EL WAHDA EL IFRIQIA;شارع الوحدة الإفريقية;0522371344;Ben Msik;Grand Casablanca;Collegial
+ETAB_09298;CHAIR EL HAMRA;شاعر الحمراء;BD ABDELLAH SENHAJI HAY IFRIQIA;شارع عبد الله الصنهاجي;0522370808;Ben Msik;Grand Casablanca;Collegial
+ETAB_09299;IBN KHALDOUNE;ابن خلدون;HAY AHD EL JADID CITE DJEMAA;حي العهد الجديد قرية الجماعة;0522386668;Ben Msik;Grand Casablanca;Collegial
+ETAB_09300;IBN HAZM;ابن حزم;BD EL JOULANE;شارع الجولان مقاطعة ابن امسيك;0522371662;Ben Msik;Grand Casablanca;Collegial
+ETAB_09301;IMAM CHATIBI;الإمام الشاطبي;BD HASSANE 2 MEDIOUNA;شارع الحسن الثاني مديونة;0522338149;Mediouna;Grand Casablanca;Collegial
+ETAB_09302;AL JOULANE;الجولان;BD LA RESISTANCE ALIA MOHAMMEDIA;شارع المقاومة العاليا المحمدية;0523326056;Mohammadia;Grand Casablanca;Collegial
+ETAB_09303;ABDERRAHMANE CHENNAF;عبد الرحمان شناف;BD AL HOURRIYA ALIA MOHAMMEDIA;شارع الحرية العالية;0523323622;Mohammadia;Grand Casablanca;Collegial
+ETAB_09304;IBN RACHIQ;إبن رشيق;BD CHOURAFA ALIA MOHAMMEDIA;شارع الشرفاء العلية;0523325201;Mohammadia;Grand Casablanca;Collegial
+ETAB_09305;YAAKOUB EL MANSOUR;يعقوب المنصور;BD DE LA RESISTANCE ALIA MOHAMMEDIA;شارع المقاومة العالية;0523283052;Mohammadia;Grand Casablanca;Collegial
+ETAB_09306;EL AKID AL ALLAM;العقيد العلام;BDMONASTIR ALIA;شارع منستير العالية;0523312272;Mohammadia;Grand Casablanca;Collegial
+ETAB_09307;MOHAMMEDIA;المحمدية;RUE DE SOUSS KASBAH MOHAMMEDIA;زنقة سوس القصبة;0523323579;Mohammadia;Grand Casablanca;Collegial
+ETAB_09308;PALESTINE;فلسطين;BDDE SEBTA ALIA MOHAMMEDIA;شارع سبتة العليا;0523323716;Mohammadia;Grand Casablanca;Collegial
+ETAB_09309;ALLAL BEN ABDELLAH;علال بن عبد الله;BDMY YOUSSEF KASBAH MOHAMMEDIA;شارع مولاي يوسف القصبة المحمدية;0523324934;Mohammadia;Grand Casablanca;Collegial
+ETAB_09310;ALMAGHRIB AL ARABI;المغرب العربي;QUARTIER LA COLLINE bd dakar;شارع دكار لاكولين المحمدية;0523327764;Mohammadia;Grand Casablanca;Collegial
+ETAB_09311;AVENUE SLAOUI;شارع السلاوي;AV SLAOUI RUE ABD ELAZIZ BOUTALEB;شارع السلاوي طريق عبد العزيز بوطالب;0660146379;Fès;Fès - Boulmane;Collegial
+ETAB_09312;AL KODS;القدس;RUE IBN EL ATTIR;شارع ابن الأثير طريق عين الشقف;0660146382;Fès;Fès - Boulmane;Collegial
+ETAB_09313;ABDELKRIM DAOUDI;عبدالكريم الداودي;av LISSANE EDDINE ibn khateb SIDI BRAHIM FES;شارع لسان الدين ابن الخطيب سيدي ابراهيم;0660146380;Fès;Fès - Boulmane;Collegial
+ETAB_09314;IBN AJROUM;إبن أجروم;HAY TARIK I;حي طارق 1;0660146375;Fès;Fès - Boulmane;Collegial
+ETAB_09315;OMAR AL KHAYAM;عمر الخيام;BLAD ACH ACH zenkat lala malika;زنقة للامليكة اكدال فاس;0660146378;Fès;Fès - Boulmane;Collegial
+ETAB_09316;IMAM ALI;الإمام علي;RUE AL IMAM ALI bp 2105 VN FES;زنقة الإمام علي ص ب 2105;0660146377;Fès;Fès - Boulmane;Collegial
+ETAB_09317;AL ATLASS;الأطلس;RUE ibn al mouataz al atlass;زنقة ابن المعتز الأطلس;0660146381;Fès;Fès - Boulmane;Collegial
+ETAB_09318;BENI MARINE;بني مرين;RUE al irak BP2238;زنقة العراق ص ب 2238;06 60 14;Fès;Fès - Boulmane;Collegial
+ETAB_09319;ABBASS SEBTI;أبي العباس السبتي;MECHOUAR FES JDID;شارع علال الفاسي المشور فاس الجديد;0660146385;Fès;Fès - Boulmane;Collegial
+ETAB_09320;IBN AL BANNAE;إبن البناء;hy narjis a BP5514 SIDI BRAHIM fes;حي النرجس أ ص ب 5514 سيدي ابراهيم فــاس;0660146386;Fès;Fès - Boulmane;Collegial
+ETAB_09321;HASSAN BENCHEKROUN;الحسن بنشقرون;ROUTE D IMMOUZER FES SAIS;طريق ايموزار ص ب 2298;0660146394;Fès;Fès - Boulmane;Collegial
+ETAB_09322;ANNARJISS;النرجس;NARJIS ROUTE DE SEFROU;شارع مولاي رشيد حي النرجس طريق صفرو;0660146388;Fès;Fès - Boulmane;Collegial
+ETAB_09323;BEL HASSAN OUAZZANI;محمد بن الحسن الوزاني;HAY NARJISS C;حي النرجس C طريق صفرو;0660146392;Fès;Fès - Boulmane;Collegial
+ETAB_09324;AZIZ AMINE;عزيز أمين;RUE ALLAl EL FASSI al BATHAE;شارع علال الفاسي البطحاء;0660146395;Fès;Fès - Boulmane;Collegial
+ETAB_09325;SIDI MOHAMED BEN ABDERAHMANE AL IRAQI;سيدي محمد بن عبد الرحمان;EZZIATTE al batha FESMEDINA;الزيات البطحاء فاس الدينة;0660146396;Fès;Fès - Boulmane;Collegial
+ETAB_09326;MOHAMMED EL FASSI;محمد الفاسي;AKBET EL FIRANE FESMEDINA;عقبة الفيران فاس المدينة;0660146397;Fès;Fès - Boulmane;Collegial
+ETAB_09327;FATIMA AL FIHRIA;فاطمة الفهرية;AIN AZLITEN FESMEDINA;عين الزليتن فاس المدينة;0660146398;Fès;Fès - Boulmane;Collegial
+ETAB_09328;L ABDELKARIM AL KHATTABI;ثانوية عبد الكريم الخطابي;QUARTIER LAKHIAM MUNICIPALITE D AGADIR;حي الخيام بلدية أكادير;0528-22-09-24;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09329;L AL IDRISSI TECHNIQUE;ثانوية الادريسي التقنية;QUARTIER INDUSTRIEL MUNICIPALITE D AGADIR;الحي الصناعي بلدية أكادير;0528-22-81-69;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09330;L YOUSSEF BNOU TACHFIN;ثانوية يوسف بن تاشفين;CITE SUISSE MUNICIPALITE D AGADIR;الحي السويسري بلدية أكادير;0528-84-14-76;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09331;L RIDA SLAOUI;ثانوية رضا السلاوي;QUATIER MOHAMMED VI MUNICIPALITE D AGADIR;حي محمد السادس احشاش ص.ب:3149 بلدية اكادير;0661913128;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09332;L ZERKTOUNI;ثانوية الزرقطوني;BD ABDERRAHIM BOUABID MUNICIPALITE D AGADIR;شارع عبد الرحيم بوعبيد بلدية اكادير;0661913130;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09333;L AL KHALIJ;ثانوية الخليــج;QUARTIER AL MOHIT MUNICIPALITE D AGADIR;حـي الحسنيـة بلديــة أكاديــر;0661913121;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09334;L LALLA MERIYEM;ثانوية للا مريم;AVENUE CHEIKH SAADI MUNICIPALITE D AGADIR;شارع الشيخ السعدي;0661913126;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09335;L BADR;ثانوية بدر;DOUAR AMZIL MUNICIPALITE D AGADIR;دوار امزيل بلدية اكادير;0661985080;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09336;L. MOHAMED DERFOUFI;ثانوية محمد الدرفوفي;LOTISSEMENT AZZAITOUN MUNICIPALITE DE TIKIOUINE;تجزئة الزيتون بلدية تكوين;0661445163;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09337;L IBN MAJA;ثانوية ابن ماجة;QUARTIER DAKHLA MUNICIPALITE D AGADIR;حي الداخلة بلدية أكادير;0661913125;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09338;L ABOULABBAS SEBTI;ثانوية ابو العباس السبتي;QUARTIER AL WIFAQ MUNICIPALITE D AGADIR;حي الوفاق بلدية اكادير;0661982517;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09339;L ANOUAL;ثانوية انوال;BD ABDERRAHIM BOUABID MUNICIPALITE D AGADIR;شارع عبد الرحيم بوعبيد بلدية اكادير;0661913122;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09340;L SIDI EL HAJ SAID;ثانوية سيدي الحاج سعيد;DRARGA CENTRE COMMUNE DRARGA;مركز الدراركة جماعة الدراركة;0661913129;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09341;l AOURIR;ثانوية أورير;AOURIR CENTRE COMMUNE DAOURIR;أورير المركز جماعة أورير;0661913123;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09342;L AL AMAL;ثانوية الأمل;TIKIOUINE;تكوين;0661-60-12-81;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09343;L Ajdir;ثانوية أجدير;Quartier Al Houda;حي الهدى;0660123652;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09344;L Al Majd;ثانوية المجد;Quartier Hay Mohamadi;الحي المحمدي;0660123658;Agadir Ida Outanane;Sous - Massa - Draa;Qualifiant
+ETAB_09345;NOYAU LYCEE SED MY YOUSSEF;نواة ثانوية سد مولاي يوسف;AIT ADEL;أيت عادل;;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09346;LYCEE qualifiant TAMESLOUHT;الثانوية التأهيلية تمصلوحت;Centre TAMESLOUHT;تمصلوحت;0654829960;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09347;LYCEE QUALIFIANT GHMATE;الثانوية التأهيلية غمات;GHMATE;غمـــــــــات;;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09348;lycee qualifiant ASNI;الثانوية التأهيلية أسنــي;ASNI;أسنــي;0661903361;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09349;lycee qualifian NOUVEAU LYCEE;الثانوية التأهيلية الثانوية الجديدة;CENTRE AIT OURIR;مركز ايت اورير;0661488169;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09350;lycee qualifiant TOUAMA;الثانوية التأهيلية التوامة;CENTRE TOUAMA;مركز التوامة;0661236780;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09351;lycee qualifiant IBNOU MAJA;الثانوية التأهيلية ابن ماجة;CENTRE AMIZMIZ;مركز امزميز;0661237740;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09352;lycee qualifiantTOUBKAL;الثانوية التأهيلية توبقال;CENTRE TAHANNAOUT COMMUNE TAHANNAOUTE;مركز تحناوت جماعة تحناوت;0661903927;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09353;lycee qualifiant ABATIH;الثانوية التأهيلية ابطيح;CENTRE AIT OURIR MUNICIPALITE AIT OURIR;مركز ايت اورير بلدية ايت اورير;;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09354;lycee qualifiant AL FARAHIDI;الثانوية التأهيلية الفراهيدي;CENTRE AMIZMIZ COMMUNE AMIZMIZ;مركز امزميز;0524454082;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09355;lycee qualifiant BIR ANZARANE;الثانوية التأهيلية بئر انزران;CENTRE TAHANNAOUTE COMMUNE TAHANNAOUTE;مركز تحناوت جماعة تحناوت;0524-48-40-95;Al Haouz;Marrakech - Tensift - Al Haouz;Qualifiant
+ETAB_09356;MOULAY ALI CHRIF LYCEE;مولاي علي الشريف;HAY MARMOUCHA AL HOCEIMA;حي مرموشة الحسيمة;0539-98-26-92;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09357;IMZOUREN LYCEE;امزورن;RUE AFGHANISTANE IMZOUREN;زنقة افغانستان امزورن;0539-80-60-22;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09358;MOULAY SMAIL LYCEE;مولاي اسماعيل;HAY ALMATAR ALKADIM IMZOUREN;حي المطار القديم امزورن;0539-80-73-56;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09359;(LYCEE) TARGUIST QUALIFIANT;ثانوية ترجيست التأهيلية;BD WALI AL AAHD BP:156 TARGUIST;شارع ولي العهد ترجيست;0539-80-81-53;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09360;AL BADISSI (LYCEE);الباديسي;AVENUE ANOUAL AL HOCEIMA;شارع انوال الحسيمة;0539-98-22-47;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09361;IMAM MALIK LYCEE;الإمام مالك;AVENUE TAREK BNOU ZIYAD AL HOCEIMA;شارع طارق بن زياد الحسيمة;0539-98-26-95;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09362;AL KHAWARIZMI LYCEE;الخوارزمي;2EME QARTIER BNI BOUAYACH;الحي الثاني بني بوعياش;0539-80-48-06;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09363;IBNOU ROCHD LYCEE;ابن رشد;AL HAY ALJADID BNI BOUAYACH;الحي الجديد بني بوعياش;0539804914;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09364;CHARIF MOHAMMED AMEZIANE(LYCEE);الشريف محمد امزيان;CENTRE BeNI HADIFA;مركز بني حذيفة;0539810231;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09365;lycee BNI BOUFRAH;بني بوفراح;COMMUNE BNI BOUFRAH;جماعة بني بوفراح;0539843775;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09366;LYCEE alhadi teyeb hamou;ثانوية الهادي الطيب حمو;BNI AMMART;بني عمارت;0539843558;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09367;lycee AL KHOUZAMA;الخزامى;AL HOCEIMA;الحسيمة;0539840235;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09368;lycee RIF;الريف;COMMUNE Ajdir;لدية أجدير;0539802690;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09369;LYCEE AL FARABI;الفارابي;COMMUE ISSAGUEN;جماعة إساكن;0666619154;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09370;lycee ERRAZI;الرازي;MUNICIPALITE TARGUIST;تارجيست;0663609279;Al Houceima;Taza - Al Hoceima - Taounate;Qualifiant
+ETAB_09371;MOHAMED AJANA;محمد أجانا;HAY RIAD MEKNES;حي الرياض - مكناس;0661318224;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09372;IBNOU ARROUMI;إبن الرومي;BD AL FAKIH GHAZI ZITOUNE MEKNES;شارع الفقيه الغازي الزيتون مكناس;0535538291;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09373;ESSALAM;السلام;WAHDA 3 SIDI BOUZEKRI;سيدي بوزكري;0661911387;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09374;MOHAMMED V;محمد الخامس;LOT AL OUAHDA OUISLANE;نجزئة الوحدة ويسلان;0661124935;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09375;EL MANFALOUTI;المنفلوطي;el manfalouti lotissement dakhla hay salam;المنفلوطي تجزئة الداخلة حي السلام;0535555341;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09376;BADR;بدر;riad zitoune 8arr;رياض الزيتون المقاطعة 8;0661073895;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09377;ibnou el baytar;إبن البيطار;quartier el mansour route agourai;حي المنصور طريق أكوراي;;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09378;toulal;تولال;quartier toulal;حي تولال;0618177182;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09379;OUED EL MAKHAZINE;واد المخازن;DOUAR SOUSSI WISLANE;دوار السوسي ويسلان;0535548158;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09380;AL MARJIIA;المرجعية;bel air bmo;بلير برج مولاي عمر مكناس;0535-52-34-19;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09381;HOUMMANE EL FETOUAKI;حمان الفطواكي;DIOUR ESSALAM COMMUNE ALISMAILIA;ديور السلام حي التقدم;0535450982;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09382;LYCEE DE L ACADEMIE ROYALE MILITAIRE;الأكاديمية الملكية العسكرية;ACADEMIE ROYALE MILITAIRE COMMUNE MEKNES;الأكاديمية الملكية العسكرية;0535536226;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09383;MOULAY YOUSSEF;مولاي يوسف;1 BD ZAYNE COMMUNE MEKNES;1 زنقة زيان;0535-52-08-15;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09384;malika el fassi;مالكة الفاسي;BOUFKRANE COMMUNE BOUFKRANE;بوفكران;0661124902;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09385;LAHCEN BEN MOHAMED BEN MBAREK;لحسن بن محمد بن مبارك;COMMUNE MHAYA;المهاية;0535449154;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09386;MOULAY ISMAIL;المولى اسماعيل;rue wahhabi ali ben jilali vn meknes;شارع الوهابي علي بن الجيلالي المدينة الجديد مكناس;0535520217;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09387;LALLA AMINA;للا أمينة;PLACE ABDELAZIZ BEN DRISS;ساحة عبدالعزيز بن ادريس;0535520587;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09388;NAHDA;النهضة;BD BIR INZARANE COMMUNE MEKNES;شارع بئر أنزران;035-52-01-36;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09389;IMAM GHAZALI;الإمام الغزالي;BEL AIR COMMUNE MEKNES;حي بلير;035-52-28-79;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09390;MASSIRA;المسيرة;BORJ MOULAY OMAR COMMUNE MEKNES;برج مولاي عمر;035-52-69-23;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09391;TARIK BEN ZYAD;طارق بن زياد;BASSATINE COMMUNE MEKNES;البساتين;0535500403;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09392;KHAWARIZMI;الخوارزمي;PLACE KHAIBER COMMUNE MY IDRISS ZERHOUNE;ساحة خيبر;035-54-40-56;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09393;AIN KARMA;عين كرمة;AIN KARMA COMMUNE AIN KARMA;عين كرمة;0535400554;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09394;AHMED BEN ALI BASSOU;أحمد بن علي باسو;CENTRE URBAIN AIN JEMAA COMMUNE AIN JEMAA;مركز عين جمعة;035-51-09-79;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09395;KASBAT;القصبة;QUARTIER AGDAL;حي أكدال;05355309-61;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09396;mohamed el meknassi;محمد المكناسي;DIOUR JDAD SIDI AMER COMMUNE MEKNES;ديور الجداد حي سيدي عمرو;0535-53-07-23;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09397;IBN AL HAYTHEM;ابن الهيثم;BAB BEL KARI COMMUNE MEKNES;حي باب بلقري مكناس;035-53-75-60;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09398;ZITOUNE;الزيتون;ASAADA ZITOUNE;السعادة الزيتون;035-53-83-48;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09399;OMAR IBN AL KHATTAB;عمر بن الخطاب;BD ABDELKARIM AL KHATTABI SBATA C.M.MEKNES;شارع عبد الكريم الخطابي اسباتا;0535536790;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09400;ABDERRAHMANE IBN ZIDANE;عبد الرحمان بن زيدان;RUE AL YAMOURI SIDI BABA COMMUNE MEKNES;حي سيدي بابا;0535-53-09-95;Meknes;Meknès - Tafilalet;Qualifiant
+ETAB_09401;LYCEE QUALIFIANT TYRS;التيرس;BIR GUENDOUZ;بئر كندوز;0662892555;Aousserd;Oued Ed - dhab - Lagouira;Qualifiant
+ETAB_09402;OUED ESSAFA;وادي الصفا;cité agricole assa;الحي الفلاحي - أســــــــا;0528700517;Assa Zag;Guelmim - Es - smara;Qualifiant
+ETAB_09403;OKBA IBNOU NAFIE;عقبة بن نافع;AVENUE 19 MAI HAY IDARI;شارع 19 ماي الحي الإداري;0528700331;Assa Zag;Guelmim - Es - smara;Qualifiant
+ETAB_09404;RGHIOUA;ارغيوة;ZAG CENTRE;الزاك المركز;0661627418;Assa Zag;Guelmim - Es - smara;Qualifiant
+ETAB_09405;LYCEE EZZERKTOUNI;ثانوية الزرقطوني التأهيلية;TANANT CENTRE;تنانت المركز;0661940836;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09406;LYCEE KADI AYAAD;تانوية القاضي عياض الناهيلية;AIT AATAB CENTRE;ايت اعتاب المركز;023-45-01-86;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09407;LYCEE OuZOUD;ثانوية أزود التأهيلية;AVENUE HASSAN II AZILAL;شارع الحسن الثاني;023-45-83-07;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09408;LYCEE OMAR BEN ABDELAZIZ;ثانوية عمر بن عبد العزيز التأهيلية;TIMOULILT CENTRE;تيموليلت المركز;0661940849;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09409;LYCEE HASSAN PREMIER;ثانوية الحسن الأول التأهيلية;TAGLEFT CENTRE;مركز تاكلفت;0523-44-26-07;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09410;LYCEE OUED EL ABID;ثا,واد العبيد;FOUM JEMAA;فم الجمعة;0523505064;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09411;LYCEE AL MASSIRA;ثانوية المسيرة التاهيلية;ROUTE DE MARRAKECH AZILAL;طريق مراكش ازيلال;023-45-82-35;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09412;LYCEE DEMNATE;ثانوية دمنات التاهيلية;quartier ighir tirsal;حي إغير ترسال;0661940861;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09413;LYCEE SED BIN EL OUIDANE;ثانوية سد بين الويدان التأهيلية;AFOURER CENTRE;افورار المركز;0523-44-00-27;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09414;LYCEE OUAOUIZEGHT;ثانوية واويرغت التاهيلية;ROUTE TILOUGUITE OUAOUIZEGHT;طريق تيلوكيت واويزغت;0523-44-20-93;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09415;LYCEE TIFARITI;ثانوية اتيفاريتي التأهيلية;BZOU CENTRE;ابزو المركز;0661940862;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09416;LYCEE TECHNIQUE MED VI;ثانوية محمد السادس التقنية;Quartier Tanout Azilal;حي تانوت أزيلال;0661940860;Azilal;Tadla - Azilal;Qualifiant
+ETAB_09417;LYCEE iGHRaM LAALAM;الثانوية التأهيلية إغرم لعلام;COMMUNE RURALE DIR LAKSIBA;جماعة دير القصيبة;0661940920;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09418;LYCEE ATTOUFFAH;ثانوية التفاح التأهيلية;CENTRE TIZI NISLI;مركز تيزي نسلي;0523422620;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09419;LYCEE ANNOUR;ثانوية النور التأهيلية;LOTISSEMENT ANNOUR COMMUN OULED M'BAREK;تجزئة النور جماتعة أولاد امبارك;074909454;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09420;LYCEE SIDI AMR OU HALLI;ثانوية سيدي اعمر أوحلي التأهيلية;QUARTIER ADMINISTRATIF AGHBALA CENTRE;الحي الإداري مركز أغبالة;0523510163;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09421;lycée ouled ayad;ثانوية اولاد عياد التاهيلية;ouled ayad;اولاد عياد;0678525889;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09422;LYCEE AL ATLAS;ثانوية الأطلس الـتأهيلية;CENTRE ZAOUYAT CHEIKH;مركز زاوية الشيخ;0523-51-92-13;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09423;LYCEE IBNOU TOFAYL;ثانوية ابن طفيل التأهيلية;COMMUNE OULED YAICH;جماعة اولاد يعيش;0523-51-61-98;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09424;Lycee IBNOU EL AOUAM;ثانوية ابن العوام التأهيلية;AL HAY AL IDARI SIDI JABER;الحي الإداري سيدي جابر;0523-45-52-11;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09425;LYCEE IBNOU SINA;ثانوية ابن سينا التاهيلية;BAB FTOUH BENIMELLAL;باب افتوح بني ملال;0661940968;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09426;LYCEE HASSAN II;ثانوية الحسن الثاني التأهيلية;BD BEYROUT BENI MELLAL;شارع بيروت;0523-48-24-51;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09427;LYCEE MOHAMED V;ثانوية محمد الخامس التقنية;BOULEVARD 20 AOUT QUARTIER ATLAS;شارع 20 غشت حي اطلس;0523-48-32-43;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09428;LYCEE MOULAY RACHID;ثانوية مولاي رشيد التأهيلية;HAY MAJJAT ROUTE DE CASA sidi hammou ezzine;حي مجاط طرق الدارالبيضاء سيدي حمو الزين;0661940976;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09429;LYCEE TAREK IBNOU ZYAD;ثانوية طارق بن زياد التأهيلية;Boulevard MOHAMED V IGUIGUE;شارع محمد الخامس ، إكيك;0661940973;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09430;LYCEE AL AMRYA;ثانوية العامرية التأهيلية;HAY EL AMRIA;حي العامرية;0523-48-76-40;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09431;LYCEE MOHA OU HAMMOU;ثانوية موحى وحمو التأهيلية;HAY OURIR BENI MELLAL;حي أورير بني ملال;0661940972;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09432;LYCEE MOULAY ISMAIL;ثانوية مولاي اسماعيل التأهيلية;RUE SIDI BELGASEM KASBA TADLA;زنقة سيدي بلكاسم قصبة تادلة;0523418939;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09433;LYCEE OUM ROUMMANE;ثانوية أم الرمان التأهيلية;HAY BOUYMAJANE ROUTE DE KHENIFRA;حي بويمجان طرق خنيفرة;0523419944;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09434;LYCEE TAGHZIRT;ثانوية تاكزيرت التأهيلية;QUARTIER ADMINISTRATIF AIT HBIBI;الحي الإداري , أيت حبيبي;0661940987;Beni Mellal;Tadla - Azilal;Qualifiant
+ETAB_09435;LYCEE QUALIFIANT CHARIF AL IDRISSI;الثانوية التأهيلية الشريف الادريسي;boulevard des far benslimane;شارع الجيش الملكي بنسليمان;0523291593;Benslimane;Chaouia - Ourdigha;Qualifiant
+ETAB_09436;LYCEE QUALIFIANT HASAN II;الثانوية التأهيلية الحسن الثاني;BOULEVARD HASSAN 2 COMMUNE BEN SLIMANE;شارع الحسن الثاني جماعة بنسليمان;0523-29-14-77;Benslimane;Chaouia - Ourdigha;Qualifiant
+ETAB_09437;LYCEE QUALIFIANT IBN KHALDOUNE;الثانوية التأهيلية ابن خلدون;BD ALLAL BEN ABDELLAH;شارع علال بن عبد الله;0537743283;Benslimane;Chaouia - Ourdigha;Qualifiant
+ETAB_09438;LYCEE QUALIFIANT Mohamed ben abdelkrim el khattabi;الثانوية التأهيلية محمد بن عبد الكريم الخطابي;CENTRE MELLILA COMMUNE MELLILA;مركز مليلة جماعة مليلة;0671803720;Benslimane;Chaouia - Ourdigha;Qualifiant
+ETAB_09439;Lycée qualifiant EL MANSOURIA;الثانوية التأهيلية المنصورية;Commune El Mansouria;جماعة المنصورية;0661915554;Benslimane;Chaouia - Ourdigha;Qualifiant
+ETAB_09440;KHALID BNOU ELOUALID;خالد بن الوليد;RUE LAIMOUNE HAY ESSAADA;زنقة الليمون حي السعادة;0642140515;Berkane;l'Oriental;Qualifiant
+ETAB_09441;IBNOU SINA;ابن سينا;HAY GHARBI;الحي الغربي;;Berkane;l'Oriental;Qualifiant
+ETAB_09442;ALQODS;القدس;ROUTE DE MARRAKECH B P180;زنقة مراكش ص ب 180;036-61-30-78;Berkane;l'Oriental;Qualifiant
+ETAB_09443;IBN BATOUTA;ابن بطوطة;MUNICIPALITE AKLIM;أكليم;0536635037;Berkane;l'Oriental;Qualifiant
+ETAB_09444;laymoune;الليمون;route oujda;طريق وجدة;0574901152;Berkane;l'Oriental;Qualifiant
+ETAB_09445;ABOU LKHAIR;أبي الخير;LYCEE ABOU LKHAIR RUE LA VICTOIRE;شارع النصر;036-61-38-35;Berkane;l'Oriental;Qualifiant
+ETAB_09446;MOULOUIYA;ملوية;HAY AL MASSIRA ALKHADRA;حي المسيرة الخضراء;0642140524;Berkane;l'Oriental;Qualifiant
+ETAB_09447;ENNAHDA;النهضة;ROUTE DE BERKANE;شارع بركان أحفير;0536628157;Berkane;l'Oriental;Qualifiant
+ETAB_09448;LYCEE AGRICOLE;الثانوية الفلاحية;ROUTE DE MADAGH;طريق مداغ;036-61-19-23;Berkane;l'Oriental;Qualifiant
+ETAB_09449;Lycée AHMED BEN MOHAMED ERRACHDI;ثانوية احمد بن محمد الراشدي التأهيلية;CITE ADMINISTRATIVE COMMUNE BOUJDOUR;مركز يوجدور;061900387;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Qualifiant
+ETAB_09450;Lycée ENNACER;ثانوية النصر التأهيلية;HAY EL WAHDA COMMUNE BOUJDOUR;حي الوحدة بوجدور;0661901542;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Qualifiant
+ETAB_09451;Lycée AL BAKALI;ثانوية البقالي التأهيلية;QUARTIER ATANMIYA BOUJDOUR;حي التنمية بوجدور;0661644746;Boujdour;Laayoune - Boujdour - Sakia Al Hamra;Qualifiant
+ETAB_09452;MOULAY EL HASSANE;مولاي الحسن;hay nahda MISSOUR CENTRE;مركز ميسور حي النهضة;;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09453;ABOU HANIFA;أبو حنيفة;COMMUNE LAKSABI MOULOUYA;جماعة لقصابي;;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09454;OMAR IBN AL KHATTAB;عمر بن الخطاب;TANDIT 19 COMMUNE FRITISSA BOULMANE;تانديت 19 جماعة افريطيسة اقليم بولمان;0663660424;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09455;ABOU BAKR ERRAZI;ابو بكر الرازي;GUIGOU CENTRE;كيكو المركز;0660146362;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09456;TICHOUKT;تيشوكت;BOULEMANE CENTRE;بولمان المركز;0660146361;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09457;MISSOUR MIXTE;ميسور المختلطة;MISSOUR CENTRE;ميسور المركز;0660146360;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09458;EL MOURABITINE;المرابطين;OUTAT EL HAJ CENTRE;اوطاط الحاج المركز;0660146359;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09459;2 OCTOBRE;2اكتوبر;IMOUZER MARMOUCHA CENTRE;ايموزار مرموشة المركز;0660146358;Boulmane;Fès - Boulmane;Qualifiant
+ETAB_09460;JABER BNOU HAYANE;جابر بن حيان;128 BD LA RESISTANCE COMMUNE SIDI BELYOUT;128 شارع المقاومة سيدي بليوط;0522-30-92-15;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09461;AL KHANSA;الخنساء;15 RUE RIAD COMMUNE SIDI BELYOUT;15 زنقة الرياض سيدي بليوط;0522-22-33-07;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09462;CHAWQI;شوقي;2 BD MOHAMED ABDOUH COMMUNE SIDI BELYOUT;2 شارع محمد عبده سيدي بليوط;0522-27-73-62;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09463;IBN TOUMERT;ابن تومرت;100 AVENUE HASSAN PREMIER COMMUNE SIDI BELYOUT;100 شارع الحسن الأول سيدي بليوط;0522-27-42-36;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09464;OMAR BNOU ALKHATTAB;عمر بن الخطاب;RUE EL MEDIAK ANFA COMMUNE ANFA;زنقة المضيق أنفا;0522-36-49-40;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09465;MOULAY IDRISS PREMIER;مولاي إدريس الأول;BD ABDELLATIF BEN KADOUR COMMUNE ANFA;شارع عبد اللطيف بن قدور أنفا;0522-36-20-32;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09466;OUALLADA;ولادة;RUE AHMED CHERCI COMMUNE ANFA;زنقة أحمد الشرسي أنفا;0522-36-12-33;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09467;AL MASJID;المسجد;RUE IBNOU JAHIRE ALHANK COMMUNE ANFA;زنقة ابن جهير العنق أنفا;0522-39-15-54;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09468;AL OUAHA;الواحة;RUE AHMED KADMIRI COMMUNE MAARIF;زنقة أحمد القدميري المعاريف;0522-25-66-18;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09469;MOULAY ABDELLAH;الأمير مولاي عبد الله;35 BD MODIBO KEITA COMMUNE MAARIF;35 شارع موديبوكيتا المعاريف;0522-28-22-75;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09470;ABDELKRIM LAHLOU;عبد الكريم لحلو;147 BD MY IDRISS PREMIER COMMUNE MAARIF;147 زنقة مولاي إدريس الأول المعاريف;0522-86-00-07;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09471;AL IMAM AL BOUKHARI;الإمام البخاري;RUE SAVOIE COMMUNE MAARIF;زنقة سافوا المعاريف;0522860009;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09472;ZERYAB;زرياب;BD IBN SINA MAARIF;شارع ابن سينا;0522365899;Casablanca Anfa;Grand Casablanca;Qualifiant
+ETAB_09473;LYCEE MOHAMED VI;الثانوية التأهيلية محمد السادس;HAY TRIPOLI RUE 7;حي طرابلس زنقة 7;022281800;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09474;JAMAL EDDINe ALMAHIAOUI;جمال الدين المهياوي;EL AMAL 2 PROLONGEMENT BD AL FIDA;شارع الفداء الممتد حي الامل 2;022288268;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09475;SALAHEDDIN AL AYOUBI;صلاح الدين الايوبي;AMAL 2 PROLONGEMENT BD ALFIDA;أمل 2 امتداد شارع الفداء;0522284898;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09476;TAHA HOUSSEIN;طه حسين;IDRISSIA 2;حي الإدريسية 2;022815237;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09477;OUM AL BANINE;أم البنين;HAY EL MASJID RUE iii;حي المسجد زنقة 3;022281115;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09478;AL KHAOUARIZMI;الخوارزمي;BD LA GIRONDE;شارع لاجيروند;022808332;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09479;BIR ANZARANE;بئرانزران;BD LA GIRONDE RUE LA DORDOGNE;زنقة لادوردون شارع لاجيروند;022812917;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09480;MOHAMED V;محمد الخامس;BD 2 MARS;شارع 2 مارس;022286002;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09481;EL BAKILLANI;الباقلاني;SIDI MAAROUF 4 RUE 50;سيدي معروف 4 زنقة 50;022288678;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09482;FATIMA AZZAHRA;فاطمة الزهراء;83 BD VICTOR HUGO - EL MECHOUAR;زاوية شارع فيكتور هيغو والامام القسطلاني;022303911;Al fida_Mers Sultan;Grand Casablanca;Qualifiant
+ETAB_09483;EL BOUHTOURI;البحتري;RUE IBNOU HAZEM LAVILLETE HAY MOHAMMADI;زنقة ابن حزم لافيليث الحي المحمدي;0 522602392;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09484;MOSTAFA LAMAANI;مصطفى المعاني;LAVILLETE HAY MOHAMMADI;لافيليث الحي المحمدي;0522-62-36-14;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09485;HOUSSAIN BNOU ALI;الحسين بن علي;BOULEVARD LA GRANDE CEINTURE HAY MOHAMMADI;شارع الحزام الكبير الحي المحمدي;0522666604;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09486;IBNOU AL BANNA AL MOURAKOUCHI;ابن البناء المراكشي;RUE EMILE BRINI ROCHES NOIRES;زنقة إميل بروني الصخور السوداء;0522-62-02-75;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09487;OKBA BNOU NAFII;عقبة بن نافع;BD OQBA BNOU NAFII HAY MOHAMMADI;شارع عقبة بن نافع الحي المحمدي;022-60-40-32;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09488;BAROUDI;البارودي;ROUTE ALWAHDA AIN SEBAA;طريق الوحدة عين السبع;022-35-32-70;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09489;IMAM MALIK;الإمام مالك;RUE SIJILMASSA BELVEDERE ROCHES NOIRES;زنقة سجلماسة بلفدير الصخور السوداء;022-24-36-36;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09490;IBNOU AL AOUAM;ابن العوام;MAMAR AL MADARIS AIN SEBAA;ممر المدارس عين السبع;0522-35-00-08;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09491;LYCEE DES SPORTIFS;ثانوية الرياضيين;ROUTE ALWAHDA AIN SEBAA;طريق الوحدة عين السبع;0522350610;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09492;AL FARABI;الفارابي;PROJET HASSAN 2 HAY MOHAMMADI;مشروع الحسن الثاني الحي المحمدي;0661799278;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09493;ABDELKRIM KHATTABI;عبد الكريم الخطابي;BD LA GRANDE CEINTURE HAY MOHAMMEDi;شارع الحزام الكبير الحي المحمدي;0522636657;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09494;Ibn sina;ابن سينا;Résidence al amane ain sebaa;إقامة الأمان عين السبع;;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Qualifiant
+ETAB_09495;lycée téchnique Anoual;الثانوية التأهيلية التقنية أنوال;Haddaouia2 ain chock;الحداوية2 عين الشق الدارالبيضاء;0672419946;Ain Chok;Grand Casablanca;Qualifiant
+ETAB_09496;ABDELLAH EL AYACHI;عبدالله العياشي;Sidi Maarouf La Colline2;2سيدي معروف - لاكولين -;0522786282;Ain Chok;Grand Casablanca;Qualifiant
+ETAB_09497;IBNO arabi;ابن عربي;SIDI MAAROUF;سيدي معروف;0662074550;Ain Chok;Grand Casablanca;Qualifiant
+ETAB_09498;ABDELKRIM AL KHATTABI;عبدالكريم الخطابي;dyar aljadida;الديار الجديدة;;Ain Chok;Grand Casablanca;Qualifiant
+ETAB_09499;ABDELKHALEK TORRES;عبدالخالق الطريس;HAY MY ABDELLAH RUE 101;حي مولاي عبدالله زنقة101;022-87-34-13;Ain Chok;Grand Casablanca;Qualifiant
+ETAB_09500;LAMSALLA;المصلى;HAY MOULAY ABDELLAH Ain chok;حي مولاي عبد الله عين الشق;0522212872;Ain Chok;Grand Casablanca;Qualifiant

@@ -1,0 +1,8 @@
+{
+  "num_batches_processed": 1,
+  "input_files_detected": 22,
+  "rows_ingested_last_run": 100,
+  "total_parquet_rows": 10431,
+  "checkpoint_location": "/Users/zouhair/Documents/processus_bigdata/data/checkpoints",
+  "parquet_location": "/Users/zouhair/Documents/processus_bigdata/data/processed_parquet"
+}

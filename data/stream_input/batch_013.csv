@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_06001;ENAJD;النجد;RUE ABDELKERIM AL KHATABI NOUGD GUERCIF;شارع عبد الكريم الخطابي النجد جرسيف;0535676447;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06002;EL QUODS;القدس;BD MY YOUSSEFROUTE OUJDA GUERCIF;شارع مولاي يوسف طريق وجدة جرسيف;0535676370;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06003;BNOU BATTOUTA;بن بطوطة;BD IBN BATTOUTA ,GUERCIF;شارع بن بطوطة جرسيف;035-67-61-20;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06004;MALOUYA;ملوية;BD AL HIZAM AL KABIRGUERCIF;شارع الحزام الكبير جرسيف;0661-53-09-56;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06005;CHOUIBIR;الشويبير;CHOUIBIR GUERCIF;الشويبير جرسيف;067-95-40-98;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06006;SIBAOUIH;سيبويه;QUARTIER NOUGD GUERCIF;حي النجد جرسيف;035-20-00-48;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06007;TAHLA EL JADIDA;تاهلة الجديدة;QUARTIER AL AMAL TAHALA;حي الأمل تاهلة;0652118195;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06008;EL MANDAR EL JAMIL;المنظر الجميل;HAY AL MANDAR AL JAMILE,TAHALA;حي المنظر الجميل تاهلة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06009;MOULAY ABDELLAH CHRIF;مولاي عبد الله الشريف;RUE BOUHADLI TAHALA;شارع بوهدلي تاهلة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06010;TARIK BNOU ZIAD;طارق بن زياد;RUE BOUHADLI TAHALA;شارع بوهدلي تاهلة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06011;OUED EDDAHAB;وادي الذهب;HAY AL MASSIRA,TAHALA;حي المسيرة تاهلة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06012;ELOUZ;اللوز;AKNOUL CENTRE;أكنول المركز;0535-27-70-28;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06013;AKNOUL;أكنول;AKNOUL CENTRE;أكنول المركز;0668-30-35-50;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06014;OUED AMLIL;وادي أمليل;OUED AMLIL CENTRE;وادي أمليل المركز;063-10-50-09;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06015;EL MAHATTA -OUED AMLIL-;المحطة - وادي أمليل -;OUED AMLIL CENTRE;وادي أمليل المركز;063-62-59-66;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06016;HAMRIA;حمرية;hay HAMRIA guercif;حمرية جرسيف;0535676323;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06017;MATMATA;مطماطة;MATMATA COMMUNE MATMATA;مطماطة جماعة مطماطة;0535-67-70-35;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06018;ZERARDA;الزراردة;ZERARDA centre cercle TAhla taza;الزراردة المركز دائرة تاهلة - تازة;0535279581;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06019;ecole ouled zbair;مدرسة اولاد ازباير;OULED ZBAIR CENTRE COMMUNE OULED ZBAIR;اولاد ازباير المركز جماعة اولاد ازباير;0535204022;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06020;BOURED CENTRE;بورد المركز;COMMUNE BOURD CENTRE;جماعة بورد المركز جماعة بورد;035 67 43 84;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06021;LAAZIB CENTRE;العزيب المركز;DOUAR LAAZIB COMMUNE BOURED;دوار العزيب جماعة بورد;067-38-24-80;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06022;MAALI CENTRE;الماعلي المركز;DOUAR EL MAALI COMMUNE BOURED;دوارالماعلي جماعة بورد;077-44-72-47;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06023;CHOUHADA CENTRE;الشهداء المركز;AJDIR CENTRE COMMUNE AJDIR;دوار الشهداء المركز جماعة أجدير;067-95-45-08;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06024;INAHNAHAN CENTRE;إنحناحن المركز;DOUAR INAHNAHAN COMMUNE AJDIR;دوار إنحناحن المركزجماعة أجدير;035-20-73-38;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06025;AIR OUAHDOUD CENTRE;إيار أحدود المركز;DOUAR AIR OUAHDOUD COMMUNE AJDIR;دوار إيار أحدود المركز جماعة أجدير;061-57-64-24;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06026;TIZI BOUDRISS CENTRE;تيزي بودريس المركز;DOUAR TIZI BOUDRISS COMMUNE AJDIR;دوار تيزي بودريس المركز جماعة أجدير;0535218187;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06027;IHAMOUTEN CENTRE;إحموتن المركز;DOUAR IHAMOUTEN COMMUNE GZENNAYA;دوار إحموتن جماعة أكزناية;0535218181;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06028;MALAL CENTRE;ملال المركز;DOUAR MALAL COMMUNE GZENNAYA;دوار ملال جماعة أكزناية;0660143936;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06029;TIGHAZRATINE CENTRE;تغزراتين المركز;DOUAR TIGHAZRATINE COMMUNE GZENNAYA;دوار تغزراتين جماعة أكزناية;0671189362;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06030;GZANAYA CENTRE;أكزناية المركز;DOUAR GZENNAYA COMMUNE GZENNAYA;دوار أكزناية جماعة أكزناية;062-39-16-28;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06031;BASSATINE LOUZE CENTRE;بساتين اللوز المركز;JBARNA COMMUNE JBARNA;دوار بساتين اللوز جماعة الجبارنة;0660142890;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06032;OULED HADOU CENTRE;أولاد حدو المركز;DOUAR OULED HADOU COMMUNE JBARNA;دوار أولاد حدو جماعة الجبارنة;063-59-94-94;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06033;SIDI ALI BOURAKBA CENTRE;سيدي علي بورقبة المركز;SIDI ALI BOUREKBA COMMUNE SIDI ALI BOURAKBA;دوار سيدي علي بورقبة جماعة سيدي علي بورقبة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06034;TASTITE CENTRE;تاستيت تامركز;DOUAR TASTITE COMMUNE SIDI ALI BOURAKBA;دوارتاست جماعة سيدي علي بورقبة;0535214331;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06035;KHABABA CENTRE;خبابة المركز;DOUAR KHABABA COMMUNE SIDI ALI BOURAKBA;دوار خبابة جماعة سيدي علي بورقبة;061-67-72-55;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06036;BNI HAZM CENTRE;بني حازم المركز;DOUAR BNI HAZM COMMUNE SIDI ALI BOURAKBA;دوار بني حازم جماعة سيدي علي بورقبة;064-52-55-33;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06037;OUED NKOUR CENTRE;واد النكور المركز;DOUAR TIZI ANDRAR COMMUNE SIDI ALI BOURAKBA;دوار تيزي أندرار جماعة سيدي علي بورقبة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06038;TISI OUSLI CENTRE;تيزي وسلي المركز;TISI OUSLICOMMUNE TIZI OUASLI;دوار تيزي وسلي جماعة تيزي وسلي;0660119996;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06039;TAGHILASTE CENTRE;تاغلاست المركز;DOUARTAGHILASTE COMMUNE TIZI OUASLI;دوار تاغلاست جماعة تيزي وسلي;0660126273;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06040;ANDOUF CENTRE;أندوف المركز;DOUAR ANDOUF COMMUNE TIZI OUASLI;دوار أندوف جماعة تيزي وسلي;0650526241;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06041;OULED BOURIMA CENTRE;اولاد بوريمة المركز;OULED BOURIMA COMMUNE OULED BOURIMA;اولاد بوريمة جماعة اولاد بوريمة;067407824;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06042;MAZKITAM CENTRE;مزكيتام المركز;KIADAT MEZGUITEM COMMUNE OULED BOURIMA;قيادة مزكيتام جماعة مزكيتام;062-76-15-76;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06043;SIDI BELKASSEM CENTRE;سيدي بلقاسم المركز;DOUAR HBIRCHET COMMUNE MEZGUETEM;دوار حبيرشات جماعة مزكيتام;0660143945;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06044;AIN MZIZOU CENTRE;عين امزيزو المركز;AINMZIZOU COMMUNE MEZGUETEM;عين امزيزو جماعة مزكيتام;060-69-33-77;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06045;STAH LAMGHASSEL CENTRE;سطح المغاسل المركز;STAH LAMGHASSEL COMMUNE RAS LAKSAR;دوار سطح المغاسل جماعة رأس القصر;0661477989;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06046;BNI DAMAL CENTRE;بني دمال المركز;BNI DAMAL COMMUNE RAS LAKSAR;دوار بني دمال جماعة رأس القصر;070-89-06-97;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06047;ABIAD CENTRE;إبياض المركز;RAS LAKSAR CENTRE.;دوار إبياض جماعة رأس القصر;071-70-06-16;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06048;SEBBAB CENTRE;الصباب المركز;SEBBAB CENTRECOMMUNE SEBBAB;دوار الصباب جماعة الصباب;0660143887;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06049;BOURACHED CENTRE;بوراشد المركز;COMMUNE SEBBABCOMMUNE SEBBAB;دوار بوراشد جماعة الصباب;0660143967;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06050;OUFRIDENE CENTRE;أفريدن المركز;OUFRIDENECOMMUNE SEBBAB;دوار أفريدن جماعة الصباب;4764;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06051;BERKINE CENTRE;بركين المركز;COMMUNE BERKINE.;جماعة بركين;065-44-04-75;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06052;BOUHASSANE CENTRE;بوحسان المركز;DOUAR BOUHASSANE COMMUNE BERKINE;دوار بوحسان جماعة بركين;0660143752;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06053;TIGHZA CENTRE;تيغزة المركز;DOUAR TIGZA.COMMUNE BERKINE;دوار تيغزة جماعة بركين;0666-47-20-77;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06054;TAMJILT CENTRE;تامجيلت المركز;TAMJILT COMMUNE BERKINE;تامجيلت جماعة بركين;;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06055;LAMDAFRA CENTRE;المظافرة المركز;LAMDAFRA COMMUNE HOUARA;لمظافرة جماعة هوارة اولاد رحو;035-67-54-49;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06056;OULED HADDA CENTRE;اولاد حادة المركز;OULAD HADDA COMMUNE HOUARA;دوار اولاد حادة جماعة هوارة اولاد رحو;0662230567;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06057;GHAFFOULA CENTRE;غفولة المركز;DOUAR GHAFOULA COMMUNE HOUARA OULED RAHOU;دوارغفولة جماعة هوارة اولاد رحو;0658660188;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06058;JEL CENTRE;الجل المركز;JEL COMMUNE HOUARA OULED RAHOU;دوارالجل جماعة هوارة اولاد رحو;035-67-51-77;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06059;TADDARTE CENTRE;تادرت المركز;TADDARTE. COMMUNE TADDARET;دوار تادارت جماعة تادارت;- - -;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06060;RANATE CENTRE;الرانات المركز;RANATE CENTRE COMMUNE TADDARET;دوار الرانات جماعة تادارت;- - -;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06061;safsafate centre;الصفصافات المركز;SAFSAFAT COMMUNE TADDARET;دوار الصفصافات جماعة تادارت;.660143740;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06062;SOUIHLA CENTRE;السويهلة المركز;DOUAR SOUIHLA COMMUNE TADDARET;دوارالسويهلة جماعة تادارت;0660143961;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06063;MSOUNE CENTRE;امسون المركز;MSSOUNE COMMUNE TADDARET;دوار امسون جماعة تادارت;0660143973;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06064;AHMED LAHBIB YAAKOUBI CENTRE;احمد الحبيب اليعقوبي المركز;AHMED LAHBIB YAAKOUBI CENTRE COMMUNE LAMRIJA;احمد الحبيب اليعقوبي دوار ارشيدة جماعة لمريجة;0668149976;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06065;LAMRIJA CENTRE;المريجة المركز;LAMRIJA COMMUNE LAMRIJA;دوار المريجة جماعة لمريجة;0662883689;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06066;OULED HMID CENTRE;اولاد احميد المركز;OULAD HMID COMMUNE LAMRIJA;دوار اولاد احميد جماعة لمريجة;4816;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06067;SIDI LAFDIL CENTRE;سيدي لفضيل المركز;SIDI LAFDIL COMMUNE SAKA;دوار سيدي لفضيل جماعة صاكة;0652118039;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06068;TASTFACHTE CENTRE;تسطفاشت المركز;TASATFACHT COMMUNE SAKA;دوار تاسطفاشت جماعة صاكة;0661768413;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06069;TIZI N TASSA CENTRE;تيزي نتاسا المركز;DOUAR TISI N ATSSA COMMUNE SAKA;دوار تيزي نتاسا جماعة صاكة;0652118003;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06070;EL KHAT CENTRE;الخط المركز;KHAT COMMUNE SAKA;دوار الخط جماعة صاكة;- - -;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06071;OULED KHLOUF CENTRE;اولاد اخلوف المركز;OULAD KHLOUF COMMUNE SAKA;دوار اولاد خلوف جماعة صاكة;063-88-12-61;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06072;SANGAL CENTRE;صانكال المركز;SANKAL COMMUNE SAKA;دوار إبرحوتن جماعة صاكة;0667-09-35-15;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06073;0ULED OUTMANE CENTRE;اولاد عثمان المركز;DOUAR OULED OUTMANE COMMUNE SAKA;دوار اولاد عثمان جماعة صاكة;0660143731;Guercif;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06074;BOUZEMLANE CENTRE;بوزملان المركز;BOUZEMLAN CENTRECOMMUNE AIT SEGHROUCHENE.;بوزملان المركز جماعة آيت سغروشن;0535677780;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06075;BOUFEKRANE CENTRE;بوفكران المركز;DOUAR BOUFAKRAN COMMUNE AIT SEGHROUCHENE;دوار بوفكران جماعة آيت سغروشن;035-67-91-23;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06076;TIBARBARINE CENTRE;تيبربارين المركز;DOUAR EL ABOUZ COMMUNE AIT SAGHROUCHEN;دوار العبوزجماعة آيت سغروشن;068-75-33-61;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06077;AIN DFALI CENTRE;عين الدفالي;DOUAR AIN DFALI COMMUNE AIT SAGHROUCHEN;دوار عين الدفالي جماعة آيت سغروشن;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06078;LAKHZANA CENTRE;لخزانة المركز;DOUAR LAKHZANA COMMUNE AIT SEGHROUCHENE.;دوارالخزانة جماعة آيت سغروشن;066-07-13-01;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06079;ELANSAR CENTRE;العنصر المركز;DOUAR EL ANSAR COMMUNE MAGHRAOUA.;دوار العنصر جماعة مغراوة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06080;MAGHRAOUA CENTRE;مغراوة المركز;DOUAR MAGHRAOUA. COMMUNE MAGHRAOUA;دوارمغراوة جماعة مغراوة;035-28-46-51;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06081;TMOURGHOUTE CENTRE;تمورغوت المركز;DOUAR TMOURGHOUT. COMMUNE MAGHRAOUA;دوارتمورغوت جماعة مغراوة;066-25-84-38;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06082;TLAJDOUTE CENTRE;تلاجدوت المركز;DOUAR TALAJDOUT COMMUNE MAGHRAOUA.;دوار تلاجدوت جماعة مغراوة تازة;0671-18-93-18;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06083;TAZARINE CENTRE;تازارين المركز;DOUAR TAZARINE COMMUNE TAZARINE.;دوارتازارين جماعة تازرين;;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06084;JAMAA ESSOUK CENTRE;جامع السوق;DOUAR JAMAA ESSOUK. COMMUNE TAZARINE;دوار جامع السوق جماعة تازرين;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06085;TANKRAREMTE CENTRE;تنكرارمت المركز;DOUAR TANKRAREMTE COMMUNE BOUYABLANE;دوارتنكرارمت جماعة بويبلان;0663091763;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06086;AIN BOUMASSAY CENTRE;عين بومساي المركز;AIN BOUMASSAY COMMUNE MATMATA;عين بوماساي جماعة مطماطة;0535677782;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06087;AIN FANDAL CENTRE;عين فندل المركز;AIN FANDAL COMMUNE MATMATA;دوارعين فندل جماعة مطماطة;066-03-61-78;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06088;BAB SOUK CHAJRA CENTRE;باب سوق الشجرة المركز;BAB SOUK CHAJRA COMMUNE SMIA;دوارباب سوق الشجرة جماعة الصميعة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06089;MEHDI BEN TOUMARTE CENTRE;المهدي بن تومرت المركز;SMIAA. COMMUNE SMIA;الصميعة جماعة الصميعة;035-67-94-72;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06090;OUED JAMAA CENTRE;وادالجمعة المركز;OUED JAMAA. COMMUNE SMIA;واد الجمعة جماعة الصميعة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06091;OUED EL MALEH CENTRE;واد المالح المركز;OUD EL MALAH. COMMUNE ZRARDA;دوارواد المالح جماعة الزراردة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06092;OUED LAHMER CENTRE;واد لحمر المركز;OUED LAHMER COMMUNE ZRARDA;دوارواد لحمر جماعة الزراردة;0535727449;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06093;OUED BROUM CENTRE;واد ابروم المركز;OUED BROUM COMMUNE BNI FTAH;دوارواد ابروم جماعة بني افتح;066-47-94-56;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06094;BNI FTAH CENTRE;بني افتح المركز;COMMUNE BNI YAFTAH. COMMUNE BNI FTAH;بني افتح المركز جماعة بني افتح;0667-50-57-03;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06095;EL MIZAB CENTRE;الميزاب المركز;EL MIZAB. COMMUNE BNI FTAH;الميزاب جماعة بني افتح;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06096;TRAIBA CENTRE;الترايبة المركز;TRAIBA. COMMUNE TRAIBA;الترايبة جماعة الترايبة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06097;EL KHARROUBA CENTRE;الخروبة المركز;DOUA EL KHARROUBA. COMMUNE TRAIBA;دوارالخروبة جماعة الترايبة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06098;BAB JANANE CENTRE;باب جنان المركز;BAB JANANE COMMUNE TRAIBA;دوارباب جنان جماعة الترايبة;0535218029;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06099;JAMLILA CENTRE;الجمليلة المركز;DOUAR JAMLILA COMMUNE TRAIBA;الجمليلة المركز جماعة الترايبة;0660143725;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06100;SIDI AHMED ZERROUK CENTRE;سيدي أحمد زروق المركز;SIDI AHMED ZEZRROUK. COMMUNE TAIFA;سيدي أحمد زروق جماعة الطايفة;035218430;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06101;SAAIDA CENTRE;السعايدة المركز;SAIDA COMMUNE TAIFA;السعايدة المركز جماعة الطايفة;0660126379;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06102;BAB LAMROUJ CENTRE;باب المروج المركز;BAB LAMROUJ. COMMUNE TAIFA;باب المروج جماعة الطايفة;073-38-93-57;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06103;KAF EL GHAR CENTRE;كهف الغار المركز;KAF EL GHAR CENTRE COMMUNE KAF AL GHAR;كهف الغار المركز;0660143954;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06104;ZAITOUNA CENTRE;الزيتونة المركز;DOUAR ZAITOUNA COMMUNE KAF AL GHAR;دوارالزيتونة جماعة كهف الغار;0610373296;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06105;SEMAMDA CENTRE;الصمامدة المركز;COMMUNE KAF EL GHAR.;دوار الصمامدة المركز جماعة كهف الغار;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06106;SIDI BOUSSALEM CENTRE;سيدي بوسالم المركز;DOUAR SIDI BOUSSALEM. COMMUNE KAF AL GHAR;دوار سيدي بوسالم المركزجماعة كهف الغار;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06107;HAD LAKDIM CENTRE;م/م الأحد القديم -المركز;COMMUNE HAD MSILA CERCLE TAINASTE;جماعة أحد امسيلة - دائرة تايناست;067-25-35-20;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06108;HAD M SILA CENTRE;احد امسيلة المركز;COMMUNE HAD M SILA.;احد امسيلة المركز;0535218051;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06109;BNI KHALLAD CENTRE;بني خلاد المركز;COMMUNE MSILA;دوار بني خلاد المركز جماعة احد امسيلة;0677540305;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06110;LABRARHA CENTRE;البرارحة المركز;COMMUNE BRARHA. COMMUNE BRARHA;دوار البرارحة المركز جماعة البرارحة;067-74-96-42;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06111;BNI M HAMED CENTRE;بني امحمد المركز;COMMUNE BRARHA;دوار بني امحمد المركز جماعة البرارحة;0660143939;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06112;EL GOUZATE CENTRE;الجوزات المركز;COMMUNE EL GOUZATE;الجوزات المركز;067-50-52-80;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06113;M ZAOUROU CENTRE;امزاورو المركز;COMMUNE EL GOUZATE;دوار امزاورو المركز جماعة الجوزات;0660143959;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06114;TAINASTE CENTRE;تايناست المركز;COMMUNE TAINASTE;تايناست المركز;035-28-02-07;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06115;BNI KRAMA CENTRE;بني كرامةالمركز;COMMUNE TAINASTE;دوار بني كرامةالمركز جماعة تايناست;0666201009;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06116;AHL MOULA CENTRE;أهل مولة المركز;DOUAR AHL MOULA. COMMUNE TAINASTE;دوار أهل مولة المركز جماعة تايناست;0652117486;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06117;EL JALA CENTRE;الجالة المركز;COMMUNE TAINASTE;دوار الجالة المركز جماعة تايناست;4858;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06118;SIDI MAJBAR CENTRE;سيدي مجبر المركز;COMMUNE BAB BOUDIR;دوار سيدي مجبر المركز جماعة باب بودير;0668753392;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06119;BAB BOUDIR CENTRE;باب بودير المركز;COMMUNE BAB BOUDIR;باب بودير المركز;062-34-72-82;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06120;BNI OUJJANE CENTRE;بني وجان المركز;COMMUNE BAB MARZOUKA;دوار بني وجان المركز جماعة باب مرزوقة;068-50-08-93;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06121;BAB MARZOUKA CENTRE;باب مرزوقة المركز;COMMUNE BAB MARZOUKA;باب مرزوقة المركز;062-35-07-22;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06122;NAFAK CENTRE;النفق المركز;COMMUNE BAB MARZOUKA. COMMUNE BAB MARZOUKA;باب مرزوقة المركز;066-21-38-95;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06123;CHAKKA CENTRE;الشقة المركز;COMMUNE BAB MARZOUKA;الشقة المركز جماعة باب مرزوقة;0535218216;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06124;GUELDAMAN CENTRE;كلدمان المركز;COMMUNE GALDAMANE;كلدمان المركز;067690230;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06125;BNI MAHCEN;بني محسن;DOUAR BNI MAHCEN. COMMUNE GALDAMANE;دوار بني محسن جماعة كلدمان;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06126;BECHIYINE CENTRE;بشيين المركز;DOUAR BECHIYINE COMMUNE GALDAMANE;دوار بشيين المركز جماعة كلدمان;035-28-24-08;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06127;JABLA CENTRE;جبلة المركز;COMMUNE GALDAMANE;دوار جبلة المركز جماعة كلدمان;060-71-78-86;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06128;JOUNA CENTRE;اجعونة المركز;DOUAR JOUNA COMMUNE GALDAMANE;دوار اجعونة المركز جماعة كلدمان;035-28-32-25;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06129;BNI ALI CENTRE;بني علي المركز;COMMUNE MAKNASSA AL GHARBIA;مكناسة الغربية المركز;0666213895;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06130;BIR ANZARANE CENTRE;بئر انزران المركز;COMMUNE MAKNASSA ACHARQIA;جماعة مكناسة الشرقية;0535218209;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06131;BOUKELLAL CENTRE;بوقلال المركز;COMMUNE MAKNASSA ACHARQIA;بوقلال المركز جماعة مكناسة الشرقية;0667505333;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06132;LAATAMNA CENTRE;العثامنة المركز;COMMUNE MAKNASSA ACHARQIA;دوار العثامنة ا جماعة مكناسة الشرقية;0667-25-34-54;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06133;OULED ABDELLAH MOUSSA CENTRE;اولاد عبد الله موسى المركز;DOUAR OULED ABDELLAH MOUSSA COMMUNE BNI LENT;دوار اولاد عبد الله موسى جماعة بني لنت;068-15-24-17;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06134;BNI LENT CENTRE;بني لنت المركز;BNI LENT CENTRE COMMUNE BNI LENT;بني لنت المركز جماعة بني لنت;035-28-02-52;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06135;BAB SEBT CENTRE;باب السبت المركز;DOUAR BAB SEBT COMMUNE BNI LENT;دوار باب السبت جماعة بني لنت;063-11-46-23;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06136;BAB RAMLA CENTRE;باب الرملة المركز;DOUAR BAB RAMLA COMMUNE OULED CHRIF;دوار باب الرملة جماعة أولاد الشريف;062-56-56-64;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06137;EL OUMMAL;العمال;DOUAR EL OUMMAL COMMUNE OULED CHRIF;دوار العمال جماعة أولاد الشريف;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06138;TAAOUNIA CENTRE;التعاونية المركز;TAAOUNIA LHASSANIA COMMUNE OULED CHRIF;التعاونية الحسنية جماعة أولاد الشريف;0660119933;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06139;TAOUFIK CENTRE;التوفيق المركز;COMMUNE OULED ZBAIR;جماعة اولاد ازباير;067-17-84-02;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06140;OULED BEN TITA CENTRE;أولاد بنطيطة المركز;DOUAR OULED BENTITA COMMUNE OULED ZBAIR;دوار اولاد بنطيطة جماعة اولاد ازباير;062-62-84-31;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06141;AIN SAID CENTRE;عين سعيد المركز;DOUAR AIN SAAID COMMUNE OULED ZBAIR;دوار عين سعيد جماعة اولاد ازباير;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06142;ROUKBA CENTRE;الركبة المركز;DOUAR ERROUKBA COMMUNE OULED ZBAIR;دوار الركبة جماعة اولاد ازباير;067-69-41-89;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06143;BOUHLOU CENTRE;بوحلو المركز;BOUHLOU CENTRE COMMUNE BOUHLOU;بوحلو المركز جماعة بوحلو;068-34-65-18;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06144;KAOUANE CENTRE;كاوان المركز;DOUAR KAOUANE. COMMUNE BOUHLOU;دوار كوان جماعة بوحلو;0611702568;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06145;BOUCHFAA CENTRE;بوشفاعة المركز;BOUCHFAA CENTRE COMMUNE BOUCHFAA;بوشفاعة المركز جماعة بوشفاعة;066-92-35-08;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06146;AHL BOUDRISS CENTRE;أهل بودريس المركز;DOUAR AHL BOUDRISS COMMUNE BOUCHFAA;دوار أهل بودريس جماعة بوشفاعة;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06147;BNI OUARDANE CENTRE;بني وردان المركز;DOUAR BNI OUARDANE COMMUNE BOUCHFAA;دوار بني وردان جماعة بوشفاعة;0672947010;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06148;EL GAADA EL HAMRA CENTRE;الكعدة الحمراء المركز;DOUAR ALGAADA ELHAMRA COMMUNE GHIATA AL GHARBIA;دوار الكعدة الحمراء جماعة غياثة الغربية;0652117966;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06149;LAMLAAB CENTRE;لملاعب المركز;DOUAR LAMLAAB COMMUNE GHIATA AL GHARBIA;دوار الملاعب جماعة غياثة الغربية;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06150;SIDI ABDELLAH CENTRE;سيدي عبد الله المركز;DOUAR SIDI ABDELLAH COMMUNE GHIATA AL GHARBIA;دوار سيدي عبد الله جماعة غياثة الغربية;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06151;SIDI BOUBKER CENTRE;سيدي بوبكر المركز;DOUAR SIDI BOUBKER COMMUNE GHIATA AL GHARBIA;دوار سيدي بوبكر جماعة غياثة الغربية;067-76-66-08;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06152;BNI M'GARA CENTRE;بني مكارة المركز;DOUAR BNI MGARA COMMUNE GHIATA AL GHARBIA;دوار بني مكارة جماعة غياثة الغربية;067-96-03-84;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06153;SANABIL CENTRE;السنابل المركز;COMMUNE RBAA EL FOUKI;جماعة الربع الفوقي;0661-09-35-99;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06154;DHAR EL LOUZ CENTRE;ظهر اللوز المركز;DOUAR DHAR EL LOUZ COMMUNE RBAA EL FOUKI;دوار ظهر اللوز جماعة الربع الفوقي;0653460589;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06155;BNI FRASSEN CENTRE;بني فراسن المركز;BNI FRASSEN CENTRE COMMUNE BNI FRASSEN;بني فراسن المركز جماعة بني فراسن;035-67-20-02;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06156;M'RILOU CENTRE;مريلو المركز;DOUAR MRILOU COMMUNE BNI FRASSEN;دوار مريلو جماعة بني فراسن;062-63-34-79;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06157;T FAZA CENTRE;تفازة;DOUAR TFAZA COMMUNE BNI FRASSEN;دوار تفازة جماعة بني فراسن;- - -;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06158;SEBT LAKDIM CENTRE;السبت القديم المركز;SEBT LAKDIM COMMUNE BNI FRASSEN;السبت القديم جماعة بني فراسن;0652117464;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06159;DOUAOUER CENTRE;الدواور المركز;DOUAR DOUAOUER COMMUNE BNI FRASSEN;دوار الدواور جماعة بني فراسن;067-30-39-00;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06160;OULED AMER CENTRE;اولاد عامر المركز;DOUAR OULED AMER. COMMUNE BNI FRASSEN;دوار اولاد عامر جماعة بني فراسن;066-50-11-54;Taza;Taza - Al Hoceima - Taounate;Primaire
+ETAB_06161;ECOLE EN NAHDA;مدرسة النهضة;AV ALQODSLALLA MERYEMVILLE SIDI IFNI;شارع القدس حي للا مريم مدينة سيدي افني;0669595746;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06162;ECOLE IBN TOFAIL;مدرسة ابن طفيل;AV MOHAMED V;شارع محمد الخامس;0667239896;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06163;ECOLE HALIMA ESSAADIA;مدرسة حليمة السعدية;17AV HASSAN II VILLE SIDI IFNI;شارع الحسن التاني مدينة سيدي افني;0660246015;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06164;ECOLE AL FATH;مدرسة الفتح;WIDADIYAT ELFATH SDD IFNI;ودادية الفتح سيدي افني;0528-87-52-64;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06165;ECOLE EL AHD AL JADID;مدرسة العهد الجديد;1 AV LAYOUNE HAY LALLA MARIAM VILLE SIDIIFNI;شارع العيون حي للا مريم مدينة سيدي افني;0669595453;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06166;ECOLE EDDAKHLA;مدرسة الداخلة;AV OUJDA ABOU ALKHOTOT IFNI;شارع وجدة ابو الخطوط سيدي افني;0669595746;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06167;ECOLE CHARIF EL IDRISSI;مدرسة الشريف الادريسي;ABOU LKHOTOT CERCLE IFNI;حي ابو الخطوط;0664538392;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06168;ECOLE LALLA MERIEME;مدرسة للا مريم;PLACE MCHOUR VILLE TIZNIT;ساحة المشور مدينة تيزنيت;0528-86-23-71;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06169;ECOLE 18 NOVEMBRE;مدرسة 18 نونبر;BAB LAKHMIS VILLE TIZNIT;باب الخميس مدينة تيزنيت;0528-86-34-66;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06170;ECOLE BIR ANZARANE;مدرسة بئر انزران;AV SIDI ABDERRHMAN VILLE TIZNIT;شارع سيدي عبدالرحمان مدينة تيزنيت;069595739;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06171;ECOLE IBN ROCHD;مدرسة ابن رشد;QUARTIER ALMASSIRA VILLE TIZNIT;حي المسيرة مدينة تيزنيت;028-86-45-02;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06172;ECOLE HASSAN I;مدرسة الحسن الاول;QUARTIER ADMINISTRATIF VILLE TIZNIT;الحي الاداري مدينة تيزنيت;028-86-20-35;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06173;ECOLE AIN EZZARKA;مدرسة العين الزرقاء;RUE MJJAT AFRAG TIZNIT;زنقة مجاط افراك تيزنيت;028-86-20-51;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06174;ECOLE AL MOKHTAR ESSOUSSI;مدرسة المختار السوسي;QUARTIER ALMASSIRA VILLE TIZNIT;حي المسيرة مدينة تيزنيت;0528-86-35-32;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06175;ECOLE AL WAFA;مدرسة الوفاء;QUARTIER TABOUDIBT VILLE TIZNIT;حي تبوديبت مدينة تزنيت;0666020629;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06176;ECOLE EL YAAKOUBI;مدرسة اليعقوبي;LOTISSEMENT BIYZNKAD AFRAG VILLE TIZNIT;تجزئة بيزنكاض افراك مدينة تيزنيت;069595741;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06177;ECOLE MOULAY EZZINE;مدرسة مولاي الزين;QUARTIER ALMASSIRA VILLE TIZNIT;حي المسيرة مدينة تيزنيت;0669595742;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06178;ECOLE MOHAMED V;مدرسة محمد الخامس;AV HASSAN II TAFRAOUT;شارع الحسن التاني;0528-80-00-06;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06179;ECOLE CHAIKH MA EL AIYNIN;مدرسة الشيخ ماء العينين;MUNICIPALITE AKHSAS;بلدية الاخصاص;0528670921;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06180;ECOLE AL MARGHITI;مدرسة المرغيتي;MUNICIPALITE LAKHSSAS;بلدية الاخصاص;0661530290;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06181;ECOLE MOHAMED VI TALAINT;مدرسة محمد السادس تالعينت;DOUARTALAINT OULAD GERRAR CENTRE COMMUNE REGGADA;دوار تالعينت اولاد جرار مركز جماعة الركادة;0669595713;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06182;ECOLE ORIGINALE;مدرسة التعليم الاصيل;RUE ALJAMAA LAKBIR IDA GFA VILLE TIZNIT;زنقة الجامع الكبير اداوكفا مدينة تيزنيت;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06183;CENTRE ADAY s/s alouz;مركزية اداي م/م اللوز;DOUAR ADAY;دوار اداي;0669595744;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06184;CENTRE MESTI;مركزية مستي;CENTRE COMMUNE MESTI;مركز جماعة مستي;0669595640;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06185;CENTR IHANDARN;مركزية احندارن;DOUAR IHANDARN;دوار احندارن;0660123231;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06186;CENTRE SBOUYA;مركزية اسبويا;CENTRE COMMUNE SBOYA;مركز جماعة اسبويا;0669595641;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06187;CENTRE TAHRMOUCHT;مركزية تهرموشت;DOUAR TAHRMOUCHT;دوار تهرموشت;0669595642;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06188;CENTRE AHL BOUCHAITE;مركزية اهل بوالشايت;DOUAR AHL BOUCHAITE;دوار اهل بوالشايت;0669595644;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06189;CENTRE ANAMER;مركزية انامر;DOUAR ANAMER;دوار انامر;0669595643;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06190;CENTRE ADAY;مركزية اداي;DOUAR ADAY;دوار اداي;0669595645;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06191;CENTRE FOM KIZI;مركزية فم كيزي;DOUAR FOM KIZI mesti bp 10;دوار فم كيزي;0669595646;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06192;CENTRE IMI N FAST;مركزية امي نفاست;CENTRE COMMUNE IMI N FAST;مركز جماعة امي نفاست;- -;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06193;CENTRE TNINE AMELLOU;مركزية اتنين املو;CENTRE COMMUNE TNINE AMELLOU;مركز جماعة اتنين املو;0669595648;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06194;CENTRE IDAWSOGM;مركزية اداوسكوم;DOUAR IDAWSOGM;دوار اداوسكوم;0669595650;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06195;CENTRE IMI O GUENI;مركزية امي اكني;DOUAR IMmi ogni;دوار امي اكني;0669595649;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06196;CENTRE ALHFARAT AIT AYOUB;مركزية الحفارات ايت ايوب;DOUAR ALHFARAT AIT AYOUB;دوار الحفارات ايت ايوب;0660123187;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06197;CENTRE TNIN AKDIM;مركزية اتنين اقديم;DOUAR TNINE AKDIM;دوار اتنين اقديم;0660123226;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06198;CENTRE ID BERKA;مركزية ادبركة;DOUAR ID BERKA CENTRE COMMUNE TANGARFA;دوار ادبركة مركز جماعة تنكرفا;0669595651;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06199;CENTRE TAGNZA;مركزية تكنزة;DOUAR TAGNZA;دوار تكنزة;0660123184;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06200;CENTRE SMAHRA;مركزية السماهرة;DOUAR SMAHRA;دوار السماهرة;0669595653;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06201;CENTRE TANGHOULASTE SS AL MOUQAWAMA;مركزية تنغلاست;DOUAR TANGHOULASTE;دوار تنغلاست;0667784193;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06202;CENTRE ARBAA AIT ABDALLAH;مركزية اربعاء ايت عبدالله;CENTRE COMMUNE ARBAA AIT ABDALLAH;مركز جماعة اربعاء ايت عبدلله;0666466099;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06203;CENTRE ID ISSA;مركزية ادعيسى;DOUAR ID ISSA;دوار ادعيسى;0669595655;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06204;CENTRE TILGUEDOUAR;مركزية تلكدوار;DOUAR TILGUEDOUAR;دوار تلكدوار;0660123134;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06205;CENTRE TIGHZOUA;مركزية تيوغزة;CENTRE COMMUNE TIGHZOUA;مركز جماعة تيوغزة;0660123151;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06206;CENTRE IMI OUGNI;مركزية امي اوكني;DOUAR IMI OUGNI;دوار امي اوكني;0679824648;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06207;CENTRE AIT IAZZA;مركزية ايت اعزا;DOUAR AIT IAZZA;دوار ايت اعزا;- - -;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06208;CENTRE BIFOURNA;مركزية بيفورنا;DOUAR BIFOURNA;دوار بيفورنا;0660123133;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06209;CENTRE SIDI ALI BOUZID;مركزية سيدي علي بوزيد;DOUAR SIDI ALI BOUZID tioughza;دوار سيدي علي بوزيد تيوغزة;0660123228;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06210;CENTRE ISSGUE;مركزية اسك;DOUAR ISSGUE;دوار اسك;0669595657;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06211;ECOLE OMAR ELKHIYAM;مدرسة عمر الخيام;CENTRE COMMUNE MIRLEFT;مركز جماعة ميراللفت;0666013241;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06212;CENTRE TAANDITE;مركزية تعنديت;DOUAR TANAMARTE;دوار تنمرت;0669595660;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06213;CENTRE ID MOUSSA OALI;مركزية ادموسى وعلي;DOUAR ID MOUSSA OU ALI;دوار ادموسى وعلي;0669595659;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06214;CENTRE IDBOUCHNI;مركزية ادبوشني;DOUAR IDBOUCHNI mirleft;دوار ادبوشني مير اللفت;0669595663;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06215;CENTRE OUMESNAT;مركزية اومنسات;DOUAR OUMENSAT;دوار اومنسات;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06216;CENTRE AMALOU KHFISS s/s badr;مركزية املو اخنفس م/م بدر;DOUAR AMALOU KHFISS;دوار املو خفيس;0669595665;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06217;CENTRE AZROU WADOU ss mohammed khair din;مركزية ازرو وضو م/م محمد خير الدين;DOUAR AZROU WADOU;دوار ازرو واضو;0660123220;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06218;CENTRE TARSOUAT;مركزية تارسواط;DOUAR AMANOUZ TARSOUAT SS ABI ALBAKAA;دوار امانوز تارسواط;0669596656;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06219;CENTRE IZERBI;مركزية ازربي;DOUAR IZERBI;دوار ازربي;0669- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06220;CENTRE TASSRIRT;مركزية تاسريرت;CENTRE COMMUNE TASSRIRT;مركز جماعة تاسريرت;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06221;CENTRE DOUSSADRAME;مركزية دوسدرم;DOUAR DOUSSADRAM;دوار دوسدرم;0660123235;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06222;CENTRE AFELLA IGHIR;مركزية افلا اغير;CENTRE COMMUNE AFELLA IGHIR;مركز جماعة افلا اغير;0669595668;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06223;CENTRE TIOUADOU;مركزية تيواضو;DOUAR TIOUADOU;دوار تيواضو;0669595669;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06224;CENTRE TAGMOUT;مركزية تكموت;DOUAR TAGMOUT;دوار تكموت;0669595670;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06225;CENTRE IRIGH NTAHALA;مركزية إريغ نتهالة;CENTRE COMMUNE IRIGH NTAHALA;مركز جماعة اغير نتهالة;0669595671;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06226;CENTRE AIT OUAFKA;مركزية ايت وافقا;CENTRE COMMUNE AIT OUAFKA;مركز جماعة ايت وافقا;0528216600;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06227;CENTRE IGUILIZ s/s alabdari;مركزية اكيليز م/م العبدري;DOUAR IGULIZ;دوار اكيليز;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06228;CENTRE ANAMER IGHECHANE s/s bakar hocein ben haisson;مركزية انامر اغشان م/م بكار الحسين بن حيسون;DOUAR ANAMER IGHECHANE;دوار اانامر اغشان;0660123245;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06229;CENTRE DOUGADIR;مركزية الدوكادير;DOUAR DOUGADIR;دوار الدوكادير;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06230;CENTRE ADAY;مركزية اداي;CENTRE COMMUNE TNINE ADAY;مركز جماعة اتنين ةاداي;0660123190;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06231;CENTRE TIZI OUNBED;مركزية تيزي ونيد;DOUAR TIZI OUNBED;دوار تيزي ونيد;0660123225;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06232;CENTRE TAFRAOUT EL MOULOUD;مركزية تافراوت المولود;CENTRE COMMUNE TAFRAOUT EL MOULOUD;مركز جماعة تافراوت المولود;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06233;CENTRE TIGHZA;مركزية تغزا;DOUAR TIGHZA;دوار تغزا;0660123189;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06234;CENTRE ANZI;مركزية انزي;CENTRE COMMUNE ANZI;مركز جماعة انزي;028610227;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06235;CENTRE DAR LARBAA s/s lahocein ben bairok ben aabla;مركزية دار الاربعاء م/م الحسين بن بيروك بن عبلا;DOUAR DAR LARBAA;دوار دار الاربعاء;0660123183;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06236;CENTRE TADARTE s/s achnit ahmed ben belaid;مركزية تادارت م/م اشنيط احمد بن بلعيد;DOUAR TADARTE;دوار تادارت;0669595676;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06237;CENTRE IMI OUGNI;مركزية امي اوكني;DOUAR IMI OUGNI;دوار امي اوكني;0669595675;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06238;CENTRE TIGHMI;مركزية تيغمي;CENTRE COMMUNE TIGHMI;مركز جماعة تيغمي;0669595745;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06239;CENTRE TIWARGANE;مركزية تيوركان;DOUAR TIWARGANE;دوار تيوركان;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06240;CENTRE AMASSINE;مركزية اماسين;DOUAR AMASSINE;دوار اماسين;0660123229;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06241;CENTRE TILOGASSE;مركزية تلوكاس;DOUAR TILOGASSE CENTRE COMMUNE ARBAA AIT AHMED;دوار تلوكاس مركز جماعة اربعاء ايت احمد;0660123138;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06242;CENTRE TAGHAZOUT s/s ahmed bahnini;مركزية تاغزوت م/م احمد باحنيني;DOUAR TAGHAZOUT;دوار تغزوت;0669595677;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06243;CENTRE TINKTOF s/s ahmed ben boujemaa;مركزية تنكطوف م/م احمد بن بوجمعة;DOUAR TINKTOUF;دوار تنكطوف;0660123232;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06244;CENTRE AIT WIDIRN;مركزية ايت وديرن;DOUAR AIT WIDIRN;دوار ايت وديرن;0669595678;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06245;CENTRE ANMESS;مركزية انمس;DOUAR ANMESS;دوار انمس;0669595667;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06246;CENTRE IDA OUSMLAL;مركزية اداوسملال;CNTRE COMMUNE JMAA IDA OUSMLAL;مركز جماعة اداوسملال;0669366947;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06247;CENTRE DOUTIZI;مركزية دوتيزي;DOUAR DOUTIZI;دوار دوتيزي;0669595681;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06248;CENTRE TIDLI;مركزية تيدلي;DOUAR TIDLI;دوار تيدلي;0669595680;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06249;CENTRE AZROU OULILI s/s said ben el hosein ben yahia;مركزية ازور اوليلي م/م سعيد بن الحسين بن يحيى;DOUAR AZROU OULILI;ازور اليلي;0660123221;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06250;CENTRE IGHIR MOUSS;مركزية اغير موس;DOUAR IGHIR MOUSS;دوار اغير موس;0669595682;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06251;CENTRE TIZGUI s/s mohamed salem;مركزية تيزكي م/م محمد سالم;DOUAR TIZGUI COMMUNE AIT ISSAFEN CERCLE ANZI;دوار تزكي جماعة أيت إسافن دائرة أنزي;0669595684;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06252;CENTRE AL KOUZ ASSIF OUDRARE;مركزية الكوز اسيف ادرار;DOUAR AL KOUZ ASSIF OUDRARE;دوار مركزية الكوز اسيف ادرار;0669595683;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06253;CENTRE TIFERMITE;مركزية تيفرميت;DOUAR TIFERMITE;دوار تيفرميت;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06254;CENTRE TAKATARTE;مركزية تكترت;DOUAR TAKATARTE;دوار تكترت;0660123224;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06255;CENTRE TLAT IDAGOUGMAR;مركزية تلاتاء اداكوكمار;CENTRE COMMUNE TLAT IDAGOUGMAR;مركز جماعة اداكوكمار;0669595686;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06256;CENTRE ZAOUIT;مركزية الزاويت;DOUAR ZAOUIT CENTRE COMMUNE SIDI AHMED OU MOUSSA;دوار الزاويت مركز جماعة سيدي احمد اوموسى;0528864718;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06257;CENTRE TOUMANAR;مركزية تومنار;DOUAR TOUMANAR;دوار تومنار;0669595687;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06258;CENTRE IDBAIZ;مركزية ادبعيز;DOUAR IDBAIZ;دوار ادبعيز;0669595688;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06259;CENTRE SIDI DAOUD;مركزية سيدي داود;DOUAR SIDI DAOUD;سيدي داود;0669595711;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06260;CENTRE TATAROUSTE;مركزية تطروست;DOUAR TATAROUSTE;دوار تطروست;0660123118;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06261;CENTRE IKOURAYNE AIT ALI;مركزية اكورين ايت علي;DOUAR IKOURAYNE AIT ALI;دوار اكورين ايت علي;0660123117;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06262;CENTRE ID NACER;مركزية ادناصر;DOUAR ID NACER;دوار ادناصر;0677758510;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06263;CENTRE MIRGHT ss omar ibn khattab;مركزية ميرغت م/م عمر ابن الخطاب;DOUAR MIRGHT CENTRE COMMUNE SIDI HSSAINE OU ALI;دوار ميرغت مركز جماعة سيدي حساين او علي;0669595690;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06264;CENTRE ID WAARAB;مركزية ادوعراب;DOUAR ID WAARAB;دوار ادوعراب;0669595691 -;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06265;CENTRE ID BIFANCHKAR;مركزية ادبيفنشكير;DOUAR ID BIFANCHKAR;دوار ادبيفنشكير;0669595693;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06266;CENTRE ADAROU;مركزية ادارو;DOUAR ADAROU;دوار ادارو;0669-59-56-92;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06267;CENTRE TNINE AIT RKHA;مركزية اتنين ايت الرخاء;CENTRE COMMUNE TNIN AIT RKHA;مركز جماعة اتنين ايت الرخاء;0662136273;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06268;ss abdeljalil alkabajtakounsssa centre;م/م/عبد الجليل القباج .تكنسا المركزية;DOUAR takounssa;دوار تكنسا;0669595694;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06269;CENTRE OKRZ;مركزية اوكرز;DOUAR OKRZ;دوار اوكرز;- - -;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06270;CENTRE IDOU ALI;مركزية ادو علي;DOUAR IDOU ALI;دوار ادوعلي;0669569595;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06271;CENTRE AGNI N DZOUHOU;مركزية اكني ندزوهو;DOUAR AGNI NDZOUHOU;دوار اكني ندزوهو;0660123244;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06272;CENTRE TIWIRDIWINE;مركزية تيورضوين;DOUAR TIWIRDIWINE;دوار تيورضوين;0669595809;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06273;CENTRE TIHENKAK;مركزية تهنكاك;DOUAR TIHOUNKAK CENTRE COMMUNE BOUTROUCH;دوار تهنكاك مركز جماعة بوطروش;0660123119;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06274;CENTRE IZRWALLENE;مركزية ازروالن;DOUAR IZRWALLENE;دوار ازروالن;0662657826;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06275;CENTRE IBDAR;مركزية ابدر;CENTRE COMMUNE IBDAR;مركز جماعة ابدر;0668583769;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06276;CENTRE TAGHLOULOU;مركزية تغلولو;DOUAR TAGHLOULOU;دوار تغلولو;0666021891;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06277;CENTRE TIGHIRT;مركزية تغيرت;CENTRE COMMUNE TIGHIRT;مركز جماعة تغيرت;0660123222;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06278;CENTRE IDBINIRANE;مركزية ادبنران;DOUAR IDBINIRANE Tighirt;دوار ادبنران تغيرت;0660123182;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06279;CENTRE KRAMA;مركزية كرامة;DOUAR KRAMA;دوار كرامة;0673874341;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06280;CENTRE ID EL MAHFOUD;مركزية ادالمحفوض;DOUAR ID EL MAHFOUD;دوار ادالمحفوض;0669595700;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06281;CENTRE NABOUR;مركزية النابور;CENTRE COMMUNE SEBT NABOUR;مركز جماعة السبت النابور;0669595701;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06282;CENTRE TAJJAJT;مركزية تجاجت;DOUAR TAJJAJT;دوار تجاجت;0662288743;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06283;CENTRE FOUZART;مركزية فوزارت;DOUAR FOUZART;دوار فوزارت;0667381232;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06284;CENTRE TACHBANIT AIT KARMOUNE;مركزية تشبنيت ايت كرمون;DOUARTACHBANIT AIT KARMOUNE S;دوار تشبنيت ايت كرمون;0669595702;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06285;CENTRE GAOURE;مركزية كاور;DOUAR GAOURE;دوار كاور;0641807618;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06286;CENTRE ANFEG;مركزية انفك;CENTRE COMMUNE ANFEG;مركز جماعة انفك;0660123139;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06287;CENTRE AGADIR IZRI;مركزية اكادير ايزري;DOUAR AGADIR IZRI;دوار اكادير ايزري;0666330021;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06288;CENTRE TILIOA;مركزية تيلوى;DOUAR TILIOA;دوار تيلوى;0668724672;Sidi ifni;Sous - Massa - Draa;Primaire
+ETAB_06289;centre AIT WIDERNE;مركزية ايت ودرن;DOUAR AIT WIDERNE;دوار ايت ودرن;0669123239;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06290;CENTRE RASMOUKA;مركزية رسموكة;CENTRE COMMUNE RASMOUKA;مركز جماعة رسموكة;0669595705;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06291;CENTRE EL FAIDE;مركزية الفيض;DOUAR EL FAIDE c r arbaa rasmouka;دوار الفيض جماعة أربعاء رسموكة;0669595708;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06292;CُENTRE TAGOUDIRT;مركزية تكديرت;DOUAR TAGOUDIRT;دوار تكديرت;0669595706;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06293;centre AIT BRAHIM OUYOUSF;مركز ايت ابراهيم ايوسف;DOUAR AIT BRAHIM OUYOUSF RASMOUKA;دوار ايت ابراهيم ايوسف;0669595707;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06294;CENTRE EL MAADER EL KABIR;مركزية المعدر الكبير;DOUAR IDHMOU CENTRE COMMUNE EL MAADER EL KABIR;دوار ادهمو مركز جماعة المعدر الكبير;0660123113;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06295;CENTRE OULED NOUMER s/s manssor ibrahim ben belaid;مركزية اولاد النومر م/م منصور ابراهيم بن بلعيد;DOUAR OULED NOUMER;دوار اولاد النومر;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06296;CENTRE AIT OUMRIBT;مركزية ايت امريبط;DOUAR AIT OUMRIBT;دوار ايت امريبط;0669595710;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06297;CENTRE IGHREM;مركزية اغرم;DOUAR IGHREM;دوار اغرم;0669595712;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06298;CENTRE REGGADA;مركزية الركادة;centre COMMUNE REGGADA;مركز جماعة الركادة;0669595696;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06299;CENTRE IGHBOULA s/s abderrahim boaabid;مركزية اغبولة م/م عبدالرحيم بوعبيد;DOUAR IGHBOULA;دوار اغبولة;0669595716;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06300;CENTRE LAHFAYAR;مركزية الحفاير;DOUAR LAHFAIR REGGADA;دوار الحفاير;0660123111;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06301;CENTRE AGUERD;مركزية اكرض;DOUAR AGUERD;دوار اكرض;0669595714;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06302;L BAIRE;مركزية البير;DOUAR L BAIRE;دوار البير;0669595715;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06303;centre SIDI BOUABDLI;مركزية سيدي بوعبدلي;CENTRE COMMUNE SIDI BOUABDLI;مركز جماعة سيدي بوعبدلي;0669595717;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06304;CENTRE TIMJADE;مركزية تيمجاض;DOUAR TIMJADE;دوار تيمجاض;0669595719;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06305;CENTRE TAFRAOUT AIT DAOUD;مركزية تافراوت ايت داود;DOUAR TAFRAOUT AIT DAOUD;دوار تافراوت ايت داود;0669595718;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06306;CENTRE AGHMMOUR;مركزية اغمور;DOUAR AGHMMOUR;دوار اغمور;0669595720;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06307;CENTRE BOUADANE;مركزية بوضان;DOUAR BOUADANE;دوار بوضان;0669595721;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06308;CENTRE BOUNAAMANE;مركزية بونعمان;CENTRE COMMUNE BOUNAAMANE;مركز جماعة بونعمان;0669595722;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06309;CENTRE TAGOUNZA;مركزية تكنسة;DOUAR TAGOUNZA;دوار تكنسة;0661945706;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06310;CENTRE AGADIR OUFALA;مركز اكادير اوفلا;DOUAR AGADIR OUFALA;دواراكادير اوفلا;0669595723;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06311;CENTRE IGALFEN;مركزية اكالفن;DOUAR IGALFEN;دوار اكالفن;0669595724;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06312;ss argane CENTRE SIDI BLAL;م.م اركان مركزية سيدي بلال;DOUAR ifred bounaamane;دوار افرض بونعمان;0669595725;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06313;CENTRE OUIJJANE;مركزية وجان;CENTRE COMMUNE OUIJJANE;مركز جماعة وجان;- - -;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06314;CENTRE ASSAKA;مركزية اسكا;DOUAR ASSAKA;دوار اسكا;0669595726;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06315;CENTRE MIGHRMANE s/s mbarek ben mohammed ben ibrahim;مركزية ميغرمان م/م مبارك بن محمد بن ابراهيم;DOUAR MIGHRMANE;دوار ميغرمان;0669595728;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06316;CENTRE OUCHANE;مركزية اوشان;DOUAR OUCHANE;دوار اوشان;0669595727;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06317;CENTRE AMARAR;مركزية امراغ;DOUAR AMARAR;دوار امراغ;0669595729;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06318;CENTRE IDERK s/s mohammed 6;مركزية ادرق م/م محمد السادس;DOUAR IDERK;دوار ادرق;0669595772;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06319;CENTRE ZAOUITE s/s souss al aalima;مركزية الزاوية م/م سوس العالمة;DOUAR ZAOUITE;دوار الزاوية;0669595733;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06320;ECOLE ahmmed belafrij;مدرسة احمد بلا فريج;DOUAR TAMDGHOUSTE;دوار تمدغوست;0669595735;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06321;CENTRE EL GAADA IDOUBIDA s/s ibn haytam;مركزية الكعدة ادوبيضة م/م ابن الهيتم;DOUAR EL GAADA IDOUBIDA;دوار الكعدة ادو بيضة;0660123230;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06322;CENTRE AL FID s/s falasten;مركزية الفيض م/م فلسطين;DOUAR AL FID;دوار الفيض;0669595731;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06323;ECOLE El bassatInE;مدرسة البساتين;DOUAR DOU TARGA;دوار دوتركا;0669595732;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06324;CENTRE BOUZERZ ss allal el fassi;المركز بوزرز م/م علال الفاسي;DOUAR bouzerz;دوار بوزرز;0669595736;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06325;CENTRE BOUZGUER ss abdelkarim el khatabi;مركز بوزكر م/م عبدالكريم الخطابي;DOUAR BOUZGUER ARBAA SAHEL;دوار بوزكر;0669595767;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06326;CENTRE KRAIMA s/s 11 janvier;مركزية الكريمة م/م 11 يناير;DOUAR KRAIMA;دوار الكريمة;0669595635;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06327;CENTRE ICHAFODN s/s mohamed ben el hachemi;مركزية اشافوطن م/م محمد بن الهاشمي;DOUAR ICHAFODN;دوار اشفوضن;0669595689;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06328;CENTRE SAHEL s/s moussa ibno nossair;مركزية الساحل م/م موسى بن نصير;CENTRE COMMUNE ARBAA SAHEL;مركز جماعة الساحل;0669595766;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06329;CENTRE IFRDA s/s al mouhit;مركزية افردا م/م المحيط;DOUAR IFRDA COMMUNE ARBIAA SAHEL;دوار افرداجماعة أربعاء الساحل;0669595769;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06330;centre SIHBE s/s jabir ibn hayan;مركزية السهب م/م جابر بن حيان;DOUAR SIHBE cr ARBAA SAHEL;دوار السهب جماعة اربعاء الساحل;0669595741;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06331;CENTRE YOUGUITE s/s taher essamlali;مركزية يوكيت م/م الطاهر السملالي;DOUAR YOUGUITE;دوار يوكيت;0669595768;Tiznit;Sous - Massa - Draa;Primaire
+ETAB_06332;BRAHIM ROUDANI;ابراهيم الروداني;RUE EL MOURABITINE DERB AKA TAROUDANT;شارع المرابطين درب اقا تارودانت;0661501437;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06333;AL BASSATINE;البساتين;AVENUE 20 AOUT TAROUDANT;شارع 20 غشت;0661134615;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06334;AL WIFAQ;الوفاق;CITE EL HASSANI AVENUE DAKHLA TAROUDANT;الحي الحسني شارع الداخلة تارودانت;0661235476;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06335;AL MANSOUR ADDAHBI;المنصور الدهبي;CITE ADMINISTRATIVE ELMOUHAYATA TAROUDANT;الحي الإداري المحايطة;0528-85-21-38;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06336;SIDI MOHAMED LHABIB;سيدي محمد الحبيب;AVENUE PRINCE HERITIER SIDI MOHAMED TAROUDANT;شارع الأمير سيدي محمد بلدية تارودانت;028-55-05-28;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06337;ABDALLAH BEN YASSINE;عبد الله إبن ياسين;AVENUE MOULAY RACHID TAROUDANT;شارع مولاي رشيد;0661502215;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06338;AMINA BENT WAHB;أمنة بنت وهب;AVENUE BIRANZARANE TAROUDANT;شارع بئر انزران تارودانت;0661569724;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06339;CHAHID WISSAADANE;الشهيد وسعدان امبارك;RUE EL OUAHDA ZRAIB OULAD BOUNOUNA TAROUDANT;زنقة الوحدة الزرايب اولاد بنونة;0661577438;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06340;AHFIR;أحفير;AVENUE AL MOURAABITINE AHFIR TAROUDANT;حي المرابطين أحفير تارودانت;0661569285;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06341;BEN SAAIDI;ابن السعيدي;QUARTIER EL MHAITA TAROUDANT;حي المحايطة;0661528604;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06342;ROUDANA;رودانة;QUARTIER SIDI BELKASS TAROUDANT;حي سيدي بلقاس;0661579668;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06343;20 AOUT;20 غشت;CITE ENNASR EL koursi OULAD TEIMA;حي النصر الكرسي بلدية اولاد تايمة;0661954004;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06344;AL MASSIRA AL KHADRA;المسيرة الخضراء;AVENUE HASSAN 2 OULAD TEIMA;شارع الحسن 2;0661634874;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06345;ALLAYMOUNE;الليمون;36 AVENUE EL HOURIA OULAD TEIMA;36 شارع الحرية بلدية اولاد تايمة;0528526158;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06346;IBN TOUFAIL;ابن طفيل;CITE ADMINISTRATIVE OULAD TEIMA;الحي الإداري;0528526464;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06347;RABIA AL AADAOUIYA;رابعة العدوية;HAY TIZGUI OULAD TEIMA;حي تيزكي بلدية اولاد تايمة;0661502392;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06348;AL HOURIA;الحرية;ENNAHDA 3 MUNICIPALITE OULAD TEIMA;النهضة 3;0661905457;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06349;BADER;بدر;CITE CHNINATE MUNICIPALITE OULAD TEIMA;حي الشنينات بلدية اولاد تايمة;0661390298;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06350;OTMAN BEN AFANE;عثمان بن عفان;MUNICIPALITE EL GUERDANE;بلدية الكردان;0661520895;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06351;AL ALAOUIYINE;العلويين;DOUAR OULAD ALI MUNICIPALITE EL GUERDAN;د. اولاد علي الكردان;0661633774;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06352;AL AAHD AL JADID;العهد الجديد;CITE SALAM MUNICIPALITE AIT IAAZA;حي السلام بلدية ايت إعزة;0661504112;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06353;TALIOUINE AL KASBA;تالوين القصبة;CITE CENTRE MUNICIPALITE TALIOUINE;مركز تالوين;028534085;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06354;AL IMAM AL GHAZALI;الإمام الغزالي;CENTRE TAFINGOULTE C TAFINGOULTE;مركز تافنكولت;0661913109;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06355;AL MASSAMIDA;المصامدة;DOUAR TIMILT C AOULOUZ;د. تملت;0661475667;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06356;AL IMAM MALIK;الامام مالك;DOUAR OULAD LGHAZAL MUNICIPALITE TAROUDANT;دوار اولاد الغزال بلدية تارودانت;0661633138;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06357;LBOURA;البورة;DOUAR EL BOURA MUNICIPALITE TAROUDANT;دوار البورة بلدية تارودانت;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06358;ZAOUIT SIDI DAOUD;زاوية سيدي داوود;DOUAR ZAOUIYAT SIDI DAOUD MUNICIPALITE TAROUDANT;دوار زاوية سيدي داوود بلدية تارودانت;0661980700;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06359;IBN ROUCHD;ابن رشد;CITE CHRARDA MUNICIPALITE OULAD TEIMA;حي الشراردة;0661562344;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06360;chliouate;الشليوات;CHLIOUATE OULED TEIMA;الشليوات أولاد تايمة;0661633467;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06361;LAHRICHA;الحريشة;CITE EL KOURSI MUNICIPALITE OULAD TEIMA;حي الكورسي بلدية اولاد تايمة;0661573195;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06362;ELHOUZALI;الهوزالي;MUNICIPALITE IGHREM;بلدية إغرم;028859210;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06363;MOHAMED AKENSOUS;محمد أكنسوس;DOUAR ANILOUL MUNICIPALITE IGHREM;د. أنيلول;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06364;HAROUN ERRACHID;هارون الرشيد;DOUAR OULAD BRAHIM OULAD BERHIL;د. اولاد ابراهيم;0661567043;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06365;CHOUATATE;الشواطات;DOUAR CHOUATATE MUNICIPALITE OULAD BERHIL;د. الشواطات;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06366;MHANNED OUBRAHIM YAAKOUBI;امحند أبراهيم اليعقوبي;MUNICIPALITE TALIOUINE;بلدية تالوين;0528534012;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06367;TAGMOUTE;تكموت;DOUAR TAGMOUTE C SIDI MZAL;د. تكموت;0661475292;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06368;ELHAJ ABDELLAH ZAGOUR;الحاج عبد الله زاكور;DOUAR ASSAKA C AIT ABDALLAH;دوار أساكا جماعة أيت عبد الله;0661532404;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06369;ALJIHAD;الجهاد;DOUAR TNINE C TOUFALAAZTE;د. تنين;0661956300;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06370;ALJOULANE;الجولان;DOUAR TAOURIRTE C TABIA;د. تاوريرت;0661963200;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06371;TISLANe;تسلان;DOUAR TISLANE C TABIA;دوار تسلان جماعة تابيا دائرة إغرم;0661521748;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06372;IBN SINA;إبن سينا;DOUAR IDOUSKA C TOUMLILINE;د. إدوسكا;0661976400;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06373;MOAAD IBN JABAL;معاد بن جبل;DOUAR TOUMLILINE C TOUMLILINE;دوار تومليلين جماعة تومليلين;0661944879;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06374;ATLAS ASSAGHIR;الأطلس الصغير;DOUAR TASSARGA C IMAOUEN;د.تاسركا;0661971060;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06375;TIRMIDI;الترمدي;DOUAR ADAR MRAYTE C TINDINE;د. ادار امرايت;0661943511;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06376;TAMIGHAT;تمغاط;DOUAR AIT IFRANE C TINDINE;د. ايت إفران;0661988400;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06377;ANAMMER;انمر;DOUAR ANAMMER C SIDI BOUAL;دوار أنمر جماعة سيدي بوعل;0661475381;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06378;IBN HANBAL;ابن حنبل;DOUAR TANATAMTE C SIDI BOUAL;د.تنتامت;0661945547;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06379;KHMISS AIT YOUNESS;خميس ايت يونس;DOUAR KHMISS AIT YOUNSS C AMALOU;د. خميس ايت يونس;070-69-27-57;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06380;AZZOHOUR;الزهور;DOUAR AIT KHALF C AMALOU;د. ايت خالف;0661980600;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06381;ALWIAAM;الوئام;DOUAR SOUK SEBT TATAOUTE C TATAOUT;د. سوق السبت;0;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06382;TAMMOUNT;تمونت;DOUAR AMGHIRAR Commune tataoute cercle ighrem;دوار امغيرار جماعة تتاوت دائرة اغرم;0661944523;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06383;CHAOUKI;شوقي;DOUAR TAZAGHLILTE C TATAOUT;د.تزاغليت;0661-94-55-28;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06384;MOUSSA IBN NOUSSAIR;موسى بن نصير;DOUAR TALAT NTALGHMINE C AZAGHAR NIRS;د. ثلاث نتلغمين;0661984090;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06385;ELBOUSSIRI;البوصيري;DOUAR ISLANE C AZAGHAR NIRS;د. إسلان;0661580735;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06386;IBAKIZN;إباكيزن;DOUAR IBAKIZENE C AZAGHAR NIRS;د. إباكيزن جماعة ازاغارنيرس;0661532412;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06387;ALFIRDAOUS;الفردوس;DOUAR IMI NWADAY C AZAGHAR NIRS;د. إمي نوادي;0661147436;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06388;MOHAMED CHEIKH;محمد الشيخ;TAFRAOUTE C TISFANE;تافراوت جماعة تيسفان;0661148230;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06389;BANI MARIN;بني مرين;DOUAR TAGHAOUTE C TISFANE;د. تغاوت;0661944806;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06390;OMAR IBN ABDELAZIZ;عمر ابن عبد العزيز;DOUAR TALAT NIFARD C NIHIT;د. تلات نيفارض;0661946100;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06391;ABNAA ALGHAD;أبناء الغد;DOUAR AFAYANE C NIHIT;د. أفيان;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06392;SIDI BOUDALA;سيدي بودالة;DOUAR CENTRE COMMUNE WALKADI;د. والقاضي;070-59-96-11;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06393;AZZOBAIR IBN ALAOUAM;الزبير ابن العوام;DOUAR AJGASSENE C WALQADI;د. أجكاسن;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06394;BARGANE;بركن;DOUAR BARGANE C IMI NTAYART;دوار بركن جماعة امينتيارت;0661944792;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06395;MHANED NADIFI;امحند النضيفي;DOUAR TAOURIRTE C IMI NTAYART;د. توريرت;066-29-92-42;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06396;ALI IBN ABITALIB;علي بن ابي طالب;DOUAR OUZZOUNE C ADAR;دوار ازون جماعة اضار اغرم;068585917;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06397;ADAR;أضار;DOUAR CENTRE ADAR C ADAR;دوار مركز أضار جماعة أضار;0661944875;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06398;DOUSSAOUNE;الدوساون;DOUAR DOUSSAOUNE C ADAR;دوار الدوساون جماعة أضار;0661959100;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06399;ELMEHDI BEN TOUMERT;المهدي بن تومرت أركانة;DOUAR ARGANA CARGANA;د. أركانة;- 0661967500-;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06400;IFID;إفيد;DOUAR IFID CARGANA;د. إفيد;0661474373;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06401;TAGDICHT;تكضيشت;DOUAR ITOURRA CARGANA;د. إتورا;0661972200;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06402;BIGOUDINE barrage;بيكودين السد;BARAGE ABDELMOUMEN CBIGOUDINE;سد عبد المومن;0661913161;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06403;11 JANVIER;يناير11;DOUAR TARWA YASSINE CBIGOUDIne;د.تارواياسين.ج.بيكودين;0661532400;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06404;ALWAFAA;الوفاء;DOUAR TASSADAMTE CBIGOUDINE;د. تسدامت;0661260980;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06405;TALMAKANTE;تلمكانت;DOUAR TALMAKANTE COMMUNE TALMAKANTE;تلمكانت;0661944289;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06406;TOUNIRT;تونيرت;DOUAR TALATANE COMMUNE TALMAKANTE;د. تلتان;0661945456;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06407;ICHKAJEN;إشكاجن;DOUAR AZAR COMMUNE TALMAKANTE;د. أزار;0661952400;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06408;ERRACHAD;الرشاد;DOUAR TANOUTE COMMUNE IMILMAIS TAROUDANT;دوار تانوت اميل مايس;062167849;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06409;ELMANDER ALJAMIL;المنظر الجميل;DOUAR TASGUINTE COMMUNE IMILMAIS TAROUDANT;د. تاسكينت;0661913164;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06410;TAGOUNZA;تكنزة;DOUAR TAGOUNZA COMMUNE IMILMAIS TAROUDANT;د. تكنزة جماعة ايملمايس دائرة أولاد تايمة;0661913218;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06411;AL QODS;القدس;DOUAR AIN SADEK COMMUNE SIDI BOUMOUSSA;دوار عين صداق جماعة سيدي بوموسى دائرة أولاد تايمة;0661916123;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06412;30 JUILLET;30 يوليوز;DOUAR LAHMADATE CSIDI BOUMOUSSA;دوار الحمادات جماعة سيدي بوموسى دائرة اولاد تايمة;0661952300;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06413;KHALID IBN ALWALID;خالد بن الوليد;DOUAR SIDI BOUMOUSSA CSIDI BOUMOUSSA;د. سيدي بوموسى;0661-97-58-00;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06414;6 NOVEMBRE;6 نونبر;DOUAR LAKRAKER CISSEN;د. الكراكر;0661529601;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06415;IBN TAIMIA;أبن تيمية;DOUAR lamzarguia com issen;دوار المزاركية ج إسن;0661916102;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06416;OULAD HOUMAD;اولاد هماد;DOUAR OULAD HOUMMAD CSIDI AHMED OU AMAR;د. اولاد هماد جماعة سيدي حماد اوعمر;066101308;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06417;TALBA;الطلبة;DOUAR TALBA C.SIDI AHMED OU AMAR;د. الطلبة;066489998;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06418;S/S SIDI AHMED OUMER;م/م سيدي أحمد اوعمر;S/S SIDI AHMED OUMER COMMUNE SIDI AHMED OUMER;م/م سيدي أحمد اوعمر جماعة سيدي أحمد اوعمر;0661913165;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06419;KADI AYAD;القاضي عياض;DOUAR AIT HAMMOU C.SIDI AHMED OU AMAR;د. ايت حمو;062-28-23-60;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06420;ZAITOUN;الزيتون;DOUAR LAGROUNE C.LAGFIFAT;دوار الكرون;0661958300;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06421;SIDI AYAD SOUSSI;سيدي عياد السوسي;DOUAR EZZAOUIA C LAGFIFATE;د. الزاوية;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06422;MAGHREB ARABI;المغرب العربي;DOUAR DELLALATE COMMUNE LAGFIFAT;د. الدلالات;0661956600;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06423;IBNOU AACHIR;ابن عاشر;DR LAKRAOUITE COMMUNE LAGFIFAT oulad teima;د. الكراويط جماعة الكفيفات - اولاد تايمة;0661915501;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06424;SIDI MOUSSA AL HAMRY;مركزية سيدي موسى الحمري;DOUAR SIDI MOUSSA COMMUNE SIDI MOUSSA;د. سيدي موسى الحمري;0661-94-57-23;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06425;ABI DAR GHIFARI;ابي در الغفاري;DOUAR AIT AISSA C.SIDI MOUSSA LHAMRI;د. عيسى;0667-29-67-52;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06426;BOUYAHIA;بويحي;DOUAR BOUYAHIA CDIR;د. بويحي;0661148360;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06427;TASDERTE;تصدرت;DOUAR TASEDARTE C.DIR;د. تاصدرت;067-06-29-12;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06428;DKHILA;الدخيلة;DOUAR DKHILA CDIR;د. الدخيلة;0661916119;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06429;ELMAMOUN;المامون;DOUAR DCHIRA Cr AHL RAMEL;د. الدشيرة;0661-47-41-87;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06430;IBN ALKHATIB;إبن الخطيب;CENTRE DE LA COMMUNE AHL RAMEL;مركز جماعة أهل الرمل;0661916114;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06431;ennayma;النعيمة;DOUAR ennayma AHL RMaL;د. النعيمة;0661913145;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06432;AL AFAK;الأفاق;DOUAR BOUGHANIME C.ASSADS;د. بوغانيم;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06433;ANEFGUENE;انفكن;DOUAR ANEFGUENE Commune ASSADS;د. انفكن;0661916117;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06434;ABDELKRIM KHATTABI;عبد الكريم الخطابي;DOUAR IMI IGHZER CTIDSI;د. إمي إغزر;0661456502;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06435;ABI MOUSSA ACHAARI;أبي موسى الأشعري;DOUAR LHAJ SLIMANE CTIDSI;د. الحتج سليمان;0661916113;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06436;ALHAFAYA;الحفايا;DOUAR EL KOUDIA C.ELKOUDIA;د. الكدية;067-92-42-54;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06437;SALAH EDDINE;صلاح الدين الأيوبي;DOUAR LAGROUNE C.EL KOUDIA;د. الكرون;0661527581;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06438;MAARRI;المعري;DOUAR ILALA C.EL KOUDIA;د. إيلالة;0661633325;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06439;CHARIF IDRISSI;الشريف الإدريسي;DOUAR BOUKHACHBA EL KOUDIA baida;د. بوخشبة;0661598567;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06440;AL BAHRANI;البحراني;DOUAR LABRAKIK EL BAHRANI C.LAKHNAFIF;د. البراكيك البحراني جماعة الخنافيف;;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06441;HASSAN BNOU TABIT;حسان بن ثابت;DOUAR LAKHNAFIF CLAKHNAFIFguerdane;دوار الخنافيف جماعة الخنافيف بلدية الكردان;0661526783;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06442;ABI BAKR ESSADIK;ابي بكر الصديق;DOUAR AGAFAY CMECHRAA EL AIN;د. أكفاي;066-19-13-147;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06443;AINE LAMDIOUR;عين المديور;DOUAR AINE EL MADIOUR CMECHRAA EL AIN;د. عين المديور;0661598776;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06444;ASSALAM;السلام;DOUAR OULAD M HALLA CMECHRAA EL AIN;د. اولاد محلة;0661631872;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06445;MOKHTAR SOUSSI;المختار السوسي;DOUAR EL KASBA CLAMHADI;دوار. القصبة;0661557727;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06446;IBN ENNAFIS;إبن النفيس;DOUAR OULAD RAHOU CLAMHADI;د. اولاد رحو;061-37-43-16;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06447;ABDELMOUMEN;عبد المومن;DOUAR TAHANDORTE CIDA OU MOUMEN;دوار تحنضورت جماعة اداومومن;0661963100;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06448;LAAOUISSATE;العويسات;DOUAR LAAOUISSATE CIDA OU MOUMEN;دوار العويسات جماعة اد او مومن تا رودانت;0661219753;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06449;MOULAY ZIDANE;مولاي زيدان;DOUAR AL HOUMER C.AHMAR LAGLALCHA;دوار الحومر جماعة احمر الكلالشة;0661519203;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06450;HOUMMAN FATOUAKI;حمان الفطواكي;DOUAR LABOUIDA C.AHMAR LAGLALCHA;دوار البيضة جماعة احمر الكلالشة;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06451;WAD ELWAAR;الواد الواعر;DOUAR GABA CAHMAR LAGLALCHA;د. كابة;0661633642;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06452;WAHDA ELMAGHARIBIA;الوحدة المغاربية;DOUAR AIT TALEB CTAMALOUKTE;د. ايت طالب;0661574593;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06453;ABDELLAH BEN MASSAOUD;عبد اله ابن مسعود;DOUAR EL HENOUANE C TAMALOUKTE;د. الحنوان;0661982521;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06454;TAFRAOUT NAIT ZEKRI;تفراوت نايت زكري;DOUAR TAFRAOUT NAIT ZEKRI CTAMALOUKTE;د. تافراوت نايت زكري;0661915502;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06455;DRISS PREMIER;ادريس الاول;DOUAR IMOULASSE C.IMOULASSE;دوار ايمولاس جماعة ايمولاس;0661966700;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06456;AFENSSOU;أفنسو;DOUAR AFENSSOU C.IMOULASS;دوار أفنسو جماعة امولاس;0661147699;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06457;TANFACHTE;تنفاشت;DOUAR TANEFACHTE CIMOULASS;دوار تنفاشت جماعة ايمولاس;0661915466;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06458;ADARISSA;الأدارسة;DOUAR AGUERD C.IMOULASS;د. أكرض;0661474387;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06459;TASSEDMERTE;تسدمرت;DOUAR TASSEDMERTE CIMOULASS;دوار تسدمرت جماعة ايمولاس;0661147920;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06460;JAAFAR ESSADIK;جعفر الصادق;DOUAR BOULAAJLATE C AIT MAKHLOUF TAROUDANT;دوار بوالعجلات جماعة ايت مخلوف . تارودانت;;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06461;BITELJANE;بطلجان;DOUAR BITELJANE C AIT MAKHLOUF;دوار بتلجان;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06462;ELFATH;الفتح;DOUAR OUROUAD C AIT MAKHLOUF;دوار أورواض;066-12-72-06;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06463;ALATLAS ALKABIR;الأطلس الكبير;DOUAR SEBT TAFRAOUTEN C.SEBT TAFRAOUTEN;د. سبت تافراوتن;0661913144;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06464;TAMARWOUT;تمرووت;DOUAR AOUFOUR C.SEBT TAFRAOUTEN;دوار اوفور جماعة سبت تافروتان;0671665410;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06465;IBN ZAIDOUN;ابن زيدون;DOUAR TAMADGHOUSTE C TAFRAOUTEN;دوارتمضغوصت, جماعة تافراوتن;0661913154;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06466;TAMSSOULTE;تامسولت;DOUAR TAMESSOULTE CSEBT TAFRAOUTEN;دوار تامسولت جماعة تافراوت;0661913158;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06467;OULAD M SAFER;اولاد مسافر;DOUAR OULAD M SAFER Cr zaouit SIDI TAHAR;دوار اولاد مسافر جماعة زاوية سيدي الطاهر;0661997500;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06468;LABAARIR;البعارير;DOUAR LABAARIR LOULIA C.SIDI TAHAR;دوار البعارير العليا جماعة سيدي طاهر;0661916116;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06469;MOHAMED ELALEM;محمد العالم;DOUAR LAMNIZLA Comune lamnizla;د. المنيزلة;0661147560;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06470;IBN HAZM;إبن حزم;DOUAR LOUMIH C.LAMNIZLA;دوار لوميه;067-69-47-58;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06471;OMAR ELKHIAM;عمر الخيام;DOUAR DAR TALEB CSIDI DAHMANE;د. دار الطالب;0670589715;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06472;LES COPERATIVES;التعاونيات;COPERATIVE CHABAB CSIDI DAHMAN;تعاونية الشباب جماعة سيدي دحمان;0661504207;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06473;OUM ELKORA;ام القرى;DOUAR OULAD TERNA C.SIDI BOURJA;دوار اولاد ترنة جماعة سيدي بورجة;069595693;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06474;KHOUARIZMI;الخوارزمي;DOUAR AIT MOUSSA CSIDI BOURJA;دوار ايت موسى جماعة سيدي بورجى;0661591764;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06475;ARRIDA;الرضى;COOPERATIVE ARRIDA C.SIDI BOURJA;تعاونية الرضى;068-39-80-65;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06476;ELMORABITINE;المرابطين;DOUAR FREIJA CFREIJA;دوار افريجة جماعة افريجة;0661526195;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06477;OULAD AHMED;اولاد احمد;DOUAR OULAD AHMED CFREIJA;د.اولاد احمد جماعة افريجة;0661523124;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06478;REGGADA;الركادة;DOUAR REGGADA CFREIJA;د.ركادة جماعة افريجة;0661502321;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06479;CHAHID DRISS HARTHI;الشهيد إدريس الحارثي;DOUAR TAZEMMOURTE CTAZEMMOURTE;د. تازمورت;0661958631;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06480;TINOUAYNANE;تنوينان;DOUAR TINOUAYNANE C.TAZEMMOURTE;دوار تنوينان جماعة تازمورت;- - -;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06481;SAADIYIN;السعديين;DOUAR MIGRANE CBOUNRAR;دوار اميكران جماعة بونرار;0661945532;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06482;AOURIR;اورير;DOUAR AOURIR C.BOUNRAR;دوار أورير;0661945475;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06483;GATTIOUA;كطيوة;DOUAR AZOUR NEZIGUE C.BOUNRAR;د.أزور نيزيك;0661474188;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06484;RIAD;الرياض;DOUAR ANAMER CTIOUT;دوار أنمر;0661977600;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06485;AL YARMOUK;اليرموك;DOUAR IMARIDEN CSIDI AHMED OU ABDELLAH;د. إماريضن;0661944862;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06486;AGLAGAL;أكلكال;DOUAR AZOURANE C SIDI AHMED OU ABDELLAH;دوار أزوران جماعة سيدي احمد اوعبد الله;0661-50-24-06;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06487;IBN ABBAD;ابن عباد;DOUAR AIT TAMMENTE C.AIT IGAS;دوار ايت تامنت جماعة ايت اكاس;062-64-13-19;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06488;AIT MOUSSA;ايت موسى;DOUAR AIT MOUSSA CAIT IGASS;دوار ايت موسى جماعة ايت اكاس;0661836280;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06489;AL JOUHAR;الجوهر;DOUAR TAAOUNYATE AL JOUHAR Com AIT IGAS;دوار تعاونية الجوهر جماعة ايت اكاس;0661969700;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06490;ELGHADIR;الغدير;DOUAR IDAOUZERKI CAIT IGAS;أيت إكاس;0661475166;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06491;ABILMAHAJIR;ابي المهاجر;DOUAR OULAD AISSA C OULAD AISSA;د. اولاد عيسى;0661474678;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06492;IBN ELHAITEM;إبن الهيثم;DOUAR AIT LEFLAYSS C OULAD AISSA;د. أيت الفلايس;0661916107;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06493;ENNAHDA;النهضة;DOUAR IGLI Cmmune IGLI ouled berhil taroudant;دوار إكلي جماعة إكلي أولادبرحيل تارودانت;0661147388;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06494;RZAGNA;الرزاكنة;DOUAR FOUZARA IGLI;دوار فوزارة -اكلي;0661953200;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06495;ELMEHDI BEN TOUMERT ARAZAN;المهدي بن تومرت أرازان;DOUAR ARAZANE COMMUNE ARAZANE;د. أرازان;0661147664;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06496;OUAHLIBA;واحليبا;DOUAR OUAHLIBA C ARAZANE;دوار واحليبا جماعة ارزان;0661944983;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06497;AMMAR IBN YASSIR;عمار ابن ياسر;DOUAR JERF C ARAZANE;د. الجرف;0661975900;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06498;IMAM BOUKHARI;الإمام البخاري;DOUAR MAGNOUNE C TOUGHMART;د. مكنون;0661945724;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06499;WAD EDDAHAB;وادي الدهب;DOUAR IMI NTIZGUI C TOUGHMART;د. إمي نتيزكي;0661916124;Taroudant;Sous - Massa - Draa;Primaire
+ETAB_06500;ANNAJAH;النجاح;DOUAR TAMASTE C IGOUDAR LMNABHA;دوار تماصت جماعة ايكودار امنابها;0661968700;Taroudant;Sous - Massa - Draa;Primaire

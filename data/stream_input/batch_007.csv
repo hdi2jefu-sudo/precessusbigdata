@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_03001;EL MANSOUR EDDAHBI;المنصور الدهبي;1 rue Zemmour eljadida;زنقة زمور رقم 1 الجديدة;0523-34-25-66;El Jadida;Doukala - Abda;Primaire
+ETAB_03002;EL FAKIH EL HATTABE;الفقيه الحطاب;RUE ABDERRAHMANE ADDAKHIL;شارع عبد الرحمان الداخل;0662133854;El Jadida;Doukala - Abda;Primaire
+ETAB_03003;ECOLE CENTRALE El jadida;مركزية الجديدة;RUE HASSAN II EL JADIDA;شارع الحسن الثاني;0661367687;El Jadida;Doukala - Abda;Primaire
+ETAB_03004;MOHAMMED VI;محمد السادس;BOULEVARD MOHAMED ERRAFII EL JADIDA;شارع محمد الرافعي;0661629622;El Jadida;Doukala - Abda;Primaire
+ETAB_03005;EL FAKIH ETTADILI;الفقيه التادلي;RUE IMAME BASRI EL JADIDA;زنقة الإمام البصري;0661206348;El Jadida;Doukala - Abda;Primaire
+ETAB_03006;LALLA AMINA;للا آمنة;DERB EL HAJAR EL JADIDA;درب الحجار;0661153071;El Jadida;Doukala - Abda;Primaire
+ETAB_03007;ABDELLAH BEN ECHARKI;عبد الله بن الشرقي;KODIATE BEN IDRISS EL JADIDA;كدية بن إدريس;0661112249;El Jadida;Doukala - Abda;Primaire
+ETAB_03008;EL MOUKAOUAMA;المقاومة;BOULEVARD MOUKAOUAMA EL JADIDA;شارع المقاومة;023-34-28-87;El Jadida;Doukala - Abda;Primaire
+ETAB_03009;SIDI MOUSSA;سيدي موسى;RUE IBN EL KHATIB EL QODS EL JADIDA;نهج ابن الخطيب كدية بن إدريس;0661185948;El Jadida;Doukala - Abda;Primaire
+ETAB_03010;KHADIJA OUM EL MOUMININE;خديجة أم المومنين;BOULEVARD EL MOUKAOUAMA EL JADIDA;شارع المقاومة;066228334;El Jadida;Doukala - Abda;Primaire
+ETAB_03011;BRIJA;البريجة;RUE SEFROU EL JADIDA;زنقة صفرو;0661179895;El Jadida;Doukala - Abda;Primaire
+ETAB_03012;ECOLE EL MANAR;مدرسة المنار الابتدائية;BOULEVARD DOUKKALA EL JADIDA;نهج دكالة;0661349724;El Jadida;Doukala - Abda;Primaire
+ETAB_03013;IBN RACHIK KAYRAOUANI;ابن رشيق القيرواني;RUE TARIK IBN ZIYAD EL JADIDA;زنقة طارق بن زياد;062077064;El Jadida;Doukala - Abda;Primaire
+ETAB_03014;ABDELMOUMEN EL MOUAHIDI;عبد المومن الموحدي;HAY ESSAADA EL JADIDA;حي السعادة;0523392298;El Jadida;Doukala - Abda;Primaire
+ETAB_03015;EL MOUTANABBI;المتنبي;ESSAADA 3 EL JADIDA;السعادة الثالثة;0661932621;El Jadida;Doukala - Abda;Primaire
+ETAB_03016;SIDI BOUZID;سيدي بوزيد;HAY JAOUHARA EL JADIDA;حي جوهرة;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03017;LALLA ZAHRA;للا زهرة;LOTISSEMENT LAMOUILHA EL JADIDA;تجزئة مويلحة;0661179434;El Jadida;Doukala - Abda;Primaire
+ETAB_03018;MOHAMED EL FASSI;محمد الفاسي;ROUTE MOULAY ABDELLAH EL JADIDA;شارع الأميرمولاي عبد الله;0661417708;El Jadida;Doukala - Abda;Primaire
+ETAB_03019;TARIK IBN ZIYAD;طارق بن زياد;EL HAY EL IDARI SIDI BENNOUR;الحي الإداري;0661079241;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03020;EZZARKTOUNI;الزرقطوني;RUE OUAD DAHAB EL HAY EL JADID SIDI BENNOUR;زنقة وادي الذهب الحي الجديد;0661079587;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03021;IBN ABDOURABBIH;ابن عبد ربه;RUE DAKHLA SIDI BENNOUR;زنقة الداخلة;023349258;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03022;IBN BATTOUTA;ابن بطوطة;HAY ESSAADA SIDI BENNOUR;حي السعادة;0661073192;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03023;FATIMA EL FIHRIA;فاطمة الفهرية;BOULEVARD DES FAR RUE MOHAMADIA SIDI BENNOUR;شارع الجيش الملكي زنقة المحمدية;0661078120;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03024;ETTABARI;الطبري;35 RUE MOULAY ABDELLAH SIDI BENNOUR;35 شارع مولاي عبد الله;0661076927;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03025;ABOU DAR EL GHAFFARI;ابو ذر الغفاري;ARD LKHAIR;أرض الخير;0661075618;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03026;ABOU OBAIDA ibn al jarrah;أبو عبيدة بن الجراح;LOT WIDAD;حي الوداد;0661079242;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03027;OUaD EL MAKHAZINE;واد المخازن;RUE EL IMAM EL BOUKHARI BIR JDID;شارع الإمام البخاري;0661155397;El Jadida;Doukala - Abda;Primaire
+ETAB_03028;EDDAKHLA;الداخلة;quARTIER ADMINISTRATIF RUE LIBAN;زنقة لبنان الحي الإداري;0661268518;El Jadida;Doukala - Abda;Primaire
+ETAB_03029;ESSANABIL;السنابل;Bd mohammed zerktouni;شارع محمد الزرقطوني;0661356830;El Jadida;Doukala - Abda;Primaire
+ETAB_03030;EL FATH;الفتح;MUNICIPALITE BIR JDID;البئر الجديد;0661356481;El Jadida;Doukala - Abda;Primaire
+ETAB_03031;ETTAHDIBE;التهديب;MUNICIPALITE BIR JDID;بلدية البئر الجديد;0661347523;El Jadida;Doukala - Abda;Primaire
+ETAB_03032;CENTRALE ZEMAMRA;مركزية الزمامرة;CITE ADMINISTRATIVE ZEMAMRA;الحي الإداري;0661078246;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03033;OKBA IBN NAFII;عقبة بن نافع;MUNICPALITE DE ZEMAMRA;بلدية الزمامرة;0662132976;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03034;EL FADILA;الفضيلة;MUNICPALITE DE ZEMAMRA;بلدية الزمامرة;0661428599;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03035;TIKNI;تكني;DOUAR TIKNI COMMUNE HAOUZIA;تكني;0661168644;El Jadida;Doukala - Abda;Primaire
+ETAB_03036;MOULAY ABDELLAH;مولاي عبد الله;CENTRE MOULAY ABDELLAH COMMUNE MOULAY ABDELLAH;مولاي عبد الله;070414460;El Jadida;Doukala - Abda;Primaire
+ETAB_03037;CENTRALE EL AOUNATE;مركزية العونات;CENTRE ARBIA AOUNATE COMMUNE AOUNATE;مركز اربعاء العونات ج العونات;0661410626;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03038;IBN EL HAITAM;ابن الهيثم;CENTRE ARBIA AOUNATE COMMUNE AOUNATE;مركز اربعاء العونات ج العونات;0661076441;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03039;ABDELLAH CHEFCHAOUNI;عبد الله الشفشاوني;EL HAY EL IDARI COMMUNE OULED FREJ;الحي الإداري ج اولاد افرج;0662036363;El Jadida;Doukala - Abda;Primaire
+ETAB_03040;ABDELLAH IBN YASSINE;عبدالله بن ياسين;HAD OULED FREJ COMMUNE OULED FREJ;احد اولاد افرج;0661078935;El Jadida;Doukala - Abda;Primaire
+ETAB_03041;EL OUAHDA;الوحدة;HAD OULED FREJ COMMUNE OULED FREJ;مركز اولاد افرج;0668386390;El Jadida;Doukala - Abda;Primaire
+ETAB_03042;KHMIS METTOUH;خميس متوح;KHMIS METTOUH COMMUNE METTOUH;سوق خميس متوح ج متوح;0661078650;El Jadida;Doukala - Abda;Primaire
+ETAB_03043;CENTRALE SIDI SMAIL;مركزية سيدي اسماعيل;CENTRE SIDI SMAIL COMMUNE SIDI SMAIL;مركز سيدي اسماعيل ، جماعة سيدي اسماعيل;0661628091;El Jadida;Doukala - Abda;Primaire
+ETAB_03044;MOULAY HFID;مولاي احفيظ;CENTRE SIDI SMAIL COMMUNE SIDI SMAIL;مركز سيدي اسماعيل ج سيدي اسماعيل;0661627093;El Jadida;Doukala - Abda;Primaire
+ETAB_03045;MAE EL AINAINE;ماء العينين;CENTRE LOUALIDIA COMMUNE OUALIDIA;مدلرسة ماء العينين جماعة الوليدية;0661077641;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03046;CHARIF IDRISSI;الشريف الادريسي;CENTRE LOUALIDIA COMMUNE OUALIDIA;مركزالواليدية جماعة الواليدية;0661605744;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03047;ABDELKALEK TORES;عبد الخالق الطريس;TNINE GHARBIA COMMUNE GHARBIA;اتنين الغربية;0661078176;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03048;ESSAADA;السعادة;DOUAR LAMHARZA COMMUNE LAMHARZA ESSAHEL;التعاونية الفلاحية السعادة;0661112235;El Jadida;Doukala - Abda;Primaire
+ETAB_03049;LAMKHATRA;المخاطرة;DOUAR LAMKHATRA COMMUNE LAMHARZA ESSAHEL;المخاطرة;0666024085;El Jadida;Doukala - Abda;Primaire
+ETAB_03050;LAHOUIRA;الحويرة;DOUAR LAHOUIRA COMMUNE LAMHARZA ESSAHEL;الحويرة;0661602803;El Jadida;Doukala - Abda;Primaire
+ETAB_03051;OULAD DAOUD;اولاد داوود;DOUAR OULAD DAOUD COMMUNE LAGHDIRA;دوار اولاد داوود جماعة لغديرة;0661043508;El Jadida;Doukala - Abda;Primaire
+ETAB_03052;ARBIAA HACHTOUKA;اربعاء هشتوكة;DOUAR ARBIA HACHTOUKA COMMUNE LAGHDIRA;دوارابعاء هشتوكة جماعة لغديرة;0661 04 35 10;El Jadida;Doukala - Abda;Primaire
+ETAB_03053;bouchaayb hariri;بوشعيب الحريري;douar oueled alhaimar comune laghdira;دوار اولاد الحيمر جماعة لغديرة;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03054;ESSLATNA;السلاطنة;DOUAR EL MASSIRA COMMUNE LAGHDIRA;دوار المسيرة;0661043405;El Jadida;Doukala - Abda;Primaire
+ETAB_03055;SIDI ALI;سيدي علي;CENTRE SIDI ALI BEN HAMDOUCHE;سيدي علي بن حمدوش;0661358460;El Jadida;Doukala - Abda;Primaire
+ETAB_03056;ETTALAA MOUSSA;الطالع موسى;DOUAR MHAIMDAT LOUEDCOMMUNE SIDI ALI BEN HAMDOUCHE;دوار امحيمدات الواد جماعة سيدي علي بن حمدوش;066228693;El Jadida;Doukala - Abda;Primaire
+ETAB_03057;SIDI HMIDA;سيدي احميدة;DOUAR SIDI HMIDACOMMUNE SIDI ALI BEN HAMDOUCHE;دوار سيدي أحميدة،جماعة سيدي علي بن حمدوش;0661112239;El Jadida;Doukala - Abda;Primaire
+ETAB_03058;SIDI HAMMOU;سيدي حمو;DOUAR SIDI HAMMOU COMMUNE SIDI ALI BEN HAMDOUCHE;دوار سيدي حمو;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03059;ESSALAM;السلام;DOUAR AIT RKHA COMMUNE SIDI ALI BEN HAMDOUCHE;دوارايت الرخى جماعة سيدي علي بن حمدوش;0661043492;El Jadida;Doukala - Abda;Primaire
+ETAB_03060;SIDI FARES;سيدي فارس;DOUAR SIDI FARES COMMUNE SIDI ALI BEN HAMDOUCHE;أولاد سيدي فارس;0661343995;El Jadida;Doukala - Abda;Primaire
+ETAB_03061;TNINE HACHTOUKA;اثنين هشتوكة;CENTRE CHTOUKA COMMUNE HACHTOUKA;مركز هشتوكة جماعة هشتوكة;0661602189;El Jadida;Doukala - Abda;Primaire
+ETAB_03062;sabir el fatimi;صبير الفاطمي;DOUAR SIDI ALI MHAMED COMMUNE HACHTOUKA;دوار سيدي علي محمد جماعة هشتوكة;0662133958;El Jadida;Doukala - Abda;Primaire
+ETAB_03063;EL OUALJA;الولجة;DOUAR NJOUM LOUALJA SAHEL COMMUNE HACHTOUKA;دوار النجوم;0661043503;El Jadida;Doukala - Abda;Primaire
+ETAB_03064;SIDI BOUNAIM;سيدي بونعايم;DOUAR SIDI BOUNAIM COMMUNE HACHTOUKA;دوارسيديبونعايم جماعة هشتوكة;0661603367;El Jadida;Doukala - Abda;Primaire
+ETAB_03065;SIDI M HAMED MOUSSA;سيدي امحمد موسى;DOUAR LMKHATRA EDAR COMMUNE HACHTOUKA;دوار لمخاطرة ادار جماعة هشتوكة;0661630128;El Jadida;Doukala - Abda;Primaire
+ETAB_03066;AIT HAM;آيت حام;DOUAR AIT HAM LAMAIDNATE COMMUNE HACHTOUKA;دوارأيت حام جماعة هشتوكة;0661623761;El Jadida;Doukala - Abda;Primaire
+ETAB_03067;EL MOUJAHIDINE;المجاهدين;cite administrative ader COMMUNE HAOUZIA;الحي الإداري العدير;0661625137;El Jadida;Doukala - Abda;Primaire
+ETAB_03068;DHAMNA;الدحامنة;DOUAR dhamna COMMUNE HAOUZIA;دوار الدحامنة جماعة الحوزية;0661927838;El Jadida;Doukala - Abda;Primaire
+ETAB_03069;LABHABHA;البحابحة;DOUAR ElGHARBIA COMMUNE HAOUZIA;دوار الغربية جماعة الحوزية;0661923064;El Jadida;Doukala - Abda;Primaire
+ETAB_03070;LAHRABZA;لهرابزة;DOUAR LAHRABZA COMMUNE HAOUZIA;دوارلهرابزة;0661625740;El Jadida;Doukala - Abda;Primaire
+ETAB_03071;LGHORBA;الغربة;DOUAR LGHORBA COMMUNE HAOUZIA;الغربة;0662133841;El Jadida;Doukala - Abda;Primaire
+ETAB_03072;HAOUZIA;الحوزية;SOUK JAMAA EL HAOUZIA;سوق جمعة الحوزية جماعة اولاد رحمون;054136152;El Jadida;Doukala - Abda;Primaire
+ETAB_03073;ABDERRAHMANE EDDAKHIL;عبد الرحمان الداخل;DOUAR LAGRITATE;دوار لكريطات;;El Jadida;Doukala - Abda;Primaire
+ETAB_03074;SLAMNADAKHLA;سلامنة : الدخلة;DOUAR EDDAKHLA;دوار الدخلة;0661413706;El Jadida;Doukala - Abda;Primaire
+ETAB_03075;KHAMLICHE;خمليش;DOUAR KHAMLICHE;دوارخمليش;0661627480;El Jadida;Doukala - Abda;Primaire
+ETAB_03076;LAGRITATE : LAMADGUA;الكريطات: المعادكة;DOUAR LAMAADGA;دوار لمعادكة;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03077;EL KARIA;القرية;DOUAR OULED GHADBANE COMMUNE MOULAY ABDELLAH;دوار اولاد الغضبان;0661349452;El Jadida;Doukala - Abda;Primaire
+ETAB_03078;EL WIFAK;الوفاق;DOUAR LAABABDA COMMUNE MOULAY ABDELLAH;دوار العبابدة;0661349157;El Jadida;Doukala - Abda;Primaire
+ETAB_03079;LAMRICHATE;المريشات;DOUR LAMRICHATE COMMUNE MOULAY ABDELLAH;دوار المريشات جماعة مولاي عبد الله;0661148266;El Jadida;Doukala - Abda;Primaire
+ETAB_03080;OULED LAMKADEMe;أولاد المقدم;DOUARE OULED LAMKADEMe;أولاد المقدم;0661190612;El Jadida;Doukala - Abda;Primaire
+ETAB_03081;TAHA HCINE;طه حسين;DOUAR OULED SAAD LAHOUAOURA;دوار اولاد ساعد الهواورة;0661130581;El Jadida;Doukala - Abda;Primaire
+ETAB_03082;LAKRAKCHA;القراقشة;DOUAR LAKRAKCHA COMMUNE MOULAY ABDELLAH;دوار القراقشة;0661349361;El Jadida;Doukala - Abda;Primaire
+ETAB_03083;ahmed essarghini;أحمد السرغيني;DOUAR CHKHALBA COMMUNE MOULAY MOULAY ABDELLAH;دوار الشخالبة;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03084;OULED HSSINE;اولاد احسين;DOUAR SEBT DOUIB;دوار سبت الدويب;0661162421;El Jadida;Doukala - Abda;Primaire
+ETAB_03085;MANFALOUTI;المنفلوطي;DOUAR LABBITATE;دوار البيتات;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03086;ETTOUAJNA;الطواجنة;DOUARE TOUAJNA;الطواجنة;;El Jadida;Doukala - Abda;Primaire
+ETAB_03087;DAR BEL GUENDOULIA;دار بلكندولية;DOUAR OULED SMAIL;دوار اولاد اسماعيل;0661167317;El Jadida;Doukala - Abda;Primaire
+ETAB_03088;ALI ESBAYTI;علي السبيطي;DOUAR KADI ECHAJRA COMMUNE OULED HSSINE;قاضي الشجرة;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03089;LAMAACHATE;المعاشات;DOUAR LAMAACHATE;المعاشات;0661356805;El Jadida;Doukala - Abda;Primaire
+ETAB_03090;SIDI MHAMED BEN DAOUD;سيدي امحمد بن داود;DOUAR LAHYAYNA COMMUNE SIDI ABED;دوار الحياينة;0662166849;El Jadida;Doukala - Abda;Primaire
+ETAB_03091;KASSEM EZZOUHAIRI;قاسم الزهيري;DOUAR SKOURA COMMUNE SIDI ABED;السقورة;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03092;LAKHRACHFA;الخراشفة;DOUAR LAKHRACHFA COMMUNE SIDI ABED;الخراشفة;0661196570;El Jadida;Doukala - Abda;Primaire
+ETAB_03093;OULED BEN HAMMOU;أولاد بن حمو;DOUAR OULED BEN HAMMOU;أولاد بن حمو;0661933169;El Jadida;Doukala - Abda;Primaire
+ETAB_03094;ROUAHLA;الرواحلة;DOUAR ROUAHLA COMMUNE SIDI ABED;دوار الرواحلة;;El Jadida;Doukala - Abda;Primaire
+ETAB_03095;HAD OULED AISSA;احد اولاد عيسى;CENTRE SOUK HAD OULED AISSA COMMUNE OULED AISSA;سوق احد اولاد عيسى;0662320861;El Jadida;Doukala - Abda;Primaire
+ETAB_03096;El AKKADE;العقاد;DOUAR OULED BELMEHDI;دواراولاد بالمهدي;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03097;CHROUKA;الشروقة;DOUAR CHROUKA COMMUNE OULED AISSA;الشروقة طريق الواليدية;0661198591;El Jadida;Doukala - Abda;Primaire
+ETAB_03098;LAKHMAMLA;لخماملة;DOUAR LAKHMAMLA , OULAD AISSA;دوارالخماملة اولاد عيسى;0661605721;El Jadida;Doukala - Abda;Primaire
+ETAB_03099;GHILASSE;غيلاس;DOUAR JAMAATE OULED AISSA COMMUNE OULED AISSA;غيلاس;0661204196;El Jadida;Doukala - Abda;Primaire
+ETAB_03100;LAHMAMNA;لحمامنة;SIDI M HAMED AKHDIM COMMUNE SIDI M HAMED AKHDIM;سيد ي محمد اخديم;0661293894;El Jadida;Doukala - Abda;Primaire
+ETAB_03101;s s laghnidrate;م م الغنيدرات;DOUAR LAGHNIDRATE COMMUNE SIDI MHAMED AKHDIM;الغنيدرات;0662179677;El Jadida;Doukala - Abda;Primaire
+ETAB_03102;SIDI M HAMED AKHDIM;سيدي امحمد اخديم;DOUAR LAHDARA COMMUNE SIDI M HAMED AKHDIM;الحضارة;0661920694;El Jadida;Doukala - Abda;Primaire
+ETAB_03103;OULED GHANEM;اولاد غانم;JAMAATE OULED GHANEM;مركز جمعة اولاد غانم;0661607933;El Jadida;Doukala - Abda;Primaire
+ETAB_03104;SIDI AHMED BEN MBAREK;سيدي امحمد بن مبارك;ZAOUITE SIDI M HAMED MBAREK COMMUNE OULED GHANEM;زاوية سيدي احمد بن مبارك;0661635943;El Jadida;Doukala - Abda;Primaire
+ETAB_03105;LAAZIZATE;العزيزات;DOUAR LAAZIZATE;لعزيزات;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03106;LAKRARBA;لكراربة;DOUAR LAKRARBA;دوارلكراربة;0661358618;El Jadida;Doukala - Abda;Primaire
+ETAB_03107;SIDI ABDELLAH BEN YOUSSEF;سيدي عبد الله بن يوسف;DOUAR BOURAGAE;دوا ر بوركعة;;El Jadida;Doukala - Abda;Primaire
+ETAB_03108;TOUILAATE;الطويلعات;CENTRE AGRICOLE MECHREK COMMUNE MECHREK;المركز الفلاحي ج المشرك;0661902768;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03109;EL KOUDIA;الكدية;DOUAR RIOUNI COMMUNE MECHREK;دوار الريوني ج المشرك;0661902772;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03110;LAMOUISSATE;لمويسات;DOUAR LAGHRIBATE COMMUNE LMECHREK;دوار لغريبات ج المشرك;0661902775;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03111;EL MACHREK;المشرك;DOUARE GRICHATE ERRAG COMMUNE OULED SI BOUHYA;دوار اكريشات الرك جماعة أولاد سي بوحيا;0661902798;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03112;MATRANE;مطران;DOUAR OULED CHAIB COMMUNE OULED SI BOUHYA;دوار اولاد اولاد شعيب ج اولاد سي بوحيى;0661902806;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03113;OULED MOUMEN;اولاد مومن;DOUAR LGRICHATE COMMUNE OULED SI BOUHYA;دوار الكريشات ج اولاد سي بوحيى;0661908201;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03114;BNI AMER;بني عامر;DOUAR OULED LAARBI BEN AMEUR COMMUNE LAAMRIA;دوار اولاد العربي ج العامرية;0661043490;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03115;EL KANTRA;القنطرة;DOUAR OULED EL GHAZI COMMUNE LAAMRIA;دوار اولاد الغازي ج العامرية;0661043472;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03116;JDOUD;الجدد;DOUAR JDOUD COMMUNE LAAMRIA;دوار الجدد ج العامرية;0661604734;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03117;BNI HLAL;بني هلال;SOUK BNI HLAL COMMUNE BNI HILAL;سوق بني هلال ج بني هلال;0661043500;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03118;ZYAYNA;الزياينة;DOUAR OULED ZID COMMUNE BNI HILAL;دوار أولاد زيد ج بني هلال;0661043506;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03119;NOUAAMA;النواعمة;DOUAR NOUAAMA COMMUNE BNI HILAL;دوار النواعمة ج بني هلال;0661043403;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03120;LMOUDNINE;المودنين;DOUAR OULED ALI BELAARBI;دوار اولاد علي بن العربي;0661043425;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03121;LAABABSSA;العبابسة;DOUAR LAABABSSA;دوار العبابسة;0661923735;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03122;EL KAID MOUSSA;القايد موسى;DOUAR LAFRAIJAT;دوار لفريجات;0661043427;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03123;BIR LAHRACHE;بير الاحرش;DOUAR TALHATE COMMUNE AOUNATE;دوار اولاد طلحة ج العونات;0661043482;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03124;EL KAID ETTOUNSSI;القايد التونسي;DOUAR EL MAADNA COMMUNE AOUNATE;دوار المعادنة طريق سبت اولاد بوعزة ج العونات;0661043426;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03125;DIOUR ECHAABE;ديور الشعاب;DOUAR DIOUR CHAABE COMMUNE AOUNATE;دوار ديور الشعاب ج العونات;0661043469;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03126;OULED NASSER;اولاد ناصر;DOUAR EL MDADHA COMMUNE OULED BOUSSAKEN;دوار المدادحة ج اولاد بوساكن;0661043469;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03127;AMROU MOUSSA;عمر وموسى;DOUAR AMRO MOUSSA COMMUNE OULED BOUSSAKEN;دوار عمر وموسى ج اولاد بوساكن;0661043471;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03128;LAKSSIBA;القصيبة;DOUAR EL KARIA COMUNE KHMIS KSIBA;دوار القرية ج القصيبة;0661043491;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03129;HAIT SLIMANE;حائط سليمان;DOUAR HAIT SLIMANE COMMUNE KHMIS KSIBA;دوار حائط سليمان ج القصيبة;0661431699;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03130;HAD EL AOUNATE;أحد العونات;CENTRE HAD EL AOUNATE COMMUNE METRANE;مركز احد العونات جماعة مطران;0661043493;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03131;EL JAAFARIA;الجعفرية;DOUAR JAAFRIA COMMUNE METRANE;دوار الجعفرية ج مطران;0661043489;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03132;EL HIDAYA;الهداية;CENTRE HAD AOUNATE COMMUNE METRANE;مركز احد العونات ج مطران;0661043488;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03133;SEBT LAMAARIF;سبت المعاريف;CENTRE SEBTE EL MAARIF COMMUNE KRIDID;مركز سبت المعاريف جماعة كريديد;0662293015;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03134;EL AMAL;الامل;DOUAR KHAOUA COMMUNE KRIDID;دوار لعباب ج كريديد;0661043387;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03135;LAAKAKCHA;مركزية الحكاكشة;DOUAR LAAGAGCHA COMMUNE LAAGAGCHA;دوار الحكاكشة ج الحكاكشة;0661902794;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03136;AL ABAR;الأبار;DOUAR LABIYAR COMMUNE LAAGAGCHA;دوار البيار لعكاكشة;0661902796;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03137;EL FALAH;الفلاح;DOUAR EL MARSSE COMMUNE LAAGAGCHA;دوار المرس جماعة الحكاكشة;0661902786;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03138;LAFLALHA;لفلالحة;DOUAR LKOUDIA KOUDIAT BNI DGHOUGH;دوار الكدية جماعة كدية بني دغوغ;0661043388;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03139;LABLALLA;البلالة;DOUAR LABLALLA COMMUNE KOUDIAT BNI DGHOUGH;دوار البلالة جماعة بني دغوغ;0661043391;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03140;EL FAOUARISSE;الفوارس;DOUAR EL FOUARISSE COMMUNE KOUDIAT BNI DGHOUGH;دوار الفوارس كدية بني دغوغ;0661043389;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03141;LAMMRASSE;لمراس;D0UAR LAMRASSE koudiat bini drough;دوار لمراس جماعة كدية بني دغوغ;0661043390;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03142;TAMDA;تامدة;DOUAR EL OUADDATE COMMUNE TAMDA;دوار الودات تامدة;0661043392;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03143;OULED JERRARE;اولاد جرار;DOUAR OULED JERRARE COMMUNE TAMDA;دواراولادجرار جماعة تامدة;0661043393;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03144;OULED AMRANE;اولاد عمران;SOUK ARBIAA OULED AMRANE COMMUNE OULED AMRANE;سوق اربعاء اولاد عمران ج اولاد عمران;0661902767;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03145;EL OUAFA;الوفاء;DOUAR LKHAWA COMMUNE OULED AMRANE;دوار الخاوة جماعة اولاد عمران;0661043394;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03146;BOUHMAME;بوحمام;DOUAR CHLOUHA COMMUNE LAATATRA;دوار الشلوحة جماعة بوحمام;0661043395;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03147;OULED TALEB;اولاد الطالب;DOUAR LAAMAMRA COMMUNE LAATATRA;دوار العمامرة جماعة العطاطرة;0661043396;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03148;SIDI BENNOUR;سيدي بنور;DOUAR OULED LAHSSEN COMMUNE BOUHMAME;دوار اولاد لحسن جماعة بوحمام;0661043398;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03149;OULED AHMED;اولاد احمد;DOUAR EL KRABZA COMMUNE BOUHMAME;دوار الكرابزة جماعة بوحمام;0661043397;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03150;EL HAJ TAHAR;الحاج الطاهر;DOUAR HAJ TAHAR COMMUNE BOUHMAME;دوار الحاج الطاهر جماعة بوحمام;0661043419;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03151;OULED RAHAL;اولاد رحال;DOUAR OULED BOUCHTA COMMUNE BOUHMAME;دوار اولاد بوشتى جماعة بوحمام;0661902802;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03152;OULED RBIA;أولاد ربيعة;DOUAR OULED RBIA COMMUNE BOUHMAME;دوار اولاد ربيعة جماعة بوحمام;0661621586;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03153;ECOLE 20 AOUT;مدرسة 20 غشت;DOUAR ELKARIA JAMAAT BOUHMAME;ادوار القرية سيدي بنور;0661624912;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03154;ESSOUANI;السواني;DOUAR LAAOUAMIL COMMUNE JABRIA;دوار لعوامل جماعة الجابرية;0661043420;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03155;OULED SAID;اولاد سعيد;DOUAR OULED SAID COMMUNE JABRIA;دوار اولاد سعيد جماعة الجابرية;0661043421;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03156;LAKNADRA;القنادرة;DOUAR LAKNADRA COMMUNE JABRIA;دوار القنادرة جماعة الجابرية;0661043424;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03157;M TAL;امطل;DOUAR SIDI RAHAL COMMUNE M TAL;دوار سيدي رحال ج امطل;0661043385;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03158;LAAOUISSATE;العويسات;DOUAR el koubaa COMMUNE M TAL;دوار القوبع جماعة امطل;0661043422;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03159;OULED ECHAOUIA;اولاد الشاوية;DOUAR OULED CHAOUIA COMMUNE MTAL;دوار اولاد الشاوية ج امطل;0661043399;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03160;EL AOUJATE;العوجات;DOUAR ELAOUJATE COMMUNE SIDI ALI BEN YOUSSEF;دوار العوجات ج سيدي علي بن يوسف;0661620995;El Jadida;Doukala - Abda;Primaire
+ETAB_03161;OULED ZAID;أولاد زيد;DOUAR LAHRARDA COMMUNE SIDI ALI BEN YOUSSEF;دوا ر الهراردة ج سيدي علي بن يوسف;0661077357;El Jadida;Doukala - Abda;Primaire
+ETAB_03162;BIR EL BABBOUCHE;بئر الببوش;DOUAR LBRABER COMMUNE SI HSAIN BEN ABDERAHMANE;دوارلبرابر جماعة سي احساين بن عبد الرحمان;0662134296;El Jadida;Doukala - Abda;Primaire
+ETAB_03163;OUAHLA;واهلة;DOUAR OULED ALI MOUSSA;دوار أولاد علي موسى;0662132474;El Jadida;Doukala - Abda;Primaire
+ETAB_03164;SIDI BHAILILE;سيدي ابهيليل;DOUAR SIDI BHILIL COMMUNE OULED FREJ;دوار سيدي ابهيليل;0661193769;El Jadida;Doukala - Abda;Primaire
+ETAB_03165;LAARABTA;العرابطة;DOUAR LAARABTA COMMUNE OULED FREJ;دوار العرابطة ج اولاد افرج;0662134451;El Jadida;Doukala - Abda;Primaire
+ETAB_03166;BOUKHNINE;بوخنين;DOUAR EL KHNINATE COMMUNE ZAOUITE LAKOUACEM;دوار الخنينات ج القواسم;0661620576;El Jadida;Doukala - Abda;Primaire
+ETAB_03167;SMAMDA;الصمامدة;DOUAR SMAMDA COMMUNE ZAOUITE LAKOUACEM;دوار الصمامدة جماعة القواسم;0661043417;El Jadida;Doukala - Abda;Primaire
+ETAB_03168;LAKOUACEM;القواسم;DOUAR LEMOHAMDIENE COMMUNE ZAOUITE LAKOUACEM;دوار المحمديين ج القواسم;0661623247;El Jadida;Doukala - Abda;Primaire
+ETAB_03169;BOUMALHA;بوملحة;DOUAR EL AOUAOUCHA COMMUNE CHAIBATE;دوار العواوشة ج الشعيبات;0661625506;El Jadida;Doukala - Abda;Primaire
+ETAB_03170;LAMHARZA;المحارزة;DOUAR sidi abdelkader COMMUNE CHAIBATE;دوار سيدي عبد القادر;070557810;El Jadida;Doukala - Abda;Primaire
+ETAB_03171;OULED SI HAMDOUNE;أولاد سي حمدون;DOUAR OULED SI HAMDOUNE COMMUNE CHAIBATE;دوار اولاد سي حمدون ج الشعيبات;0661367558;El Jadida;Doukala - Abda;Primaire
+ETAB_03172;OULED HAMDANE;اولاد حمدان;DOUAR LAMJADBA COMMUNE OULED HAMDANE;دوارلمجدبة - جماعة اولاد حمدان;;El Jadida;Doukala - Abda;Primaire
+ETAB_03173;LOUHAHSSA;لوهاهسة;DOUAR LOUHAHSSA COMMUNE OULED HAMDANE;دوار لوهاهسة;0661623326;El Jadida;Doukala - Abda;Primaire
+ETAB_03174;LAKHRARZA;الخرارزة;DOUAR ouled seghir commune OULED HAMDANE;دواراولادالصغير;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03175;MHIOULA;امهيولة;DOUAR MHIOULA;دوار امهيولة;0661112597;El Jadida;Doukala - Abda;Primaire
+ETAB_03176;BOUSSADRA;بوسدرة;DOUAR BOUSSADRA;دوار بوسدرة;0661185116;El Jadida;Doukala - Abda;Primaire
+ETAB_03177;TAICHA;الطايشة;DOUAR louhahsa COMMUNE OULED HAMDANE;دوار لوهاهسة جماعة اولاد حمدان قيادة اولاد افرج;0661624253;El Jadida;Doukala - Abda;Primaire
+ETAB_03178;BIR LAKOUARA;بير الكوارة;AHLE EL FAID BIR LAKOUARA COMMUNE METTOUH;دوار اهل الفيض ج متوح;0661043377;El Jadida;Doukala - Abda;Primaire
+ETAB_03179;BOUAALLALA;بوعلالة;DOUAR BOUAALALA COMMUNE Mettouch;دوار بوعلالة;+21261043376;El Jadida;Doukala - Abda;Primaire
+ETAB_03180;LAHMIDDATE;لحميدات;DOUAR LAHMIDDATE COMMUNE METTOUH;دوار لحميدات;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03181;LAKIACHE;القياش;DOUAR LAKIACHE COMMUNE METTOUH;دوار لقياش جماعة متـــوح;0661043383;El Jadida;Doukala - Abda;Primaire
+ETAB_03182;BOULAOUANE;بولعوان;DOUAR OULED ALI COMMUNE BOULAOUANE;دوار اولاد علي ج بولعوان;061043502;El Jadida;Doukala - Abda;Primaire
+ETAB_03183;LAKHRITATE;الخريطات;DOUAR LAABARKA COMMUNE BOULAOUANE;دوار العبارقةج بولعوان;0661043505;El Jadida;Doukala - Abda;Primaire
+ETAB_03184;EL HIRCHE;الحيرش;TAOUNIA EL FILAHIA COMMUNE BOULAOUANE;التعاونية الفلاحية ج بولعوان;0661204187;El Jadida;Doukala - Abda;Primaire
+ETAB_03185;SOUK SEBT SAISS;سوف سبت سايس;SOUK SEBT SAISS COMUNE SEBT SAISS;سوق سبت سايس;0661902781;El Jadida;Doukala - Abda;Primaire
+ETAB_03186;OULED ABDELLAH BEN MASSOUD;أولاد عبد الله بن مسعود;DOUAR OULED ABDELLAH BEN MASOUD COMMUNE SEBT SAISS;دوار عبد الله بن مسعود;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03187;OULED DALLI;اولاد الضالي;DOUAR OULED DALLI COMMUNE SEBT SAISS;دوار اولاد الضالي ج سايس;0661902782;El Jadida;Doukala - Abda;Primaire
+ETAB_03188;ZAOUIT SAISS;زاوية سايس;ZAOUIAT SAISS COMMUNE ZAOUIT SAISS;ج.سايس زاوية سايس;061902783;El Jadida;Doukala - Abda;Primaire
+ETAB_03189;LAATAITE;العتايت;DOUAR LAATAITE COMMUNE ZAOUIT SAISS;دوار العتايت ج سايس;0661902785;El Jadida;Doukala - Abda;Primaire
+ETAB_03190;LAGNADLA;الكنادلة;DOUAR LAGUNADLA COMMUNE ZAOUIT SAISS;دوار الكنادلة ج سايس;0662077468;El Jadida;Doukala - Abda;Primaire
+ETAB_03191;SIDI BOUAALAME;سيدي بوعلام;DOUAR OULED SIDI BOUAALAME COMMUNE MOGRESS;دوار سيدي بوعلام;0661625129;El Jadida;Doukala - Abda;Primaire
+ETAB_03192;SKAR;صقر;DOUAR SAKR COMMUNE MOGRESS;دوار صقر;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03193;LAMSSAADA;المساعدة;DOUAR LAMSSAADA COMMUNE MOGRESS;دوار المساعدة ج مكرس;0661043375;El Jadida;Doukala - Abda;Primaire
+ETAB_03194;LAKYAYLA;القيايلة;DOUAR LKYAYLA COMMUNE MOGRESS;دوار القيايلة جماعة مكرس دائرة سيدي اسماعيل;0661111973;El Jadida;Doukala - Abda;Primaire
+ETAB_03195;SIDI SMAIL;سيدي اسماعيل;DOUAR AGBA LHAMRA COMMUNE SIDI SMAIL;دوار العكبة الحمراء ج سيدي اسماعيل;0661604953;El Jadida;Doukala - Abda;Primaire
+ETAB_03196;LAATAATA;العطاعطة;DOUARlkhzaala COMMUNE SIDI SMAIL;دوار الخزاعلة جماعة سيدي إسماعيل;0661623928;El Jadida;Doukala - Abda;Primaire
+ETAB_03197;BNI SBAA;بني سبع;DOUAR BNI SBAA COMMUNE SIDI SMAIL;دوار بني سبع ج سيدي اسماعيل;0661621436;El Jadida;Doukala - Abda;Primaire
+ETAB_03198;ABDELLAH BEN EL KAMEL;عبد الله بن الكامل;DOUAR SI ABDELLAH BEN EL KAMEL COMMUNE SIDI SMAIL;دوار عبد الله بن الكامل ج سيدي اسماعيل;- - -;El Jadida;Doukala - Abda;Primaire
+ETAB_03199;GUEDDARA;الكدارة;DOUAR EL GUADDARA;دوار الكدارة;0661623209;El Jadida;Doukala - Abda;Primaire
+ETAB_03200;MOUSTAKBALE;المستقبل;DOUAR OULED HLAL COMMUNE OUALIDIA;دوار اولاد هلال جماعة الوالدية;0661043374;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03201;DHAHJA;الدهاهجة;DOUAR DHAHJA COMMUNE OUALIDIA;دوار الدهاهجة جماعة الوليدية;0661043507;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03202;BADR;بدر;TNINE GHARBIA COMMUNE GHARBIA;اتنين الغربية;0661043379;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03203;TIOURE;الطيور;DOUAR TIOUR COMMUNE GHARBIA;دوارالطيور;0662451859;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03204;BEN YEFFOU;بن يفو;DOUAR LAASSAASSA COMMUNE GHARBIA;دوار لعساعسةجماعة الغربية;0661043373;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03205;OULED ALIANE;اولاد عليان;DOUAR OULED AALIANE COMMUNE LGHARBIA;دواراولاد عليان جماعةالغربية;0661043509;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03206;ZROG;زرك;DOUAR ZROG COMMUNE GHARBIA;دوارزرك;0661043378;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03207;ERRACHAD;الرشاد;DOUAR DHAMNA COMMUNE OULED SBAITA;دوارالدحامنة جماعة اولاد اسبيطة;0661902797;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03208;LAHDADJA;الهدادجة;DOUAR LAHDADJA COMMUNE OULED SBAITA;دوار الهادجة جماعة اولاد اسبيطة;0661043382;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03209;CHARKAOUA;شرقاوة;DOUAR CHARKAOUA COMMUNE OULED SBAITA;دوارشرقاوة جماعة اولاداسبيطة;0661043501;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03210;SIDI ALI M HAMED;سيدي علي ا محمد;DOUAR SIDI ALI M HAMED COMMUNE OULED SBAITA;دوار سيدي علي ا محمد;0661043384;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03211;LAKHOUALDA;الخوالدة;DOUAR LAKHOUALDA COMMUNE OULED SBAITA;دوارالخوالدة جماعة اولاد اسبيطة;0661043381;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03212;LAGHNADRA;الغنادرة;DOUAR OULED AHMED COMMUNE GHNADRA;دوار اولاداحمد جماعة الغنادرة;0661623775;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03213;LAMNAKRA;المناقرة;DOUAR LAMNAKRA ESSMAMRA COMMUNE GHNADRA;دوار المناقرة السمارة جماعة الغنادرة;0661902791;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03214;OULED BOUZID;اولاد بوزيد;DOUAR LAAOUISATE COMMUNE GHNADRA;دوارلعويسات جماعة الغنادرة;0661043416;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03215;moulay mustafa elfatihi;مولاي المصطفى الفاتحي;DOUAR oulad ahmed LAFOUATHA COMMUNE GHNADRA;دوارالفواتحة اولاد احمد الغنادرة خميس الزمامرة;0662031136;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03216;OULED BEN ECHAOUI;اولاد بن الشاوي;DOUAR OULED BEN CHAOUI COMMUNE GHNADRA;دواراولاد بن الشاوي جماعة الغنادرة;0661043380;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03217;EDDAHRA;الظهرة;DOUAR DAHRA COMMUNE GHNADRA;دوارالظهرة جماعة الغنادرة;0661902789;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03218;BNI YAKHLEF;بني يخلف;DOUAR OULED BOUHMID COMMUNE SANIAT BERGUIG;دوار اولاد بوحميد جماعة سانية بركيك;0661648051;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03219;SANIAT BERGUIG;سانية بركيك;centre rural BERGUIG COMMUNE SANIAT BERGUIG;مركز بركيك;0661625570;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03220;OULED BOUAANANE;اولاد بوعنان;DOUAR DRABLA COMMUNE SANIAT BERGUIG;دوار اولاد بوعنان جماعة سانية بركيك;0661627606;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03221;LAKHMALCHA;الخمالشة;DOUAR LAAMARNIA COMMUNE SANIAT BERGUIG;دوار العمارنية;0661620713;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03222;ENNAHDA;النهضة;DOUAR LAHSASNA COMMUNE SANIAT BERGUIG;دوار لحساسنة جماعة سانية بركيك;0661628650;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03223;LAKRADLA;لقرادلة;DOUAR LAKRADLA COMMUNE SANIAT BERGUIG;دوارلقرادلة;0661624548;Sidi bennour;Doukala - Abda;Primaire
+ETAB_03224;QUARTIER ADMINISTRIF;الحي الاداري;QUARTIER ADMINISTRATIF EL KELAA;الحي الاداري;0673078396;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03225;Achahid rehal ben ahmed;الشهيد رحال بن احمد;HAY IMLIL EL KELAA;حي امليل;0673078399;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03226;MOULAY ISMAIL;مولاي اسماعيل;HAY LAOUINA EL KELAA;حي لعوينة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03227;BEN SLIMANE;ابن سليمان;AV.HASSAN 2 ELKELAA;شارع الحسن الثاني;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03228;FATH;فتح;HAY EL QODS ELKELAA;حي القدس;0673078407;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03229;malika el fassi;ما لكة الفا سي;AV.ALLAL BEN ABD ELLAH EL KELAA;شارع علال بن عبد الله;0673078413;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03230;abderrahim bou abid;عبد الرحيم بوعبيد;MUNICIPALITE EL KELAA;بلدية الفلعة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03231;EL MASSIRA;المسيرة;MUNICIPALITE DEL KELAA;بلدية القلعة;0673078431;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03232;ABDERRAHMANE BEN KHALDOUN;عبد الرحمان بن خلدون;ELKALAA ERRACHIA ELKELAA;القلعة الراشية القلعة;0673078435;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03233;CHAHID HASSAN ESSAGHIR;الشهيد الحسن الصغير;HAY JNANE BAKKAR EL KELAA;جنان بكار;0673078436;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03234;OMAR BEN EL KHATTAB;عمر بن الخطاب;HAY ENNAKHLA 1 EL KELAA;حي النخلة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03235;BNOU ROUCHD;ابن رشد;NAKHLA 2 EL KELAA;النخلة 2;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03236;IDRISS LA MHAMDI;إدريس المحمدي;hay el majd bengrir rhamna;حي المجد ابن جرير الرحامنة;0673078463;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03237;EL OUAHDA;مدرسة الوحدة;QUARTIER EZAWA BEN GUERIR CENTRE;حي الزوا;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03238;ZAOUIA;الزاوية;BEN GUERIR CENTRE COMMUNE BEN GUERIR;بلدية ابن جرير;;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03239;EL HAJ AHMED EDIOURI;الحاج احمد الديوري;RUE BIR ENZARANE BEN GUERIR;شارع بئر انزران;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03240;AL HASSAN BOUAYAD;الحسن بوعياد;HAY AFRIQUIA COMMUNE BEN GUERIR;حي افريقيا;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03241;MOUSSA BNOU NOUCAIR;مدرسة موسى ابن نصير;QUARTIER ADMINISTRATIF COMMUNE BEN GUERIR;الحي الاداري;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03242;AHMED MEKOUAR;احمد مكوار;hay moulay rachid;حي مولاي رشيد;0673078469;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03243;ABOU BAKR ESSADDIQ;مدرسة ابوبكر الصديق;HAY AFRIQUIA COMMUNE BEN GUERIR;حي افر يقيا;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03244;Ahmed Balafrij;أحمد بلافريج;hay CHAIBATE COMMUNE BEN GUERIR;حي الشعيبات;073078475;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03245;HASSAN BEN OMAR ZAHRAOUI;مدرسة الحسن بن عمر الزهراوي;Hay Farah;حي الفرح;073-07-84-78;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03246;EL MASIRA;مدرسة المسيرة الخضراء;BEN GUERIR CENTRE COMMUNE BEN GUERIR;ابن جرير;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03247;IBNOU HAZM;ابن حزم;MUNICIPALITE EL ATAOUIA;العطاوية;0661084878;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03248;SIDI RAHAL;سيدي رحال;SIDI RAHAL ZEMRANE;سيدي رحال زمران;0661082339;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03249;TAMELLALET CENTRE;تملالت المركزية;MUNICIPALITE TAMELLALET;تملالت المركز;0661089303;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03250;CHOUKI;شوقي;ECOLE CHAOUKI TAMELLELAT;مدرسة شوقي تملالت;0661090635;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03251;DAOUAR EJDID;الدوار الجديد;DOUAR EJDID EL MARBOUH;الدوار الجديد;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03252;EL IRFANE;العرفان;SIDI BOU OUTMAN CENTRE;سيدي بوعثمان;0661192773;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03253;LA BASE MILITAIRE;القاعدة العسكرية;LA BAZE MILITAIRE BEN GUERIR;القاعدة العسكرية;0661179255;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03254;SKHOUR CENTRE;مركزية الصخور;SKHOUR RHAMNA CENTRE;صخور الرحامنة;0661192767;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03255;ECOLE SKHOUR MIXTE;مدرسة الصخور المختلطة;SKHOUR RHAMNA CENTRE;صخور الرحامنة;061195164;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03256;OULED BRAHIM CENTRE;اولاد ابراهيم المركزية;DOUAR OULED BRAHIM EL ATTAOUIA;دوار اولاد ابراهيم العطاوية;- 061081706-;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03257;ABOU BAKR SBIHI centre;ابو بكر الصبيحي المركزية;SIDI RAHAL HAY RIYAD;سيدي رحال حي الرياض;0661082524;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03258;DOUAR TOUMI CENTRE;دوار التومي المركزية;DOUAR TOUMI TAMELLALET;دوار التومي تملالت;0661087022;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03259;OULED ARRAD CENTRE;اولاد عراض المركزية;COMMUNE OULED ARRAD EL ATTAOUIA;جماعة اولاد عراض المركزية;0661090890;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03260;OULED ATTIA CENTRE;اولاد عطية المركزية;DOUAR OULED OUAGGAD COMMUNE LAATTAOUIA ECH CHAIBIA;دوار اولاد وكاد جماعة العطاوية الشعيبية;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03261;CHOUAARA CENTRE;الشعراء المركزية;DOUAR OULED HDIDA COMMUNE CHOUAARA;دوار اولاد حديدة جماعة الشعراء;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03262;TOUAHRA CENTRE;مركزية الطواهرة;DOUAR TOUAHRA COMMUNE CHOUAARA;دوار الطواهرة جماعة الشعراء;0661091463;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03263;SIDI BRAHIM EL KANOUN CENTRE;سيدي ابراهيم الكانون المركزية;DOUAR SIDI BRAHIM EL KANOUN COMMUNE DZOUZ;دوار سيدي ابراهيم الكانون جماعة الدزوز;0661091716;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03264;EZZAITOUNE CENTRE;الزيتون المركزية;DOUAR OULAD BRAHIM COMMUNE DZOUZ;دوار اولاد ابراهيم جماعة الدزوز;0661092041;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03265;LAFRAITA CENTRE;الفرائطة المركزية;HAD LAFRAITA COMMUNE LAFRAITA;حد الفرائطة جماعة الفرائطة;0661092419;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03266;SIDI MOUSSA CENTRE;سيدي موسى المركزية;SIDI MOUSSA COMMUNE LAFRAITA;سيدي موسى جماعة الفرائطة;0661093012;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03267;LEKSSOUR CENTRE;القصور المركزية;DOUAR LEKSSOUR COMMUNE LAFRAITA;دوار القصور المركزية;0661092348;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03268;LAATAMNA CENTRE;العثامنة المركزية;COMMUNE LAATAMNA;جماعة العثامنة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03269;OULAD ABBOU CENTRE;اولاد عبو المركزية;DOUAR OULED ABBOU COMMUNE LAATAMNA;دوار اولاد عبو جماعة العثامنة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03270;OUARGUI CENTRE;مركزية واركي;DOUAR OUARGUI;دوار واركي;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03271;OULAD M BAREK CENTRE;اولاد امبارك المركزية;DOUAR OULAD M BAREK COMMUNE OUARGUI;دوار اولاد امبارك جماعة واركي;0661094464;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03272;BOUROUTA centre;بوروطة المركزية;BOUROUTA COMMUNE BOYA OMAR;بوروطة جماعة بوي عمر;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03273;OULAD BEN RAHAL CENTRE;اولاد بنرحال المركزية;DOUAR OULED BEN RAHAL COMMUNE BOYA OMAR;دوار اولاد بنرحال جماعة بوي عمر;0661097397;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03274;BOUYA OMAR CENTRE;بويا عمر المركزية;COMMUNE BOUYA OMAR;جماعة بويا عمر;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03275;LAHMADNA SOUFLA CENTRE;لحمادنة السفلى المركزية;LAHMADNA COMMUNE SAHRIJ;لحمادنة السفلى جماعة صهريج;068020897;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03276;LAHMADNA LAHOUITA CENTRE;الحمادنة الحويطة المركزية;LAHMADNA COMMUNE SAHRIJ;الحمادنة جماعة صهريج;0661071885;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03277;OULAD EL HADDAD CENTRE;اولاد الحداد المركزية;LAHMADNA COMMUNE SAHRIJ;الحمادنة جماعة الصهريج;0661071887;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03278;SOUR ELAZ CENTRE;سور العز المركزية;DOUAR SOUR EL AZ SAHRIJ;دوار سور العز صهريج;0661071214;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03279;OULAD EDDALI CENTRE;اولاد الدالي المركزية;DOUAR OULED DALI COMMUNE SOUR ELAAZ;دوار اولاد دالي جماعة سور العز;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03280;SIDI DRISS CENTRE;سيدي ادريس المركزية;COMMUNE OULED KHALLOUF;جماعة اولاد خلوف;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03281;OULAD IICH CENTRE;اولاد يعيش المركزية;DOUAR OULED KHALLOUF;دوار اولاد خلوف;0661074701;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03282;ZEMAMRA CENTRE;الزمامرة المركزية;DOUAR ZEMaMRA COMMUNE LOUED LAKHDER;دوار الزمامرة جماعة الواد الاخضر;0661073902;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03283;OULAD CHAIB CENTRE;اولاد شعيب المركزية;DOUAR LAGHNADRA COMMUNE LOUED LAKHDAR;دوار الغنادرة جماعة الواد الاخضر;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03284;OULAD NACER CENTRE;اولاد ناصر المركزية;DOUAR OULED NACER COMMUNE LAMZEM;دوار اولاد ناصر جماعة لمزم;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03285;SANHAJA CENTRE;صنهاجة المركزية;DOUAR NOUAJI LHOUL COMMUNE LEMZEM;دوار النواجي لحول جماعة لمزم;0661073909;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03286;LEMZEM CENTRE;لمزم المركزية;COMMUNE MZEM SANHAJA;جماعة لمزم صنهاجة;0661073906;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03287;OULAD ALI EL JOUMOUAA CENTRE;اولاد علي الجمعة المركزية;DOUAR OULED ALI EL JOUMOAA SAHRIJ;دوار اولاد علي الجمعة المركزية صهريج;0661074003;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03288;OULAD SIDI AISSA CENTRE;اولاد سيدي عيسى المركزية;COMMUNE SIDI AISSA BEN SLIMANE;جماعة سيدي عيسى بن سليمان;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03289;OULAD BRAHIM CENTRE;اولاد ابراهيم المركزية;DOUAR OULAD BRAHIM SIDI AISSA BEN SLAIMANE;دوار اولاد ابرلهيم جماعة سيدي عيسى بن سليمان;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03290;TOUAMA ECOLE DU CENTRE;التوامة المركزية;DOUAR SIDI MOHAMED TOUMI;دوار سيدي محمد التومي;0661073386;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03291;OULAD FETTAM CENTRE;اولاد فطام المركزية;DOUAR OULAD FETTAM COMMUNE ZEMRANE;دوار اولاد فطام جماعة زمران;0661074534;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03292;OULAD KHLIFA CENTRE;اولاد اخليفة المركزية;DOUAR OULAD KHLIFA COMMUNE ZEMRANE ELGHARBI;دوار اولاد اخليفة جماعة زمران الغربية;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03293;HRAOUA;هراوة;municipalite de sidi rahhal zemrane;بلدية سيدي رحال اهراوة زمران قلعة السراغنة;0661095120;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03294;LAAMIRATE CENTRE;لعميرات المركزية;DOUAR LAAMIRATE COMMUNE ZEMRANE;دوار لعميرات جماعة زمران;0654827116;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03295;LAKBABSA;الكبابسة;DOUAR LAKBABSA COMMUNE SIDI RAHAL;دوار الكبابسة;066195334;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03296;OULAD AAMOUCH CENTRE;اولاد عموش المركزية;DOUAR OULED AMOUCH COMMUNE ZEMRANE;دوار اولاد عموش جماعة زمران;0661095188;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03297;OULAD MESBAH CENTRE;اولاد مصباح المركزية;DOUAR OULED HACHED COMMUNE ZEMRENE CHERQUIA;دوار اولاد حشاد جماعة زمران الشرقية;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03298;OULAD GAID CENTRE;اولاد كايد المركزية;DOUAR OULAD GAID COMMUNE ZEMRENE;دوار اولاد كايد جماعة زمران;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03299;OULAD RGUIAA CENTRE;اولاد ركيعة المركزية;DOUAR OULED RGUIAA ZEMRENE CHERQUIA;دوار اولاد ركيعة جماعة زمران الشرقية;0661096708;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03300;OULED MAAZOUZ CENTRE;اولاد معزوز المركزية;DOUAR OULED MAAZOUZ ZEMRENE CHERQUIA;دوار اولاد معزوز جماعة زمران الشرقية;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03301;EL ARABATE CENTRE;العربات المركزية;DOUAR EL ARABATE COMMUNE ZEMRENE CHARQUIA;دوار العربات جماعة زمران الشرقية;0661096547;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03302;SIDI EL ARBI CENTRE;سيدي العربي المركزية;DOUAR SIDI LARBI COMMUNE ZEMREZNE;دوار سيدي العربي جماعة زمران;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03303;OULAD MANSOUR CENTRE;اولاد منصور المركزية;OULED MANSOUR COMMUNE ZEMRANE CHERQUIA;اولاد منصور جماعة زمران الشرقية;0661096548;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03304;OULAD NACER CENTRE;اولاد ناصر المركزية;DOUAR OULED NACER COMMUNE ZAMRANE;دوار اولاد ناصر جماعة زمران الشرقية;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03305;JOUALA CENTRE;الجوالة المركزية;DOUAR JOUALLA COMMUNE JOUALLA;دوار الجوالة جماعة الجوالة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03306;OULAD BA RAHAL CENTRE;اولاد ابارحال المركزية;DOUAR OULED BA RAHAL COMMUNE JOUALLA;دوار اولاد ابارحال جماعة الجوالة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03307;LAKRARMA CENTRE;الكرارمة المركزية;DOUAR LAKRARMA COMMUNE JOUALLA;دوار الكرارمة جماعة الجوالة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03308;CHLIHATE CENTRE;الشليحات المركزية;DOUARCHLIHATE COMMUNE JBIL;دوار الشليحات جماعة الجبيل;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03309;LAASSASLA CENTRE;العساسلة المركزية;DOUAR LAASASLA COMMUNE JBIL;دوار العساسلة المركزية جماعة الجبيل;06 - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03310;EL MELLASSA GARN EL KABCH;الملاسة كرن الكبش;DOUAR EL MELLASSA COMMUNE JBIEL;دوار الملاسة جماعة الجبيل;0673078406;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03311;SNOUSSYINE CENTRE;السنوسيين المركزية;DOUAR SNOUSSYINE COMMUNE JBIL;دوار السنوسيين جماعة الجبيل;0661075309;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03312;OULAD HACHAD CENTRE;اولاد حشاد المركزية;DOUAR OULED HACHAD COMMUNE OULED SBIH;دوار اولاد حشاد;0661076204;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03313;LAARARCHA CENTRE;لعرارشة المركزية;commune lahiadna;جماعة الهيادنة-قلعة السراغنة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03314;LAKDADRA CENTRE;لقدادرة المركزية;DOUAR LAKDADRA COMMUNE LAHYADNA;دوار لقدادرة;0661078160;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03315;OULAD BOUKHLIQ CENTRE;اولاد بوخليق المركزية;DOUAR OULED BOUKHLIQ COMMUNE LAHYADNA;دوار اولاد بوخليق;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03316;OULAD BA HMAD CENTRE;اولاد ابا احماد المركزية;DOUAR OULED AMROU COMMUNE OULED ZARRAD;دوار اولاد عمرو;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03317;BOUHMAD CENTRE;بوحماد المركزية;DOUAR OULED BOUHMAD COMMUNE OULED ZERRAD;دوار بوحماد;0650528035;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03318;OULAD CHARKI CENTRE;اولاد الشرقي المركزية;DOUAR OULED CHARKI COMMUNE OULED CHERKI;دوار اولاد الشرقي;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03319;ZAOUIA CENTRE;الزاوية المركزية;DOUAR ZAOUIATE ALI NOUITI COMMUNE OULED CHERKI;دوار الزاوية;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03320;OULAD BOUGRINE CENTRE;اولاد بوكرين المركزية;DOUAR LAARAJ COMMUNE EL MARBOUH;دوار لعرج;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03321;MAYATE CENTRE;مايات المركزية;DOUAR MAYATE COMMUNE MAYATE;دوار مايات;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03322;OULAD ERRAGHAI CENTRE;اولاد الرغاي المركزية;DOUAR OULED ERRAGHAI COMMUNE MAYAT;دوار اولاد الرغاي;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03323;OULAD CHEIKH ABDELLAH CENTRE;اولاد الشيخ عبد الله المركزية;DOUAR OULED CHEIKH ABDELLAH COMMUNE MAYATE;دوار اولاد الشيخ عبد الله;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03324;OULAD ALI CENTRE;اولاد علي المركزية;DOUAR OULED ALI COMMUNE MAYATE;دوار اولاد علي;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03325;OULAD RAFEE CENTRE;اولاد رافع المركزية;DOUAR OULED RAFEE COMMUNE ERRAFAYA;دوار اولاد رافع;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03326;OULAD AMROU CENTRE;اولاد عمرو المركزية;DOUAR OULED AMROU COMMUNE OULED AMROU;دوار اولاد عمرو;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03327;OULED NACER LOUED CENTRE;اولاد ناصر الواد المركزية;DOUAR OULED NACER LOUED COMMUNE TAOUZINETE;دوار اولاد ناصر الواد;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03328;TAWZINTE CENTRE;تاوزينت المركزية;DOUARTAOUZINETE COMMUNE TAOUZINETE;دوار تاوزينت;061079397;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03329;AIT AISSA CENTRE;ايت عيسى المركزية;DOUAR AIT AISSA COMMUNE OULED BOUALI;دوار ايت عيسى;0661079958;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03330;OULAD KLIB CENTRE;اولاد كليب المركزية;DOUAR OULED KLIB COMMUNE OULED BOUALI;دوار اولاد كليب;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03331;OUKBA BNOU NAFEE CENTRE;عقبة بن نافع المركزية;DOUAR OULAD LABYAD COMMUNE EL AAMRIA;دوار اولاد لبيض;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03332;REGRAGA CENTRE;رجراجة المركزية;DOUAR REGRAGA COMMUNE EL AMRIA;دوار رجراجة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03333;OULAD MSEBEL CENTRE;اولاد امسبل المركزية;DOUAR OULED MSEBEL COMMUNE OULED MSABBEL;دوار اولاد امسبل;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03334;OULAD MESSOUD CENTRE;اولاد مسعود المركزية;DOUAR OULED MESSOUD COMMUNE OULED MESSOUD;دوار اولاد مسعود;0661089139;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03335;BNI AMER CENTRE;بني عامر المركزية;DOUAR OULED HAMMADI COMMUNE DACHRA;دوار اولاد حمادي;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03336;OULAD SAID CENTRE;اولاد سعيد المركزية;DOUAR LAKRABLA OULED SAID COMMUNE SIDI MOUSSA;دوار لقرابلة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03337;OULAD BOUMNIEE CENTRE;اولاد بومنيع المركزية;DOUAR OULED BOUMNIAE COMMUNE SIDI MOUSSA;دوار اولاد بومنيع;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03338;BSIBISSA CENTRE;ابسيبيسة المركزية;DOUAR EL AZZABA COMMUNE SIDI EL HATTAB;دوار العزابة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03339;LEKNADDA CENTRE;لكنادة المركزية;DOUAR LAKNANDA COMMUNE SIDI EL HATTAB;دوار لكنادة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03340;SIDI EL HATTAB CENTRE;سيدي الحطاب المركزية;DOUAR SIDI EL HATTAB COMMUNE SIDI HATTAB;دوار سيدي الحطاب;0661106118;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03341;TASSAOUT CENTRE;تساوت المركزية;TASSAOUT COMMUNE CHTAIBA;دوار تساوت;0661106545;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03342;CHTAIBA CENTRE;اشطيبة المركزية;DOUAR CHTAIBA COMMUNE CHTAIBA;دوار الشطيبة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03343;DRAOUA CENTRE;اضراوة المركزية;DOUAR DRAOUA COMMUNE ZNADA;دوار اضراوة;0661106596;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03344;LOUBBANGA CENTRE;لبانكة المركزية;DOUAR LOUBBANGA COMMUNE ZNADA;دوار لبانكة;0661106598;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03345;OULAD YAAGOUB CENTRE;اولاد يعقوب المركزية;OULED ELGHAZI COMMUNE OULED YAAGOUB;دوار اولاد الغازي;0661102349;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03346;LEBRARJA CENTRE;لبرارجة المركزية;DOUAR LEBRARJA COMMUNE OULED YAAGOUB;دوار لبرارجة;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03347;SOUK SEBT CENTRE;سوق السبت المركزية;DOUAR SEBT COMMUNE OULED ELGaRNE LOUNASDA;دوار السبت;0661101534;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03348;LOUNASDA CENTRE;لوناسدة المركزية;DOUAR OULED GHANEM LOUNASDA;دوار اولاد غانم;- - -;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03349;EL MASJID CENTRE;المسجد المركزية;DOUAR SEBT COMMUNE LOUNASDA;دوار السبت;0661101459;El Kelaa Des Sraghna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03350;LAHLIOUATE CENTRE;لحليوات المركزية;DOUAR LAHLIWAT COMMUNE BOUROUS;دوار لحليوات;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03351;OULAD CHERIF CENTRE;اولاد شريف المركزية;DOUAR OULED CHRIF COMMUNE BOUROUS;دوار اولاد شريف;061102735;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03352;SIDI BOUBKER CENTRE;سيدي بوبكر المركزية;DOUAR OULED BRAHIM COMMUNE SIDI BOUBKER;اولاد ابراهيم;0661102961;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03353;OULAD HAMMOUCH CENTRE;اولاد حموش المركزية;DOUAR OULED HAMMOUCH COMMUNE SIDI BOUBKER;اولاد حموش;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03354;DRIOUKATE CENTRE;الدريوكات المركزية;DOUAR DRIOUkATE COMMUNE SIDI BOUBKER;الدريوكات;0661103729;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03355;OULAD BOUZID CENTRE;اولاد بوزيد المركزية;DOUAR OULED BOU ZAID COMMUNE SIDI BOU BKER;دوار اولاد بوزيد;0661103471;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03356;OULAD MAHMOUD CENTRE;اولاد محمود المركزية;DOUAR OULED MAHMOUD COMMUNE jbilate;جماعة الجبيلات دوار اولاد محمود;0661100398;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03357;ZIOUD CENTRE;الزيود المركزية;DOUAR ZIOUD COMMUNE jbilate;دوار الزيود;0661198984;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03358;OULAD SALEH CENTRE;اولاد صالح المركزية;DOUAR OULED SALEH COMMUNE jbilate;دوار اولاد صالح;061199865;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03359;OULAD MASSOUD;اولاد مسعود;OULED MESSAOUD COMMUNE jbilate;دوار اولاد مسعود;0654828069;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03360;LAMHAZIL CENTRE;لمهازيل المركزية;DOUAR LAMHAZIL COMMUNE RURALE jbilate;دوار لمهازيل الجماعة القروية الجبيلات;0661105620;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03361;NOUAJI CENTRE;مركزية النواجي;DOUAR NOUAJI jbilate;دوار النواجي سيدي بوعثمان;0661105890;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03362;NZALT LAADEM CENTRE;انزات لعظم المركزية;COMMUNE NZALAT LAADAM;انزالت لعظم;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03363;EL HAJ RAHEL CENTRE;الحاج الراحل المركزية;DOUAR EL HAJ RAHEL COMMUNE NZALT LAADEM;دوار الحاج الراحل;0661179578;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03364;GMARATE CENTRE;اكمارات المركزية;DOUAR GMARATE COMMUNE NZALT LAADEM;دوار اكمارات;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03365;ZAOUIA EL MAHMOUDIA CENTRE;الزاوية المحمودية المركزية;DOUAR ZAOUIA ELMHMOUDIA NZALT LAADAM;دوار الزاوية المحمودية;0661179572;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03366;OULAD NACER CENTRE;اولاد ناصر المركزية;DOUAR OULED NACER COMMUNE LAMHARRA;اولاد ناصر;0661198997;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03367;OULAD GHANEM CENTRE;اولاد غنام المركزية;DOUAR OULED GHANNEM COMMUNE LAMHARRA;دوار اولاد غنام;0661056791;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03368;LAMHARRA CENTRE;لمحرة المركزية;DOUAR OULED AMROU LAMHARRA;دوار اولاد عمرو;0661056290 -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03369;BALGARNE CENTRE;بلكرن المركزية;DOUAR BELGARNE COMMUNE OULAD IMLOUL;دوار بلكرن;0661179444;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03370;BEN AANNOU CENTRE;اولاد بنعنو المركزية;DOUAR OULAD BEN AANNOU COMMUNE OULAD IMLOUL;دوار اولاد بنعنو;O661208554;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03371;LABGHOULA CENTRE;لبغولة المركزية;DOUAR LABGHOULA COMMUNE OULAD IMLOUL;دوار لبغولة;0661056951;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03372;AKREMA CENTRE;عكرمة المركزية;DOUAR AKREMA COMMUNE AKERMA;دوار عكرمة;061 05 69 89;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03373;LAARISSA CENTRE;لعريصة المركزية;DOUAR LAARISSA COMMUNE AKERMA;دوار لعريصة;0661059383;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03374;TLOUH CENTRE;الطلوح المركزية;DOUAR TLOUH COMMUNE TLOUH;دوار الطلوح;0661080237;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03375;OULAD GHANNAM CENTRE;اولاد غنام المركزية;DOUAR OULED GHANNEM COMMUNE TLOUH;دوار اولاد غنام;0661081955;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03376;CHRARDA CENTRE;الشراردة المركزية;DOUAR AIN BEN HADA COMMUNE JAIDAT;دوار عين بن حدة جماعة الجعيدت;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03377;EL BATMA CENTRE;البطمة المركزية;DOUAR EL BATMA COMMUNE JAIDATE;دوار البطمة;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03378;EL FOUKRA CENTRE;الفقراء المركزية;DOUAR EL FOUKRA COMMUNE JAIDATE;دوار الفقراء;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03379;RAS EL AIN CENTRE;راس العين المركزية;COMMUNE RAS EL AIN;جماعة راس العين;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03380;OULAD OUGGAD CENTRE;اولاد وكاد المركزية;DOUAR OULED OUGGAD COMMUNE RAS EL AIN;اولاد وكاد;061092561;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03381;MGHINIA CENTRE;امغينية المركزية;DOUAR MGHINIA COMMUNE RAS AIN RHAMNA;دوار امغينية جماعة راس العين;0661091748;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03382;OULAD ZAARIA CENTRE;اولاد الزعرية المركزية;DOUAR OULAD ZAARIA COMMUNE RAS ELAIN;دوار اولاد الزعرية;;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03383;JAAFRA CENTRE;مركزية الجعافرة;COMMUNE JAAFRA DOUAR JAAFRA;دوار الجعافرة;0661092593;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03384;OULAD KHLIFA CENTRE;اولاد خليفة;DOUAR OULED KHLIFA COMMUNE JAAFRA;دوار اولاد خليفة;061092782;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03385;LAMTAGUIL CENTRE;مركزية لمتاكيل;DOUAR LAMTAGUIL COMMUNE JAAFRA;دوار لمتاكيل;0661091764;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03386;DAR EL OUASTI CENTRE;مركزية دار الواسطي;DOUAR OULED SIDI ABDELLAH COMMUNE SIDI ABDELLAH;دوار اولاد سيدي عبد الله;0661093163;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03387;SIDI ABDELLAH CENTRE;مركزية سيدي عبد الله;DOUAR SIDI ABDELLAH COMMUNE SIDI ABDELLAH;دوار سيدي عبد الله;O661O93310;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03388;OULAD KHLIFA JHAIFA CENTRE;مركزية اولاد خليفة جحيفة;DOUAR OULAD KHLIFA COMMUNE SIDI ABDELLAH;دوار اولاد خليفة جحيفة;061093591;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03389;EZZAOUIA EL MOUJIBIA CENTRE;مركزية الزاوية الموجيبية;DOUAR EZZAOUIA COMMUNE SIDI ABDELLAH;دوار الزاوية;0661-09-33-24;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03390;OULED LAHCEN CENTRE;اولاد لحسن;DOUAR OULAD LAHSEN COMMUNE SKOURA LHADRA;دوار اولاد لحسن;0661094821;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03391;JBABRA CENTRE;مركزية الجبابر ة;DOUAR LEKOUASMA JBABRA COMMUNE SKOURA EL HADRA;دوار الجبابرة;0661094183;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03392;OULAD ABDELLAH EL HASSARA CENTRE;اولاد عبد الله الحصارة;DOUAR OULAD ABDELLAH EL HASSARA COMMUNE SKOURAELH;دوار اولاد عبد الله الحصارة;0661098561;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03393;DHOUR CENTRE;مركزية الظهور;DOUAR ECHRARDA DHOUR COMMUNE SKOURA ELHADRA;دوار الشراردة الظهور;0661094610;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03394;SKOURA CENTRE;مركزية سكورة;DOUAR SKOURA ELHADRA DHOUR;دوار سكورة;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03395;LAGHCHAOUATE CENTRE;مركزية لغشاوات;DOUAR LAGHCHAOUATE COMMUNE SIDI GHANEM;دوار الغشاوات;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03396;OULAD DAOUD CENTRE;مركزية اولاد داوود;DOUAR OULED DAOUD COMMUNE SIDI GHANEM;دوار اولاد داوود;- -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03397;OULED ABBOU ben guerrir;اولاد عبو بن جرير;DOUAR OULED ABBOU SIDI GHANEM;دوار اولاد عبو جماعة سيدي غانم;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03398;SIDI GHANEM CENTRE;مركزية سيدي غانم;DOUAR SIDI GHANEM COMMUNE SIDI GHANEM;دوار سيدي غانم;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03399;OULAD MANSOUR CENTRE;مركزية اولاد منصور;DOUAR OULED MANSOUR COMMUNE OULED MANSOUR;دوار اولاد منصور;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03400;ELGHABA CENTRE;مركزية الغابة;DOUAR EL GHABA COMMUNE SIDI MANSOUR;دوار الغابة;061073557;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03401;OULAD ESSALMI CENTRE;مركزية اولاد السالمي;DOUAR OULED ESSALMI COMMUNE SIDI MANSOUR;دوار اولاد السالمي;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03402;LAKLIAA CENTRE;مركزية لقليعة;DOUAR LAKLIAA COMMUNE SKHOR RHAMNA;دوار لقليعة;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03403;RHAMNA LAATAMNA CENTRE;مركزية الرحامنة;DOUAR LAATAMNA COMMUNE SKHOR RHAMNA;دوار العثامنة الرحامنة;0661197234;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03404;LAHLALATE CENTRE;مركزية لهلالات;DOUAR LAHLALATE COMMUNE SKHOUR RHAMNA;دوار لهلالات;0661195321;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03405;LAKHLALTA CENTRE;مركزية الخلالطة;DOUAR ELBAGGARA LAKHLALTA COMMUNE SKHOUR RHAMNA;دوار البكارة الخلالطة;061197142;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03406;SOUALEH BEN HAMMADI CENTRE;مركزية الصوالح بن حمادي;DOUAR SOUALEH BEN HAMMEDI COMMUNE SIDI ALI LABRAHL;دوار الصوالح بن حمادي;0661197237;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03407;NOUAJI CENTRE;مركزية النواجي;DOUAR NOUAJI COMMUNE SIDI ALILABRAHLA;دوار النواجي;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03408;LABRAHLA CENTRE;مركزية البراحلة;COMMUNE SIDI ALI LABRAHLA;دوار سيدي علي البراحلة;0661106283;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03409;JLOUD EL MAHATTA CENTRE;مركزية جلود المحطة;DOUAR JLOUD EL MAHATA COMMUNE SIDIALI LABRAHLA;دوار جلود المحطة;061107664;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03410;EL MOURABITINE CENTRE;مركزية المرابطين;DOUAR LAMRABTINE COMMUNE OULED ,HASSOUNE HAMRI;دوار المرابطين;0661107589;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03411;OULAD HASSOUNE CENTRE;مركزية اولاد حسون حمري;DOUAR OULED HASSOUNE HIMRI;دوار اولاد حسون حمري;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03412;SIDI KARROUM CENTRE;سيدي كروم المركزية;DOUAR SIDI KARROUM COMMUNE OULED HASSOUNE HAMRI;دوار سيدي كروم;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03413;OULAD BA CENTRE;اولاد با المركزية;DOUAR OULED BA OULED HASSOUNE HEMRI;دوار اولاد با;0661106445;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03414;LABRIKYINE CENTRE;مركزية لبريكيين;COMMUNE LABRIKYINE DOUAR LABRIKYINE;دوار لبريكيين;061056284;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03415;BOUACHRINE CENTRE;مركزية بوعشرين;DOUAR BOUACHRINE COMMUNE LABRIKIYINE;دوار بوعشرين جماعة لبريكيين;0661056904;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03416;LOUHNICHATE CENTRE;لحنيشات المركزية;DOUAR LOUHNICHATE COMMUNE LABRIKIYINE;لحنيشات;061056835;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03417;SMIHATE CENTRE;مركزية السميحات;DOUAR SMIHATE COMMUNE LABRIKIYNE;دوار السميحات;-0661194721;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03418;OULAD BA MOUSSA CENTRE;مركزية اولاد با موسى;DOUAR OULAD BA MOUSSA COMMUNE LABRIKIYNE;دوار اولاد با موسى;;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03419;OULAD EL HAJ;اولاد الحاج;DOUAR OULAD EL HAJ COMMUNE LABRIKIYNE;دوار اولاد الحاج;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03420;OULAD AMER CENTRE;مركزية اولاد عامر;DOUAR OUILED AMER COMMUNE OULED AMER TIZMARINE;دوار اولاد عامر;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03421;EZZARKTOUNI CENTRE;مركزية الزرقطوني;DOUAR BOUHANE BOUIH COMMUNE OULED AMER TIZMARINE;دوار بو هان بيه;0661179672;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03422;NZALT EL ARIA CENTRE;مركزية انزالت العارية;COMMUNE AIT HAMMOU;دوار ايت حمو;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03423;LABLAID CENTRE;لبلاعيد المركزية;DOUAR LABAID COMMUNE AIT HMMOU;دوار لبلاعيد;0661179314;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03424;DAR HOUMED CENTRE;مركزية دار همض;DOUAR DAR HOUMED COMMUNE AIT HAMMOU;دوار دار همض;0661293564;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03425;HMADNAHE;احمدناه;DOUAR AHMED NAH COMMUNE AIT HAMMOU;دوار احمدناه ايت حمو;- - -;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03426;BOUCHANE CENTRE;بوشان المركزية;ITNAINE BOUCHANE;اثنين بوشان;0661179301;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03427;AIT MOUSSA OU HMAD CENTRE;مركزية ايت مو سى واحماد;DOUAR AIT MOUSSA OUHMAD COMMUNE BOUCHANE;دوار ايت موسى واحماد;0661179340;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03428;CHLIH CENTRE;مر كزية الشليح;DOUAR CHLIH COMMUNE BOUCHANE;دوار الشليح;0661225915;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03429;TADLA CHERKI CENTRE;مركزية تادلة الشر قية;DOUAR TADELA CHERKI COMMUNE AIT TALEB;دوار تادلة الشر قية;061199052;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03430;LOUTRACH CENTRE;مركزية الطرش;DOUAR TROUCH COMMUNE AIT TALEB;دوار الطرش;061196679;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03431;ELMA BARED CENTRE;مركزية الماء البارد;JAMAAT LMA BARED COMMUNE AIT TALEB;دوار الماء البارد;0661100173;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03432;EL HAOUZZIA CENTRE;مركزية الحوزية;DOUAR EKL HAOUZZIA COMMUNE AIT TALEB;دوار الحوزية;0661100947;Rehamna;Marrakech - Tensift - Al Haouz;Primaire
+ETAB_03433;mohamed ahmed dighoussi;محمد احماد الديغوسي;Errachidia;المطار الرشيدية;0661477838;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03434;IBNOU KHALDOUN;ابن خلدون;144 RUE MOULAY YOUSSEF ERRACHIDIA;144 زنقة مولاي يوسف الرشيدية;035572406;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03435;malika el fassi;مالكة الفاسي;RUE CHIKH EL ISLAM BELARBI Al;زنقة شيخ الاسلام بالعربي العلوي;0535572395;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03436;EN-NAHDA;التهضة;BOUTALAMINE ERRACHIDIA;بوتلمين الرشيدية;0661477841;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03437;IBNOU HAZM;ابن حزم;CITE EL MASSIRA ERRACHIDIA;حي المسيرة الرشيدية;0661477842;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03438;mohamed el mokhtar essoussi;محمد المختار السوسي;CITE BOUTALAMINE ERRACHIDIA;حي بوتلمين الرشيدية;061477843;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03439;IBNOU ROCHD;ابن رشد;OUED LAHMAR ERRACHIDIA;الواد الاحمر الرشيدية;0661477844;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03440;ecole OUED EDDAHAB;مدرسة وادي الدهب;lotissement oued eddahab ERRACHIDIA;حي وادي الدهب الرشيدية;0661477845;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03441;TARGA EL JADIDA;تاركة الجديدة;TARGA EL JADIDA ERRACHIDIA;تاركة الجديدة الرشيدية;0661477846;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03442;11 JANVIER;11 يناير;CITE TOUCHKA ERRACHIDIA;حي توشكة الرشيدية;0661477848;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03443;TARGA LKADIMA;تاركة القديمة;TARGA LAKDIMA COMMUNE LKHENG;تاركة القديمة دائرة الخنك;0661477926;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03444;MOHAMED BEN LARBI;محمد بن العربي;CITE ESSAHBE ERRACHIDIA;حي السهب الرشيدية;0661477849;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03445;AIN EL AATTI 1;عين العاطي 1;CITE AIN EL ATTI 1 ERRACHIDIA;حي عين العاطي 1 الرشيدية;0661477850;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03446;ANAS IBNOU MALIK;انس ابن مالك;RUE EL MADARISS ERFOUD;زنقة المدارس ارفود;0661477851;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03447;IBNOU ROCHD;ابن رشد;ALHAY LJADID ERFOUD;الحي الجديد ارفود;0661477852;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03448;MOULAY IDRISS 1;مولاي ادريس الأول;CENTRE ERFOUD;ارفود المركز;0661477853;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03449;AMIRA LALLA MERIEM;الأميرة للا مريم;RUE MOURITANIA ERFOUD;زنقة موريطانيا ارفود;0661477854;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03450;IBNOU ALKHATIB;ابن الخطيب;RUE EL HAMRI ERFOUD;زنقة الحمري ارفود;0661477856;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03451;AMIRA LALLA ASMA;الأميرة للا أسماء;CENTRE GOULMIMA;كلميمة المركز;0661477857;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03452;EL FATH;الفتح;CENTRE GOULMIMA;كلميمة المركز;0661477858;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03453;ETTAOUHID;التوحيد;CENTRE GOULMIMA;كولميمة المركز;0661477859;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03454;MOHAMED EL KORRI;محمد القري;HAY OUATMANE GOULMIMA;حي اعثمان كلميمة;0661477860;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03455;MANSOUR EDDAHBI;المنصور الدهبي;CENTRE RICH;الريش المركز;0535589026;Midelt;Meknès - Tafilalet;Primaire
+ETAB_03456;EL KHANSSA;الخنساء;CENTRE RICH;الريش المركز;0661477863;Midelt;Meknès - Tafilalet;Primaire
+ETAB_03457;9 AVRIL;9 أبريل;CITE TAHMIDANTE RICH;حي تاحميدانت الريش;;Midelt;Meknès - Tafilalet;Primaire
+ETAB_03458;SIDI MOHAMED B.ABDELLAH;سيدي محمد بن عبد الله;CENTRE JORF;الجرف المركز;035789189;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03459;ETTIRMIDI;الترميدي;CENTRE JORF;الجرف;0661477825;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03460;OUTMANE BNOU AFFANE;عثمان ابن عفان;ROUTE MOULAY ALI CH eRIF RISSANI;طريق مولاي علي الشريف الريصاني;0535575470;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03461;OULED YOUSSEF 1;اولاد يوسف 1;zaouiet my ali chrif rissani;زاوية مولاي علي الشريف - الريصاني;0661477827;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03462;CHAHID AHMED BEN MOHAMED ERRACHDI;الشهيد أحمد بن محمد الرشدي;CITE MOULAY HFID RISSANI;حي مولاي احفيض الريصاني;0661477828;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03463;IHYATENE;احياتن;CITE LQODS RISSANI;حي القدس الريصاني;0661477829;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03464;MIXTE BOUDENIB;المختلطة بودنيب;CENTRE BOUDNIB;بوذنيب المركز;0535780144;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03465;EL HASSAN EDDAKHIL;الحسن الداخل;LHAY LJADID BOUDNIB;الحي الجديد بوذنيب;0661477831;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03466;EL HIKMA;الحكمة;KSAR IZILF FERKLA ESSOUFLA;قصر ازلف فركلة السفلى;0661477832;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03467;IBNOU BATOUTA;ابن بطوطة;KSAR SIDI YAHIA FERKLA EL oulia;قصر سيدي يحيى;0661477833;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03468;OUED DAHAB GOURAMA;واد الدهب كرامة;CENTRE GUORRAMA;كرامة المركز;0535888225;Midelt;Meknès - Tafilalet;Primaire
+ETAB_03469;LAAYOUNE;العيون;KSAR AMEZOUJE ERRACHIDIA;قصر امزوج الرشيدية;061477835;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03470;ESSALAM;السلام;AIT BA MOHA ERRACHIDIA;ايت ابا موحا الرشيدية;0661477836;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03471;Takatert;تكاترت;KSAR TAKATERTE GOULMIMA;قصر تكاترت كلميمة;0661477917;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03472;MIXTE TINJDAD;المختلطة تنجداد;CENTRE TINEJDAD GOULMIMA;تنجداد المركز كلميمة;0535786113;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03473;GARDMIT;كردميت;KSAR GARDMITTINEJDAD;قصر كردميت تنجداد;0661477928;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03474;SOLTAN MY EL HASSAN;السلطان مولاي الحسن;JORF ERFOUD;الجرف ارفود;0661477865;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03475;EL MONKARA;المنقرة;KSAR MONKARA JORF ERFOUD;قصر المنقارة الجرف;0661478134;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03476;MY ALI CHERIF;مولاي علي الشريف;CENTRE RISSANI;الريصاني المركز;0661477867;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03477;KASBATE LAHDABE;قصببة الحدب;KASBATE LAHDAB MOULAY ALI CHRIF RISSANI;قصبة لحدب مولاي علي الشريف الريصاني;0661477956;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03478;ZAID OUHMAD;زايد أحماد;KSAR AIT HANI ASSOUL;قصر ايت هاني اسول;0661945433;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03479;TAMTETOUCHTE;تامتتوشت;KSAR TAMTETOUCHTE AIT HANI ASSOUL;قصر تامتتوشت ايت هاني اسول;0661600475;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03480;AL BAYHAKI;البيهقي;KSAR TAYAJOUTE AIT HANI ASOUL;قصر تايجوت ايت هاني اسول;0661459626;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03481;AMELLAGO;املاكو;KSAR AMELLAGOU AMELLAGOU ASOUL;قصر املاكو املاكو اسول;0661477968;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03482;AGOUDIM;اكديــــــم;KSAR AGOUDIME c.r: AMELLAGOU - errachidia;قصر اكديم جماعة: املاكو - الرشيدية;0661477975;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03483;AIT SLIMANE;ايت سليمان;KSAR AIT SLIMANE AMELLAGOU goulmima;قصر ايت سليمان املاكو;0661477982;Errachidia;Meknès - Tafilalet;Primaire
+ETAB_03484;BADDOU;بادو;KSAR TIRGA ASSOUL ASSOUL;قصر تيركة اسول اسول;0661403754;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03485;SIDI BOUYAAKOUB;سيدي بويعقوب;KSAR ASSOUL CENTRE ASSOUL;قصر اسول المركز اسول;0661152859;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03486;AGOURAY;اكوراي;KSAR AGOURAY ASSOUL;اكوراي اسول;0661452801;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03487;AMOUGUER;اموكر;KSAR AMOUGUER ASSOUL tinghir;قصر اموكر اسول تنغير;0661403658;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03488;M'CISSI;مصيصي;KSAR M'CISSI M'CISSI;قصر امصيصي مصيصي;;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03489;AZAGUE;ازاك;KSAR AZAGUE M'SSICI ERFOUD;قصر ازك مصيصي ارفود;;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03490;BOUADILE;بواضبل;KSAR BOUADILE M SSICI ALNIF;قصر بواضيل ا مصيصي النيف;0661116852;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03491;BOUKAFER;بوكافر;KSAR FezZOU M cissi;قصر فزو ا مصيسي;0661445415;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03492;TAZOULAITE;تازولايت;KSAR TAZOULAITE M CISSI;قصر تازولبت مصيصي;0661158094;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03493;AIT SAADANE;ايت سعدان;KSAR AITSAADANE H'SSIYA ERFOUD;قصر ابت سعدان حصيا ارفود;;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03494;TARIK BEN ZIAD;طارق بن زياد;KSAR EL HAZBANE HSSYIA;قصر الحزبان حصيا;0661103981;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03495;KHING;الخنك;KSAR KHING H'SSIYIA;قصر الخنك حصيا;;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03496;AIT AATTA;ايت عطى;KSAR AIT YAHIA OU MOUSSA HSSYIA alnif;قصر ايت يحيى اوموسى حصيا ألنيف;0661288972;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03497;BOUNHASSE;بونحاس;KSAR MAJRANE H SSYIA ALNIF TINGHIR;قصر مجران حصيا النيف تنغير;0661116049;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03498;TIKACHA;تيكشة;KSAR TIKACHA H ssiya alnif;قصر تقشة - حصيا - ألنيف;0661101526;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03499;SAGHRO-1;صغرو 1;ALNIF CENTRE;النيف المركز;0661187284;Tinghir;Sous - Massa - Draa;Primaire
+ETAB_03500;AMALOU NMANSOR;أمالو نمنصور;DOUAR AIT LAHBIB ALNIF;دوار ايت لحبيب النيف;0661116057;Tinghir;Sous - Massa - Draa;Primaire

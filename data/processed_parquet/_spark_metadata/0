@@ -1,0 +1,6 @@
+v1
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/processed_parquet/part-00000-254e70d4-4d1b-44b6-95f9-403e788cb49c-c000.snappy.parquet","size":41938,"isDir":false,"modificationTime":1797458565204,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/processed_parquet/part-00001-56e2d283-2815-4ad4-8d4d-391db9ac4bee-c000.snappy.parquet","size":41644,"isDir":false,"modificationTime":1797458565204,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/processed_parquet/part-00002-94cbc10f-34a4-4ab5-a6c9-16f94f354f80-c000.snappy.parquet","size":39465,"isDir":false,"modificationTime":1797458565204,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/processed_parquet/part-00003-3dd00920-6cf0-4166-af96-abe578f5be6f-c000.snappy.parquet","size":41011,"isDir":false,"modificationTime":1797458565204,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///Users/zouhair/Documents/processus_bigdata/data/processed_parquet/part-00004-7d306717-e509-478c-9378-bea607abece2-c000.snappy.parquet","size":37516,"isDir":false,"modificationTime":1797458565204,"blockReplication":1,"blockSize":33554432,"action":"add"}

@@ -1,0 +1,501 @@
+ID_ETAB;NOM_ETABLISSENTFR;NOM_ETABLISSENTAR;ADRESSEFR;ADRESSEAR;TELEPHONE;PROVINCE;REGION;CYCLE
+ETAB_00001;ALLAYMOUNE;ا لليمون;7 AV PASTEUR HAY ALLAYMOUNE RABAT AGDAL;رقم 7 شارع باستور حي الليمون الرباط اكدال;0660480671;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00002;EL AHBASSE;الأحباس المختلطة;RUE EL KINDI HAY AL AHBASS AVENUE HASSAN 2;زنقة الكندي شارع الحسن الثاني حي الأحباس;0679798598;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00003;ELMANDARE ALJAMILE;المنظر الجميل;RUE INTSRABI AGDAL RABAT;زنقة انتسرابي أكدال الرباط;0679798614;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00004;OTMANE BNO AFFANE;عثمان بن عفان;SECTEUR 21 RUE AL YANBOUT READ AGDAL;قطاع 21 زنقة الينبوت حي الرياض الرباط;0679798601;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00005;ZIRARA;زرارة;HAY EL GUICHE LAODAYA READ AGDAL;كيش الوداية;060-19-12-54;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00006;KHALID BNO EL WALIDE;خالد بن الوليد;SECTEUR 6 RUE ARACHISE HAY RIAD READ AGDAL;مدرسة خالد بن الوليد سكتور 6 حي الرياض الرباط;0660191255;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00007;ZOUBIR BNO AL AWAM;الزبير بن العوام;SECTEUR 16 HAY RIAD RABAT;قطاع16 شارع محمد اليزيدي حي الرياض;0660191256;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00008;ALAZHAR;الأزهر;RUE SAFROU HASSAN;زنقة صفرو حسان;0679798596;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00009;ABDELMOUMENE;عبدالمومن;RUE LAKSSIBA HASSAN;زنقة القصيبة حسان;0679798591;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00010;ATTAWHID;التوحيد;98 RUE OUKASSA BAB EL MALLAH HASSAN;98 زنقة وقاصة الملاح;0679798594;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00011;EL MOUHAMMADIA;المحمدية;RUE ESSUIKA HASSAN;;;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00012;SIDI AKKARI;سيدي العكاري;RUE SIDI AKKARI MEDINA KADDIMA;زنقة سيدي العكاري المدينة العتيقة;;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00013;MOULAY RACHID;مولاي رشيد;AV SIDI FATEH Rue taht el hammam Rabat;زنقة تحت الحمام سيدي فاتح;0679798599;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00014;LOUDAYA;الاوداية;CHARIA BAB LAALOU LOUDAYA HASSAN;شارع لعلو الاوداية الرباط;0679798592;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00015;HASSANE BNO TABIT;حسان بن ثابت;avenue medv rue 26 Legza;شارع محمد الخامس، زنقة 26 الجزاء;0660191267;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00016;AHMED CHERKAOUI;أحمد الشرقاوي;AV LA RISISTANCE ELMOHITE HASSAN;شارع المقاومة حي المحيط حسان;0679798593;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00017;SAHATE CHOUHADA;ساحة الشهداء;AV ABDELKRIM KHATABI LOCEON HASSAN;شارع عبد الكريم الخطابي المحيط حسان;0660480442;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00018;HADJ KADDOUR KRIEM;الحاج قدور كريم;15 RUE DAKAR AV GRAND MAGREB HASSAN;15زنقة دكار شارع المغرب الكبير حسان;0660479516;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00019;AL HADAIK;الحدائق;2 RUE BRASIL DIOUR DJAMAA HASSAN;2 زنقة البرازيل ديور الجامع حسان;0679798595;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00020;EL KHANSAE;الخنساء;RUE LIRAK DIOUR DJAMAA HASSAN;;;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00021;ELCADI AYYAD;القاضي عياض;RUE TONCAN AV HASSAN 2 HASSAN;زنقة طنكان شارع الحسن الثاني حسان;0679798597;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00022;ALLAL BEN ABDELLAH;علال بن عبد الله;AV ZARKTOUNI EL AKARI HASSANE;شارع محمد الزرقطوني القبيبات العكاري;0679798602;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00023;BAB TAMESNA;باب تامسنا;RUE IBN AICHA EL AKKARI HASSANE;زنقة بن عائشة ساحة تامسنا العكاري;0679798611;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00024;ANNASR;النصر;RUE IBN AICHA BAB TAMESNA HASSANE;زنقة ابن عائشة ساحة باب تامسنا;0679798612;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00025;DRISS BAHRAOUI;إدريس البحراوي;RUE BEN OTMANE MEKNASSI AKKARI;زنقة بن عثمان المكناسي العكاري;0660191268;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00026;ZINEB NAFZAOUIA;زينب النفزاوية;RUE CAPITIN OUARAB ELAKARI HASSANE;زنقة كابتن واعراب العكاري;0660191269;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00027;MASIRA LKHADRA AKKARI;المسيرة الخضراء العكاري;AV SIDI MED BENABDELLAH AKKARI HASSANE;شارع سيدي محمد بنعبد الله العكاري- حسان;0660480261;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00028;allal karrakchou;علال كراكشو;AV PRINCE SIDI MOHAMMED;شارع الأمير سيدي محمد;0660191270;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00029;DAR ASSALAM ALHASSANIA;دار السلام الحسنية;AV MOHAMMED VI KM 75 SOUISSI;شارع محمد السادس كلم 7,5 السويسي;0679798583;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00030;ABDERRAHMAN BNO AOUF;عبد الرحمان بن عوف;ROUTE AYNE KHALUYA DAR ESSALAME YOUSSOUFIA;طريق عين خلوية دار السلام اليوسفية;0660191271;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00031;MOHAMED BELHASSAN ELOUAZZANI;محمد بلحسن الوزاني;HAY NAHDA 1 COMPLEMENTAIRE;حي النهضة 1 إضافي;0660191258;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00032;SIX NOVEMBRE;السادس نونبر;HAY NAHDA YOUssouFIA;حي النهضة اليوسفية;0660191259;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00033;ALLAMA ABDELLAH ALJIRARI;العلامة عبد الله الجراري;HAY NAHDA YOUSSOUFIA;حي النهضة اليوسفية;0660191260;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00034;AHMED EL KACIMI;أحمد القاسمي;TAKADOUME YOUSSOUFIA;التقدم اليوسفية;0679798590;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00035;abdelhadi boutaleb;عبد الهادي بوطالب;AV HOUMANE ELFATOIKI BLOC8 TAKADOUME YOUSSOUFIA;شارع حمان الفطواكي بلوك 8 التقدم اليوسفية;0679798589;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00036;EL MASSIRA;المسيرة;DOUAR EHAJA HAY ELFARAH TAKADOUME YOUSSOUFIA;حي الفرح، التقدم، جماعة اليوسفية;0679798619;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00037;LHASSAN ELYOUSSI;الحسن اليوسي;QUARTIER INDUSTRIEL OILJA YOUSSOUFIA;الحي الصناعي الولجة اليوسفية;0660480138;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00038;IDRISS AL AWWAL;إدريس الأول;HAY LINBIAAT YOUSSOUFIA;حي الإنبعاث اليوسفية;0679798617;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00039;AHMED RACHIDI;احمد الراشدي;HAY AL INBIAAT YOUSSOUFIA;حي الإنبعاث اليوسفية;0660480292;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00040;ELFARABI;الفارابي;hay abi regrague el youssoufia;حي اأبي رقراق اليوسفية;0679798616;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00041;alalama MOHAMMED BEN SLIMANE JAZOULI;ا لعلامة محمد بن سليمان الجزولي;CHARIE OULED SBAA RUE 82 HAY bouregreg;شارع اولاد السبع زنقة 82 حى أبي رقراق;0660191261;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00042;DRISS BAHRAOUI YOUSSOUFIA;إدريس البحراوي اليوسفية;HAY EL YOUSSOUFIA YOUSSOUFIA;حي اليوسفية اليوسفية;0679798618;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00043;ALINBIAAT;الانبعاث;CITE EL YOUSSOUFIA OUEST;حي اليوسفية الغربية;0679798620;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00044;IMAM MALIK;الإمام مالك;AV HOUMANE EL FATOIKI YOUSSOUFIA;شارع حمان الفطواكي اليوسفية مابيلا الرباط;0660191262;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00045;BANI MARINE;بني مرين;HAY EL OUFIR YOUSSOUFIA;;- - -;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00046;11 JANVIER;11 يناير;CHARIA TADLA MABELA YOUSOUFIA;شارع تادلة، حي الطائرات الرباط;0679798615;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00047;ALMOURABITINE;المرابطين;RUE EZYAYDA AVIATION EL YOUSSOUFIA;زنقة الزيايدة / الطائرات - مقاطعة اليوسفية;0660191263;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00048;OMAR BEN ABDELAZIZ;عمر بن عبد العزيز;HAY EL IDARI YOUSSOUFIA;الحي الإداري اليوسفية;0679798621;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00049;AL IMAN GHAZALI;ألإمام الغزالي;HAY NAHDA 3 YOUSSOUFIA;زنقة بني واريث حي النهضة 3 اليوسفية;0679798623;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00050;LISSANE EDDINE BNO LKHATIB;لسان الدين بن الخطيب;HAY NAHDA 2 QUARTIER INDUSTRIEL YOUSSOUIFIA;حي النهضة 2 الحي الصناعي اليوسفية;0660191265;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00051;ANNOUR ALMOUHAMMADI;النور المحمدي;AV MED BENABDELLAH CYM YAACOUB ELMANSOUR;شارع سيدي محمد بن عبدالله يعقوب المنصور;0679798624;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00052;YAACOUB ALMANSOUR;يعقوب المنصور;AV MED BEN ABDELLAH CYM YAACOUB ELMANSOUR;شارع محمد بن عبد الله،الأحباس،حي يعقوب المنصور;0679798603;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00053;OKBA BNO NAFIEA;عقبة بن نافع;AV MED BEN ABDELLAH CYM YAACOUB ELMANSOUR;شارع سيدي محمد بنعبد الله ، يعقوب المنصور;0679798606;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00054;ABDELMALEK SAADI;عبد المالك السعدي;RUE RAHMA 301 HAY RAJAA FI ALLA YAACOUB ELMANSOUR;زنقة الرحمة 301 حي الرجاء في الله، يعقوب المنصور;0679798604;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00055;FATIMA AZZAHRA;فاطمة الزهراء;RUE ARRAHMA 301HAY RAJAA FIALLAH YAACOUB ELMANSOUR;زنقة الرحمة 301 حي الرجاء في الله يعقوب المنصور;0679798605;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00056;YOUSSEF BEN TACHFINE;يوسف بن تاشفين;AV ANNOUR CITE YAACOUB ELMANSOUR;شارع النور حي يقوب المنصور;0679798608;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00057;DAKHLA;الداخلة;boulevard sidi mohammed ben abdellah CYM;شارع سيدي محمد بن عبدالله يعقوب المنصور;0660191273;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00058;SOUKINA BINT ELHOUSSAIN;سكينة بنت الحسين;DAOIR GARAA CYM YAACOUB ELMANSOUR;دوار الكرعة يعقوب المنصور;0679798607;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00059;AL IMAM ALI;الإمام علي;DouaR alGARAA CYM YAACOUB ELMANSOUR;ذوار الكرعة حي يعقوب المنصور;0679798609;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00060;ENNACHIA ALMOUHAMMADIA;الناشئة المحمدية;HAY BOUHLAL ARRONDISSEMENT 5 YAACOUB ELMANSOUR;حي بوهلال الدائرة 5 يعقوب المنصور;0679798613;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00061;BOUHLAL;بوهلال;AV BOUHLAL YAACOUB ELMANSOUR;حي بوهلال حي يعقوب المنصور;0660191274;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00062;ABDELLAH BNO YASSINE;عبد الله بن ياسين;BOUHLAL YAACOUB ELMANSOUR;بوهلال يعقوب المنصور;0679798622;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00063;AHMED ELHANSALI;أحمد الحنصالي;BOUHLAL YAACOUB ELMANSOUR;بوهلال يعقوب المنصور;0679798610;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00064;MOHAMMED EL KHAMISS;محمد الخامس;CYM LAKOISSE YAACOUB ELMANSOUR;الاقواس يعقوب المنصور;0679798584;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00065;MOHAMED BEN YOUSSEF;محمد بن يوسف;AV LA MARCHE EL KOUASS CYM;شارع المسيرة الاقواس ي م;0660191275;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00066;ALAMAL;الأمل;J 5 AMAL1 YACACOUB ELMANSOUR;ج 5 امل 1ح ي م;0679798582;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00067;AMMAR BNOU YASSIR;عمار بن ياسر;avenue chbanat c ym;شارع الشبانات يعقوب المنصور;0660191276;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00068;MOHAMED RAZI;محمد الرازي;AV EL IJTIHAD YAACOUB ELMANSOUR;شارع ا لاجتهاد الاقواس ي م;0679798585;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00069;ELMAGHREB ELARABI;المغرب العربي;avenue el massira bittat cym rabat;شارع المسيرة البيتات ح.ي.م - الرباط;0660480283;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00070;OUED ELMAKHAZIN;وادي المخازن;AL AKOIS Amal 0 hay YAACOUB ELMANSOUR;الأقواس أمل0 حي يعقوب المنصور;0679798586;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00071;ELAHD ELJADID;العهد الجديد;AVENUE EL MASSIRA AMAL 3 YAACOUB ELMANSOUR;شارع المسيرة امل 3 حي يعقوب المنصور;0660191277;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00072;HASSAN ELMARRAKCHI;الحسن المراكشي;AV EL MAJDE YAACOUB MANSOUR;شارع المجد يعقوب المنصور;0679798581;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00073;MOUKHTAR JAZOULIT;المختار جزوليت;HAY EL FATH AL MASSIRA YAACOUB ELMANSOUR;حي الفتح المسيرة يعقوب المنصور;0660191278;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00074;ESSMARA;اسمارة;HAY EL MASSIRA YAACOUB ELMANSOUR;حي المسيرة يعقوب المنصور;0660191279;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00075;FAKIH MOHAMMED GHAZI;الفقيه محمد غازي;AMAL 4 SUPL YAACOUB ELMANSOUR;امل 4 اضافي ح ي م;0660191280;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00076;MOKHTAR ESSOUSSI;المختار السوسي;HAY EL MANZAH YAACOUB ELMANSOUR;حي المنزه يعقوب المنصور;0660191281;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00077;CHAHID RAHAL BEN AHMED;الشهيد رحال بن احمد;HAY EL MANZAH YAACOUB ELMANSOUR;حي المنزه يعقوب المنصور;0660191282;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00078;ELFATH;الفتح;HAY EL MASSIRA YAACOUB MANSOUR;حي المسيرة يعقوب المنصور;0660191283;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00079;LHIZAM ALAKHDER;الحزام الأخضر;HAY EL FATH;حي الفتح;0660191284;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00080;MECHOUAR ESSAID;المشور السعيد;TOUARGA RABAT;تواركة الرباط;0679798587;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00081;OUED AKRACH;وادي عكراش;SOUK AKRACHE YOUSSOUIFIA;سوق عكراش اليوسفية;0679798588;Rabat;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00082;SIDI BEN ACHIR;سيدي بن عاشر;AV MASSIRA KHADRA COMMUNE DE BETANA;شارع المسيرة الخضراء بطانة;0679798666;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00083;MOHAMMED ABDOU;محمد عبده;COMMUNE DE BETANA;جماعة بطانة;0660191145;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00084;IBN KHALDOUN;إبن خلدون;COMMUNE DE BETTANA;بطانة حي السلام;0660191371;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00085;AHMED BEN ABDENBI;أحمد بنعبد النبي;AV LMASSIRA LKHADRA COMMUNE DE BETTANA;شارع المسيرة الخضراء - بطانة;079798664;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00086;IBN TOFAIL;ابن طفيل;AV ARIANA HAY ESSALAM COMMUNE DE BETTANA;شارع أريانة حي السلام;0679798663;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00087;BOUBKER HAMMADI;بوبكر حمادي;HAY ESSALAM COMMUNE DE BETTANA;حي السلام بطانة;066019372;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00088;IBN HAZM;ابن حزم;AVENUE ALMILAHA SECTEUR 6 HAY ESSALAM;شارع الملاحة قطاع 6 - حي السلام;0660191146;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00089;Ecole JIL ANNAJAH;م.جيل النجاح;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي اسماعيل - بطانة;060191147;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00090;IMAM TABARI;الامام الطبري;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي اسماعيل;0660191148;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00091;AL MOUFTI BOUBKER ZNIBER;المفتي أبو بكر زنيبر;HAY ESSALAM COMMUNE DE BETTANA;حي السلام جماعة بطانة;060191149;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00092;ecole mohammed ezziraoui;م. الزيراوي;HAY MY ISMAIL COMMUNE DE BETTANA;حي مولاي اسماعيل - بطانة;0660191150;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00093;HAY ESSALAM;حي السلام;secteur 11 Extention Hay Essalam Sale;سكتور 11 إضافي - حي السلام - سلا;0660191151;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00094;LALLA ASMAA;لالة أسماء;PLACE BAB HSSEIN COMMUNE BAB LAMRISSA;ساحة باب احساين;066039550;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00095;IBN TOUMERT;ابن تومرت;av said hajji charatine;شاريع سعيد حجي الشراطين;0679798656;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00096;SIDI BOUHAJA;سيدي بوحاجة;AV. ALGICHE ALMALAKI BOU HAJA COMMUNE BAB LAMRISSA;شارع الجيش الملكي;06601935;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00097;MOULAY MEKKI ALAOUI;مولاي المكي العلوي;AV MY ALI CHRIF COMMUNE BAB LAMRISSA;شارع مولاي علي الشريف - سلا;0579798657;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00098;IBN BATTOUTA;ابن بطوطة;Avenue 2 MARS BAB Elkhamiss - LAMRISSA - salé;شارع 2 مارس باب الخميس لمريسة - سلا;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00099;FATIMA EL FIHRIA;فاطمة الفهرية;AV 2 MARS COMMUNE BAB LAMRISSA;باب الخميس;0660191133;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00100;HAMMAN ELFATOUAKI;حمان الفطواكي;BAB SEBTA COMMUNE BAB LAMRISSA;باب سبتة لمريسة;0660191134;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00101;ZINE EL ABIDINE BENABOUD;زين العابدين بن عبود;SIDI MOUSSA COMMUNE BAB LAMRISSA;سيدي موسى;037844404;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00102;SIDI MOUSSA DOUKKALI;سيدي موسى الدكالي;BAB CHAAFA COMMUNE BAB LAMRISSA;خارج باب شعفة;0660191135;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00103;ALLAMA ALI AOUAD;العلامة علي عواد;LOTISSEMENT 2 ROUTE KENITRA COMMUNE BAB LAMRISSA;سيدي موسى العلامة علي عواد طريق القنيطرة سلا;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00104;ZOUBEIR BNOU EL OUAM;الزوبير بن العوام;SANIAT SALIMA SIDI MOUSSA;سيدي موسى;0660191137;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00105;AHMED EL JARIRI;أحمد الجريري;AV. ENASIR SIDI MOUSSA;شارع النصر سيدي موسى;0660191138;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00106;ASSAKIA EL HAMRA;الساقية الحمراء;HAY CHMAOU R.KENITRA COMMUNE BAB LAMRISSA;حي اشماعو;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00107;LAFKIH BRITEL;الفقيه محمد بريطل;LOTISSEMENT RACHID DOUIBI ROUTE KENITRA SALE;تجزئة رشيد الدويبي طريق القنيطرة - سلا;0660191140;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00108;OUED EDDAHAB;واد الذهب;AV MY YOUSSEF COMMUNE DE TABRIQUET;شارع م,يوسف تابريكت;0660191187;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00109;ABI ALHASSAN ALKABISSI;ابو الحسن القابسي;AV ABDELKHALK ATARRISS COMMUNE DE TABRIQUET;تابريكت;0660191188;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00110;MOHAMED ERRIHANI;محمد الريحاني;01RUE AIN LOUH PEPINIERE TABRIQUET;01 , زنقة عين اللوح حي المزرعة تابريكت - سلا;0679798662;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00111;MOUSSA BNOU NOUSSAIR;موسى بن نصير;AV MY YOUSSEF COMMUNE DE TABRIQUET;شارع مولاي يويف تابريكت;0679798660;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00112;DAT ENNITAKAIN;ذات النطاقين;AV MY YOUSSEF COMMUNE DE TABRIQUET;تابريكت;0660191189;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00113;LALLA MERYEM;الاميرة للامريم;AVENUE LALLA MERYEM PRES MOSQUEE HIHI TABRIQUETE;شارع الاميرة للامريم قرب مسجد الحيحي تابريكت - سلا;0679798659;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00114;RABIA AL ADAOUIA;رابعة العدوية;RUE ALFARISSIA COMMUNE DE TABRIQUET;زنقة الفارسية شارع المرابطين - تابريكت;0679798661;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00115;AL AYACHI;العياشي;AV ALJAZIRA AL ARABIA COMMUNE DE TABRIQUET;شارع الجزيرة العربية تابريكت - سلا;0660191190;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00116;AALLAMA MADANI ESSAFFAR;العلامة المدني الصفار;RAS ALMA COMMUNE DE TABRIQUET;راس الماء تابريكت - سلا;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00117;BILAL BNOU RABAH;بلال بن رباح;HAY INBIAAT RUE SHELLA N 91 TABRIQUET SALE;زنقة شالة رقم 91 حي الانبعاث - سلا;0660191193;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00118;ALLAMA ABDERRAHMAN EL KETTANI;العلامة عبد الرحمان الكتاني;HAY ALINBIAAT COMMUNE DE TABRIQUET;شارع عبد الرحيم بوعبيد حي الانبعاث - سلا;0660191194;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00119;MOHAMED HASSAR;محمد حصار;AV BOUKRAA HAY LAFROUGUI COMMUNE DE TABRIQUET;حي لفروكي شارع بوكراع تابريكت;0660191196;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00120;EL MOKHTAR SOUSSI;المختار السوسي;BLED BENDAOUD COMMUNE DE TABRIQUET;بلاد بنداود - تابريكت;0660191197;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00121;IBN ZAYDOUN;ابن زيدون;HAY CHIKH ALMFADDEL COMMUNE DE TABRIQUET;حي الشيخ المفضل - تابريكت;0660191198;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00122;IBN AL MOUKAFFAA;ابن المقـفع;RUE BENDEHMAN BHAY KARIMA 1 COMMUNE DE TABRIQUET;حي كريمة تابريكت;0660191199;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00123;RADI SLAOUI;الراضي السلاوي;HAY KARIMA LOTIS ALAHBAS COMMUNE DE TABRIQUET;تابركت;0660191200;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00124;FAKIH ABDESSALAM EZZAHRAOUI;الفقيه عبد السلام الزهراوي;AV.ALI BEN ABITALIB HAY RAHMA COMMUNE DE TABRIQUET;حي الرحمة;0660191201;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00125;ABI INAN ALMARINI;ابي عنان المريني;HAY RAHMA COMMUNE DE TABRIQUET;حي الرحمة تابريكت;- - -;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00126;AHMED ESSALMI;احمد السالمي;Hay rahma secteur E Tabriquet;"حي الرحمة قطاع ""واو"" تابريكت";0660191203;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00127;mohamed ould ali meknassi;محمد ولد علي المكناسي;HAY ALINBIAAT COMMUNE DE TABRIQUET;حي الإنبعاث زنقة بوجنيبة سلا;0660191204;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00128;MOHAMED BELKBIR;محمد بلكبير;HAY RAHMA COMMUNE DE TABRIQUET;حي الرحمة تابريكت;- - -;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00129;ecole ibn zakor;م. إبن زاكور;HAY CHEICK LMFADDEL TABRIQUT;حي الشيخ المفضل تابريكت;0660191206;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00130;SAAD BNOU ABI OIKKAS;سعد بن أبي وقاص;SANIAT BELKBIR COMMUNE DE TABRIQUET;سانية بلكبير - تابريكت;0660191207;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00131;BADRE;بدر;LOT LEFROUGUI - HAY KARIMA TABRIQUTE;تجزئة لفروكي - حي كريمة تابريكت;0679798668;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00132;AL AHD AL JADID;مدرسة العهد الجديد;HAY ALINBIAAT COMMUNE DE TABRIQUET;حي الانبعاث - تابريكت;063748491;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00133;AL MARINYINE;المرينيين;RTE BASE AERIENNE 1100 SALE;شارع القاعدة الجوية;0660191209;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00134;ABI HORAYRA;أبي هريرة;RUE OUGANDA COMMUNE DE TABRIQUET;زنقة أوغندا حي روستال - تابريكت;0660191210;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00135;ALMATAR ALAASKARI;المطار العسكري;HAY ALASKARI BASE ROYAL AIR COMMUNE LAYAYDA;الحي العسكري لعيايدة;0660191173;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00136;ecole ahmed maaninou;م.أحمد معنينو;ROUTE KENITRA KM 6 COMMUNE LAYAYDA;طريق القنيطرة كلم 6;0660191174;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00137;AL MASSIRA;المسيرة;SECTEUR B HAY ARRAHMA TABRIQUET SALE;سكتور ب حي الرحمة تابريكت - سلا;0660191211;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00138;HASSAN BNOU TABIT;حسان بن ثابت;HAY ARRAHMA TABRIQUET;حي الرحمة - تابريكت;0660191212;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00139;AL AMAL;الأمل;HAY OUED EDDAHAB COMMUNE LAYAYDA;حي واد اادهب;0660191175;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00140;ecole rahhal elmeskini;م. رحال المسكيني;RUE LIBIA HAY RAHMA COMMUNE DE TABRIQUET;زنقة ليبيا حي الرحمة تابريكت - سلا;060191213;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00141;TAKANAT ALMIDALLYINE;ثكنة المظليين;ROUTE MEKNES ALMAAMOURA COMMUNE LAYAYDA;طريق مكناس - كلم 10 - الحي العسكري - معمورة;0648704562;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00142;fARhat hachaD;فرحات حشاد;COMMUNE LAYAYDA;جماعة لعيايدة;0660191177;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00143;AL BOUHTOURI;البحتري;HAY OUAD ADDAHAB - LAYAYDA;حي وادي الذهب العيايدة - سلا;0661911785;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00144;ABDERRAHMAN IBN AOUF;عبد الرحمان بن عوف;HAY ESSAFAE COMMUNE DE HSAINE;[ جماعة احصين حي الصفاء;0660191152;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00145;CHAHID MOHAMED HIANI;الشهيد محمد الحياني;AV MY ABDELLAH ALKARIA COMMUNE DE HSAINE;شارع محمد بن عبد الله;0679798670;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00146;EL KINDI;الكندي;HAY RACHAD EL KARIA SALE;حي الرشاد شارع مولاي عبد الله القرية احصين- سلا;0660191153;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00147;BOUCHAIB EL HRIZI;بوشعيب الحريزي;AVENUE Med 5 SECTEUR 4 SALE;شارع محمد الخامس قطاع 4 القرية - سلا - احصين;0660191154;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00148;AMER ESSOUFLA;عامر السفلى;HAY EL KIFAH AV. AL MASSIRA COMMUNE DE HSAINE;حي الكفاح شارع المسيرة - القرية - جماعة احصين;0660191155;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00149;HSAINE;احصين;AVE AL MASSIRA EL KHADRA SEC.7 KARIAT OULAD MOUSSA;شارع المسيرة الخضراء سكتور 7 قرية اولاد موسى احصين;060191156;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00150;ABDELLAH SBIHI;عبد الله الصبيحي;AVENUE EL FAKIH MOHAMED BEN ALI EDDOUKALI;شارع الفقيه محمد بن علي الدكالي;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00151;CHARIF EL IDRISSI;الشريف الادريسي;HAY ES SAFAE SECTEUR 3 HSAIN - SALE;حي الصفاء سكتور 3 احصين - سلا;060191158;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00152;ecole hassan sghir;م. حسن الصغير;AV MY ABDELLAH HAY AL FARAH COMMUNE DE HSAINE;حي الفرح;0660191159;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00153;ecole abdelkarim ghallab;مدرسة عبد الكريم غلاب;AV MY ABDELHAFID COMMUNE DE HSAINE;شارع مولاي عبد الحفيظ قطاع 4 - جماعة احصين;0660191160;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00154;BIR ANZARANE;بئر انزران;HAY ANNASR ALKARIA COMMUNE DE HSAINE;حي النصر القرية سلا;0660191161;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00155;YAAKOUB AL MANSOUR;يعقوب المنصور;HAY SSAFAAE HSSAIN;حي الصفاء - احصين;0660029131;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00156;OTHMANE BNOU AFFAN;عثمان بن عفان;HAY EL WAHDA HSSAIN SALE;حي الوحدة احصين - سلا;0660191163;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00157;ABI BAKR ESSADDIQ;أبي بكر الصديق;ROUTE LA BAZE AIREENE LAAYAYDA;طريق القاعدة الجوية - العيايدة;0660191224;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00158;ecole alwadi3 alassafi;وديع الأسفي;ROUTE SIDI BRAHIM HAY OUAD EDDAHAB COMMUNE LAYAYDA;طريق سيدي ابراهيم حي واد الدهب العيايدة;0660191179;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00159;OULAD HLAL;اولاد هلال المركزية;OULAD HLAL CENTRE HSSEIN SALE;اولاد هلال المركزية احصين - سلا;0660191223;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00160;SIDI HMIDA;سيدي حميدة;TRIBUT HSAINE COMMUNE DE HSAINE;سيدي حميدة حصين;0660132631;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00161;EL AARJAT;العرجات;KM 17 RUE MEKNES COMMUNE DE SHOUL;كلم 17 طريق مكناس العرجات - السهول;0660191225;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00162;SIDI CHAFI;سيدي الشافي;DOUAR SIDI CHAFI COMMUNE DE SHOUL;دوار الخليفيين سيدي الشافي - السهول;0679798667;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00163;SIDI AMIRA;سيدي عميرة;DOUAR SIDI AMIRA COMMUNE DE BOUKNADEL;دوار سيدي عميرة - جماعة بوقنادل;0660191236;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00164;SIDI ABDELAZIZ;سيدي عبد العزيز;DOUAR OULAD RADI COMMUNE DE SHOUL;دوار أولاد الراضي - السهول;0660191377;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00165;SABT LAKDIM;السبت القديم;SHOUL SALE;السهول احواز - سلا;0660191226;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00166;SIDI AZZOUZ;سيدي عزوز;DOUAR SIDI AZZOUZ COMMUNE DE SHOUL;مركزية سيدي عزوز- سوق الاثنين السهول;0660191378;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00167;FEDDAN EZZIT;فدان الزيت;DOUAR FEDDAN EZZIT COMMUNE DE SHOUL;السهول;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00168;OUALJATE SOLTANE;مركزية ولجة السلطان;SS OULJAT SLTON SOUK ARBIAA COMMUNE DE SHOUL;م/م ولجة السلطان أربعاء السهول;0660191227;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00169;ENNASR;النصر;DOUAR OULAD BOURZIN- JOUANEB - COMMUNE DE SHOUL;دوار أولاد بورزين - الجوانب - جماعة السهول;0660191380;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00170;BOUKNADEL;بوقنادل;BOUKNADEL CENTRE;بوقنادل المركز;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00171;ZARDAL;زردال;DOUAR ZARDAL COMMUNE DE BOUKNADEL;دوار زردال بوقنادل - سلا;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00172;OULAD SBITA CENTRE;اولاد اسبيطة;DOUAR OULAD SBITA COMMUNE DE amere;دوار اولاداسبيطة جماعة عامر;0660191381;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00173;AL HANCHA;الحنشة;AL HANCHA;الحنشة;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00174;DOU SLIM CHAT;دويسليم;DOUAR DOU SLIM CHAT COMMUNE DE BOUKNADEL;دوار دويسليم بوقنادل - سلا;;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00175;SIDI BRAHIM;سيدي ابراهيم;COMMUNE DE ameur;جماعة عامر;0660191231;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00176;EL BRAHMA 2;البراهمة 2;COMMUNE DE ameur;جماعة علمر;0660191231;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00177;EL BRAHMA 3;البراهمة 3;COMMUNE DE AMEUR;جماعة عامر;0679798725;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00178;AIN BARKA;عين بركة;DOUAR AIN BARKA COMMUNE DE BOUKNADEL;دوار عين بركة زردال بوقنادل;0660191382;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00179;OULAD LAGZOULI;اولاد الغزولي;DOUAR OULAD LAGZOULI COMMUNE DE AMER;دوار اولاد الغزولي جماعة عامر;0660617705;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00180;EL FOUARAT LHANCHA;الحنشة الفوارات;DOUAR FOUARAT ALHANCHA COMMUNE DE BOUKNADEL;قبيلة الحنشة - جماعة عامر;0679798556;Salé;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00181;EL MEKKI EL BITALI;المكي البيطالي;av Mohamed V;شارع محمد الخامس;0660191030;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00182;EL BOUSTANE;البستان;CITE ANDALOUS RUE 6 TEMARA;حي الامدلس الزنقة 6 تمارة;0660191043;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00183;BRAHIM ROUDANI;ابراهيم الروداني;DOUAR LEMNACER loulalda TEMARA;دوار لمناصرلولالدة تمارة;0660191040;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00184;IBN HAZEM;ابن حزم;BOULEVARD HASSAN 2 TEMARA;شارع الحسن الثاني تمارة;060191019;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00185;MOHAMMED EL FASSI;محمد الفاسي;BOULEVARD HASSAN 2 TEMARA;شارع الحسن الثاني;060191007;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00186;EL MOUAHHIDINE;الموحدين;BOULEVARD MOHAMED V TEMARA;شارع محمد الخامس تمارة;060191022;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00187;EL MASSIRA;المسيبرة;RUE mohamed taoufiq elbakri;زنقة محمد توفيق البكري;-0660480369;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00188;EL MAGHREB EL ARABI;المغرب العربي;MASSIRA 1 RUE TATA TEMARA;المسيرة 1 زنقة طاطا تمارة;0660191021;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00189;TAREK IBN ZIAD;طارق بن زياد;MASSIRA 1 TEMARA;السيرة 1 تمارة;0660191014 -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00190;OMAR IBN EL KHATTAB;عمر بن الخطاب;MAGHREB ARABI MASSIRA 2 TEMARA;حي المغرب العربي المسيرة 2;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00191;BADR;بدر;MAGHREB ARABI MASSIRA 2 TEMARA;حي المغرب العربي تمارة;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00192;ELMAATI AZMI;المعطي عزمي;MAGHREB ARABI MASSIRA2 TEMARA;لمغرب العربي تمارة;037605764;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00193;IBN AL HAYTAM;ابن الهيثم;TALAA CHEIKH DAOUI TEMARA;طلعة الشيخ الضاوي تمارة;0660191028;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00194;AL ITTIHAD AL ARABI;الاتحاد العربي;HAY alitihad al arabi TEMARA;حي الاتحاد العربي تمارة;060191037;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00195;KHALED IBN AL WALID;خالد بن الوليد;HAY NAHDA TEMARA;حي النهضة تمارة;0660191010;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00196;JABER IBN HAYANE;جابر بن حيان;RUE LE CAIRE HAY wad adahab TEMARA;شارع القاهرة حي واد الذهب تمارة;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00197;EL MEKKI NACIRI;المكي الناصري;MAGHREB ARABI MASSIRA 2 TEMARA;لمغرب العربي تمارة;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00198;ABDELKARIM KHATTABI;عبد الكريم الخطابي;CITE EL AZRAK TEMARA;حي الازرق تمارة;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00199;MOUSSA IBN NOUSSAIR;موسى بن نصير;LOULALDA CITE el ghazali TEMARA;الولالدة حي الغزالي تمارة;0660191025;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00200;ALLAL EL FASSI;علال الفاسي;HAY AL MAGHREB AL ARABI MASSIRA 2 TEMARA;حي المغرب العربي المسيرة 2;0660191036;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00201;MOHAMMED ZARKTOUNI;محمد الزرقطوني;DOUAR OULAD SLMA EL BAHRIYA HARHOURA;اولاد سلامة طريق الفلاح;0660191031 -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00202;EL FARABI;الفرابي;CITE BEETHOVEN HARHOURA;حي بيتهوفن الهرهورة;0660191046;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00203;ESSAADYINE;السعديين;SKHIRATE CENTRE;الصخيرات المركز;037-74-21-05;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00204;HATEB IBN ABI BALTAA;حاطب بن ابي بلطعة;DOUAR AIN ROUZE SKHIRATE;دوار عين الروز الصخيرات;0660191058;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00205;EL MANDAR EL JAMIL;المنظر الجميل;DOUAR CHIAHNA SKHIRATE;دوار الشياحنة الصخيرات;0660191029-;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00206;MHIJER;امحيجر;ROUTE DE LA PLAGE SKHIRATE;طريق الشاطئ الصخيرات;060191018;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00207;EL YASMINE;الياسمين;DOUAR JDID SKHIRATE;دوار الجديد الصخيرات;0660191004;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00208;ANWAL;انوال;AIN AOUDA CENTRE;عين العودة المركز;0679798702;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00209;ABDELLAH IBN YASSIN;عبد الله بن ياسين;AIN AOUDA CENTRE;عين العودة المركز;075379293;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00210;SAAD IBN ABI WAKKASS;سعد بن أبي وقاص;AIN EL AOUDA CENTRE;عين العودة المركز;0675399303;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00211;OKBA IBN NAFIE;عقبة بن نافغ;ROUTE DE SIDI YAHYA DES ZAERS MERS ELKHEIR;طريق سيدي يحيى زعير مرس الخير;066019045;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00212;HOMMANE EL FATWAKI;حمان الفطواكي;DOUAR GHBOULA AIN ATIG TEMARA;دوار غبولة عين عتيق تمارة;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00213;EL MASJID;المسجد;ROUTE DE AIN AOUDA COMMUNE EL MENZEH;طريق عين العودة;075379427;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00214;SIDI YAHYA ZAER;سيدي يحيى زعير;SIDI YAHYA ZAER CENTRE;سيدي يحى زعير المركز;0675379321;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00215;OMAR IBN ABDELAZIZ;عمر بن عبد العزيز;SIDI YAHYA ZAER CENTRE;سيدي يحى زعير المركز;0675379426;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00216;OTMAN IBN AFFANE;عثمان بن عفان;Lotissement Riad oulad Mtaa;تجزئة رياض اولاد امطاع;0660191049;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00217;AL HIZAM AL AKHDAR;الحزام الاخضر;DOUAR OULAD MTAA TEMARA;دوار اولاد مطاع تمارة;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00218;DAR EL BATOUL;دار الباتول;ROUTE DE SIDI YAHYA DES ZAER MERS ELKHEIR;طريق سيدي يحيى زعير مرس الخير;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00219;AIN ATTIG;عين اعتيق;AIN ATIG CENTRE;عين اعتيق المركز;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00220;OULAD SLAMA;اولاد سلامة;DOUAR OULAD SLAMA RP1 AIN ATIG;اولاد سلامة الطريق الرئيسية رقم 1;0660191041;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00221;AIN ROZ;عين الروز;DOUAR AIN ROUZ SABBAH;دوار عين الروز الصباح;0675379520;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00222;ABI BAKR IBN ZOHR;ابي بكر بن زهر;SOUK EL HAD SABBAH;سوق الحد الصباح;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00223;OUED CHERRAT;واد الشراط;ROUTE PRINCIPALE N°1 SABBAH;الطريق الرئيسية رقم 1 الصباح;060191027;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00224;EL FATH;الفتح;DOUAR EL FATH;دوار الفتح;0660191039;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00225;EL MENZEH;المنزه;ROUTE DE AIN AOUDA DOUAR OULAD MBAREK;طريق عين العودة دوار اولاد مبارك;0675379428;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00226;OUM AZZA;ام عزة;OUM AZZA CENTRE;ام عزة المركز;075379449;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00227;SIDI MED CHERIF;سيدي محمد الشريف;DOUAR EL FOUKARA COMMUNE OUM AZZA;دوار الفقراء ام عزة;0675399455;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00228;ROUIDAT;الرويضات;SAD ROUIDAT SIDI YAHYA ZAER;سد الرويضات سيدي يحيى زعير;075379328;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00229;REMAMHA;الرمامحة;DOUAR OULAD SAID SIDI YAHYA ZAER;دوار اولاد سعيد سيدي يحيى زعير;075379408;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00230;HAJ EL BOUHALI;الحاج البهالي;DOUAR EL HAJ EL BOUHALI SIDI YAHYA ZAER;دوار الحاج البهالي سيدي يحيى زعير;- - -;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00231;AIN RIBAA;عين الريبعة;AIN RIBAA SIDI YAHYA ZAER;عين الريبعة سيدي يحيى زعير;075379409;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00232;EL KOUDIA;الكدية;DOMAINE AGRICOLE EL KOUDIA;الضيعة الفلاحية الكدية سيدي يحى زعير;0675379410;Skhirate Temara;Rabat - Salé - Zemmour - Zaer;Primaire
+ETAB_00233;FATIMA AL FIHRYA;فاطمة الفهرية;41 RUE ALMOUAHIDDIN COMMUNE SIDI BELYOUT;41 شارع الموحدين;0522-27-86-59;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00234;IBN ARROUMI;ابن الرومي;5 RUE ESSAOUIRA ANCIENNE MEDINA COMMUNE SI BELYOUT;5 زنقة الصويرة المدينة القديمة;0522274234;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00235;OMAR BEN ABDELAZIZ;عمر بن عبد العزيز;6 PLACE DE BELGIQUE ACIENNE MEDINA COM SI BELYOUT;6 زنقة بلجيكا سيدي بليوط;0522-22-34-11;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00236;AHMED AL HANSALI;أحمد الحنصالي;18 RUE AZILAL COMMUNE SIDI BELYOUT;18 زنقة أزيلال;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00237;AL MOUTANABI;المتنبي;29 RUE NCHAKRA RAHAL C sIDI BELYOUT;29 زنقة نشكرة رحال;0522-30-89-76;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00238;ABOU CHOUAIB DOUKKALI GARCONS;أبو شعيب الدكالي بنين;137 RUE ALBYKRI CSIDI BELYOUT;رقم 137 زنقة البكري سيدي بليوط;0522-30-93-94;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00239;ABOU CHOUAIB DOUKKALI FILLES;أبو شعيب الدكالي بنات;135 RUE ALBYKRI C SIDI BELYOUT;رقم 135 زنقة البكري سيدي بليوط;0522-30-51-33;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00240;ABDEL MOUMEN MIXTE;عبد المومن;1 RUE ZAITOUN MERSSULTAN COMMUE SIDI BELYOUT;1 زنقة الزيتون مرس السلطان;0522-22-30-68;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00241;SAHAT OUED ALMAKHAZIN;ساحة وادي المخازن;1 RUE D ALGER COM SIDI BELYOUT;رقم 1 زنقة الجزائر;0522-27-41-47;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00242;HALIMA ASSAADIA;حليمة السعدية;CITE DES ANGLAIS C.U SIDI BELYOUT;حي الإنجليز;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00243;ARRAHALI ALFAROUKI;الرحالي الفاروقي;CITE DES ANGLAIS RUE TABETCOMMUNE SIDI BELYOUT;درب الإنجليز زنقة محمد ثابت;0522272363;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00244;AZZIRAOUI GARCON;الزيراوي بنين;205 BOULEVARD ZIRAOUI COMMUNE SIDI BELYOUT;205 شارع الزيراوي;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00245;ABOU INAN MIXTE;أبو عنان المختلطة;104 RUE PICORDI BMOUSSA BNOU NOUSSAIR SIBELYOUT;4 زنقة بدر السياب كوتيي;0522277021;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00246;ABDEL OUAHED ALMOURRAKOCHI GARCONS;عبد الواحد المركشي بنين;BHIRA ELJADIDA RUE ABDERRAHMANE BEN LAMKHANAT;زنقة عبد الرحمان لمخنت;0522272023;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00247;ABDEL OUAHED ALMOURRAKOCHI FILLES;عبد الواحد المراكشي بنات;BOULEVARD DRISS ELJAY CU SIDI BELYOUT;شارع ادريس الجاي;0522222731;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00248;IBN HAZM GARCON;ابن حزم بنين;HAY EL HANK COMMUNE ANFA;حي العنق;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00249;IBN HAZM FILLE;ابن حزم بنات;HAY ELHANK COMMUNE ANFA;حي العنق;0522-39-05-76;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00250;MOHAMED IQBAL;محمد إقبال;HAY ELHANK COMMUNE ANFA;العنق أنفا;0522363463;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00251;AL IDRISSI GARCON;الإدريسي بنين;12 RUE AHMED CHARSI COMMANFA;شارع علي بن حرازم بوركون;0522-36-24-43;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00252;AL IDRISSI FILLE;الإدريسي بنات;RUE ALI BEN HARAZEM COMMUNE ANFA;زنقة علي بن حرازم بوركون;0522-36-43-29;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00253;SIDI ABDERRAHMAN;سيدي عبد الرحمان;SIDI ABDERRAHMAN AIN DIAB COMMUNE ANFA;شارع سيدي عبد الرحمان عين الدياب;0522-36-31-10;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00254;IBN ANNAFIS;ابن النفيس;ROUTE AZEMOUR HAY ENNASSIM COMMUNE ANFA;حي النرجس طريق أزمور;0522-39-06-37;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00255;IBN ALBAYTAR;ابن البيطار;7 RUE GOLF BENGUAL AIN DIAB COMMUNE ANFA;7 زنقة خليج البنغال عين الدئاب;0522797011;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00256;AZZERKTOUNI MIXTE;الزرقطوني;330 BD ZERKTOUNI BOURGOGNE COM MOULAY YOUSSEF;شارع الزرقطوني;0522-27-78-46;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00257;IBN ABBAD GARCONS;ابن عباد بنين;236 BD ZIRAOUI COMMOULAY YOUSSEF;236 شارع الزيراوي;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00258;IBN ABBAD FILLES;ابن عباد بنات;234 BD ZIRAOUI COMMUNE MOULAY YOUSSEF;234 شارع الزيراوي;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00259;OMAR AL KHAYAM GARCONS;عمر الخيام بنين;RUE TAOURIRET BOURGOGNE COMMUNE MOULAY YOUSSEF;زنقة تاوريرت بوركون جماعة مولاي يوسف;0522-27-88-62;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00260;OMAR AL KHAYAM FILLES;عمر الخيام بنات;RUE TAOURIRET BOURGOGNE COMMUNE MOULAY YOUSSEF;زنقة تاوريرت شارع مولاي يوسف;0522-22-34-66;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00261;IBN BAJJA;ابن باجة;02 RUE AIT BAHA COMMUNE sidi belyout;2 زنقة أيت باها;0522272005;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00262;AL KINDY GARCONS;الكندي بنين;74 BD MOULAY YOUSSEF COMMUNE SIDI BELYOUT;74 شارع مولاي يوسف;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00263;AL KINDY FILLES;الكندي بنات;97 BD BORDEAUY COMMUNE SIDI BALYOUTE;97 شارع بوردو;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00264;AL BIKRY;البكري;RUE ASNI BD BORDEAU COMMUNE MOULAY BELYOUT;شارع بوردو زنقة أسني;0522-27-84-12;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00265;AMINA BENT OUAHB;آمنة بنت وهب;1 RUE DESCARTES BD MY YOUSSEF COMMUNE SIDI BELYOUT;1 زنقة ديكارت شارع مولاي يوسف;0522276161;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00266;ABOU HANIFA;أبو حنيفة;BD MOULAY YOUSSEF RUE DESCARTES COMMOULAY YOUSSEF;زنقة ديكارت رقم 1 شارع مولاي يوسف;0522-27-32-42;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00267;SIDI MOHAMED BEN ABDELLAH;سيدي محمد بن عبد الله;BD SIDI MOHAMED BEN ABDELLAH COMMOULAY YOUSSEF;شارع سيدي محمد بن عبد الله;0522-22-28-50;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00268;JABIR AL ANSARI;جابر الأنصاري;BD SIDI MOHAMED BEN ABDELLAH COMMOULAY YOUSSEF;شارع سيدي محمد بن عبد الله;0673273323;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00269;AL FAKIH AZOUITEN;الفقيه الزوين;RUE REGRAGA DERB LOUBILA;زنقة ركراكة درب لوبيلة أنفا;0673273138;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00270;ATTABARI;الطبري;76 RUE OUSSAMA BNOU ZAIDCOMMUNE MAARIF;76 زنقة أسامة بن زيد;0522-25-57-24;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00271;ANAS BNOU MALIK GARCONS;أنس بن مالك بنين;RUE ABOU MOUSSA EL JAZOULI MAARIF;زنقة أبو موسى الجزولي;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00272;ANAS BNOU MALIK FILLES;أنس بن مالك بنات;RUE ABOU MOUSSA EL JAZOULI COMMUNE MAARIF;زنقة أبو موسى الجزولي;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00273;AL IMAM MALIK;الإمام مالك;RUE MUSTAPHA CHOKRI PETCHOUMAARIF;زنقة مصطفى شكري المعاريف;0522361980;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00274;SAKINA BENT AL HOSSEIN;سكينة بنت الحسين;RUE SOUMAYA DERB GHALEF COMMUNE MAARIF;زنقة سمية درب غلف;0662178402;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00275;ZINEB ANNAFZOUIA;زينب النفزاوية;rue alkadissia derb ghalef maarif;زنقة القاديسية درب غلف;0522-25-32-28;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00276;AL HOTAYA;الحطيئة;2 RUE KAFRE KACEM MAARIF;2 زنقة كفر قاسم المعريف;0522-25-47-87;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00277;LALLA AMINA;لالة أمينة;21 RUE KAFR KACEM DERB GHALEF COMMUNE MAARIF;زنقة كفر قاسم درب غلف رقم 21 البيضاء;0522-25-56-80;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00278;ANNAKHIL MIXTE;النخيل بنين;4 RUE BAITE LAHEM CITE PALMIERSMAARIF;4 زنقة بيت لحم حي النخيل المعاريف;0522-25-26-13;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00279;ALBACHIRI GARCONS;البشيري بنين;RUE ALBERT SAMAIN CITE PLATEAU COMMUNE MAARIF;زنقة البير سمان سيتي بلاطو المعاريف;0522-25-36-16;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00280;ALBACHIRI FILLES;البشيري بنات;RUE TUDOR BONNEVILLE COMMUNE MAARIF;زنقة تودور بال فيل;0522990448;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00281;ALBACHIRI MIXTE;البشيري المختلطة;RUE TUDORT CITE ALBATHA COMMUNE MAARIF;زنقة تيودور دو بونفيل حي البطحاء;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00282;AL MOUKAOUIM ALOUADIBI;المقاوم الوديبي;RUE MALLARME CITE ALBATHA COMMUNE MAARIF;زنقة ستيفان ملارمي فال فلوري المعاريف البيضاء;0522990463;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00283;AL MANFALOUTI MIXTE;المنفلوطي المختلطة;BD GHANDI COMMUNE MAARIF;ملثقى شارع غاندي و عبد المومن;;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00284;ACHIKH KHALIL;الشيخ الخليل;32 BD ABDERRAHIM BOUABIDOUASIS COMMUNE MAARIF;شارع عبد الرحيم بوعبيد الوزيس 32;0673273055;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00285;KHALID BEN ALOUALID;خالد بن الوليد;DERB BACHKOU ROUTE 109 COMMUNE MAARIF;109 طريق مكة باشكو;0522-28-97-15;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00286;ABDELLAH GUENNOUN;عبد الله كنون;BD ANOUAL allee LA Lyre COMMUNE MAARIF;ممر لالير شارع أنوال المعاريف;0522861375;Casablanca Anfa;Grand Casablanca;Primaire
+ETAB_00287;AMAL;الأمـــل;DERB SADNI ARSAT BEN MSIK;درب السادني درب السادني،عرصة ابن امسيك;0673274614;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00288;ABDERRAHMAN BEN HICHAM;عبد الرحمان بن هشام;DERB SADNI ARSSAT BEN MSIK HAY AMAL 1;درب السادني،عرصة ابن امسيك;075377829;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00289;RAHAL EL MESKINI;رحال المسكيني;AIN CHIFA 2 RUE 40 HAY EL FARAH;عين الشفاء 2 ،زنقة 40 ،حي الفرح;022-81-13-58;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00290;FKIH KANOUNI;الفقيه الكانوني;HAY EL FARAH RUE 60 N 40;حي الفرح 60 رقم 40;022811734;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00291;IBN SINA;ابن سينا;HAY EL FARAH RUE 66 N 128;حي الفرح زنقة 60 رقم 40;0522-81-52-26;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00292;MOHAMED EL BAROUDI;محمد البارودي;HAY OMAR BEN EL KHATTAB RUE 24;حي عمر بن الخطاب زنقة 24;022-81-51-03;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00293;ALLAL BEN ABDELLAH;علال بن عبد الله;HAY OMAR BEN EL KHATTAB RUE 24;حي عمر بن الخطاب زنقة 24;075399588;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00294;El kods;القدس;HAY AIN ECCHIFFA 3 RUE 5;حي عين الشفاء 3 زنقة 5;075366461;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00295;AIN CHIFA;عين الشفاء;BOULEVARD LA GRANDE CEINTURE HAY EL FARAH;شارع الحزام الكبير حي الفرح;075378179;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00296;ELMAKDISSI;المقديسي;EL IDRISSIA 2 BOULEVARD B;حي الإدريسية 2 شارع ب;0522852836;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00297;OUM HANI;أم هانئ;AL IDRISSIA 2 RUE 26 N 53;حي الإدريسية 2 زنقة 26 رقم 53;022852848;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00298;IDRISSIA;الإدريسية;IDRISSIA 1;حي الإدريسية 1;0673274761;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00299;YATRIB;يثرب;BD LAGRANDE CEINTURE HAY OMAR BEN EL KHATAB;شارع الحزام الكبير حي عمر بن الخطاب;022-81-52-07;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00300;AL KAIRAOUANE;القيروان;BD MOUDIBOU KEITA;شارع موديبوكيتا;022-28-05-14;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00301;LALA HASNA;للا حسناء;BD SRAGHNA;شارع السراغنة;022280514;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00302;KOREA;القريعة;DERB EL KOREA RUE IDRISS EL MESFIOUI;درب القريعة زنقة إدريس المسفيوي;0661056326;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00303;MOUAOUIA IBN ABI SOUFIANE;معاوية بن أبي سفيان;DERB KOUREA RUE DRISS MESFIOUI;درب القريعة زنقة إدريس المسفيوي;0522854174;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00304;EL MANSOUR DAHBI;المنصور الدهبي;RUE SRAGHNA;زنقة السراغنة;0675367378;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00305;EL HAJJAJ;الحجاج;RUE 55 DERB KOUREA;زنقة 55 درب القريعة;0673274663;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00306;IBN ZAIDOUNE;ابن زيدون;BD EL FIDA RUE RHAMNA;شارع الفداء زنقة الرحامنة;022-28-04-52;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00307;IBN KHALDOUNE;ابن خلدون;BD EL FIDA;شارع الفداء;022-28-08-77;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00308;EL FIDA;الفداء;BD EL FIDA;شارع الفداء;022-28-24-82;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00309;IBN BATOUTA;إبن بطوطة;SIDI MAAROUF 4 RUE 41;سيدي معروف 4 زنقة 41;022238382;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00310;EL KADI AYAD;القاضي عياض;SIDI MAAROUF 5 RUE ERRAHHALI EL FAROUQI;سيدي معروف 5 زنقة الرحالي الفاروقي;0673274679;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00311;BOUJDOUR;بوجدور;RUE 50 SIDI MAAROUF 4;زنقة 50 سيدي معروف 4;075367383;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00312;ABDELLAH BEN MASSAOUD;عبد الله بن مسعود;1 RUE ABDELMOUMEN EL BALADIA;1 زنقة عبد المومن البلدية;022-28-18-19;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00313;SAHAT DIMACHK;ساحة دمشق;DERB ELBALADIA PLACE DAMAS;درب البلدية ساحة دمشق;075366437;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00314;OMAR MAKRI;عمر مكري;RUE EL MAAMORA HAY LAAYOUNE;زنقة المعمورة حي العيون;022-28-00-31;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00315;ANKARA;أنقرة;RUE MAAMORA N 103;زنقة المعمورة رقم 103;022-28-24-81;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00316;IBN AL MOUATAZ;إبن المعتز;DERB BOUCHENTOUF RUE 39_40;درب بوشنتوف زنقة 39- 40;022-28-05-75;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00317;AL OUAHDA;الوحدة;DERB BOUCHENTOUF RUE 70;درب بوشنتوف الزنقة 70;075366550;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00318;SAAD BNOU ABI WAKKAS;سعد بن أبي وقاص;DERB EL MITRE RUE 10 BOUCHENTOUF;درب المتر الزنقة 10 بوشنتوف;022-28-13-79;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00319;SABAA;سبأ;AVENUE NADOR L ERMITAGE;شارع الناظور لارميطاج;0661056345;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00320;MOULAY ISMAIL;مولاي إسماعيل;RUE SAINT LAURENT;زنقة سان لوران;022-81-29-34;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00321;EL MAZRAA GARCONS;المزرعة بنين;16 RUE EL MANJRA DERB EL KABIR;16 زنقة المنجرة درب الكبير;022-80-11-56;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00322;EL MAZRAA FILLES;المزرعة بنات;DERB EL KABIR RUE LA CROIX N 52;درب الكبير زنقة لاكروا رقم 52;0522-80-21-84;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00323;IBN ARABI GARCONS;إبن عربي بنين;HAY ETTISSIRE DERB EL MADANIA ROUTE OULAD ZIANE;حي التيسير درب المدنية طريق أولاد زيان;022813590;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00324;IBN ARABI;إبن عربي;ROUTE OULAD ZIANE HAY ETTISSIRE DERB EL MADANIA;حي التيسير درب المدنية طريق أولاد زيان;022-81-35-72;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00325;IBN TACHFINE GARCONS;إبن تاشفين بنين;ROUTE OULAD ZIANE HAY ETTISSIRE RUE 10;حي التيسير درب المدنية طريق أولاد زيان رقم 10;022-81-36-53;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00326;IBN TACHFINE FILLES;إبن تاشفين بنات;ROUTE OULAD ZIANE HAY ETTISSIRE N 10;حي التيسير درب المدنية طريق أولاد زيان رقم 10;022-81-24-84;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00327;OUM EL BANINE;أم البنين;HAY EL YOUSSOUFIA RUE 80;حي اليوسفية الزنقة 80;0675366514;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00328;MOUSSA IBN NOUSSAIR;موسى بن نصير;RUE EL KADI HASSANE ROUTE MEDIOUNA;زنقة القاضي حسن طريق محمد السادس;022-30-37-35;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00329;ABI DAR EL GHIFARI;أبي در الغفاري;HAY EDDAKHLA RUE ECHAARANI;حي الداخلة زنقة الشعراني;0522-30-01-79;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00330;JAMILA EL KAIRAWANIA;جميلة القيروانية;RUE EL MASJID EL KABIR DERB EL AHBASSE;زنقة المسجد الكبير حي الأحباس;0522301139;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00331;ENNABIGHA;النابغة;2RUE LYSER;2 زنقة ليزير;022853075;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00332;ASMAA;للا أسماء;6, RUE LYSER;6 زنقة ليزير;022-28-54-94;Al fida_Mers Sultan;Grand Casablanca;Primaire
+ETAB_00333;OMAR BNOU EL KHATTAB;عمر بن الخطاب;RUE 6 HAY MOHAMMADI;زنقة 6 الحي المحمدي;0522602188;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00334;Abdellah al haddaoui;عبد الله الحداوي;RUE 6 en face du bloc 22 HAY MOHAMMADI;زنقة 6 مقابل بلوك 22الحي المحمدي;0661052610;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00335;IBNOU BASSAM;ابن بسام;RUE IBNOU BITTAR derb my. Cherif HAY MOHAMMADI;زنقة ابن البيطار درب مولاي الشريف الحي المحمدي;022-62-30-38;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00336;TARIK BNOU ZIAD;طارق بن زياد;RUE IBNOU BITTAR DERB MY CHREIF HAY MOHAMMADI;زنقة ابن البيطار درب مولاي الشريف الحي المحمدي;0673253651;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00337;ABOU ALI ELKALI;أبو علي القالي;RUE IBNOU BITTAR DERB MY CHREIF HAY MOHAMMADI;زنقة ابن البيطار درب مولاي الشريف الحي المحمدي;0673253515;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00338;AL AYACHI;العياشي;BD BOURAkDAM LAVILLETE HAY MOHAMMADI;شارع بوركدام لافيليث الحي المحمدي;0673253530;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00339;AL KHALIL BNOU AHMED;الخليل بن أحمد;RUE IBNOU HAZEM LAVILLETE HAY MOHAMMADI;زنقة ابن حزم لافيليث الحي المحمدي;- - -;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00340;IBNOU BAJA;ابن باجة;DERB MY CHREIF HAY MOHAMMADI;درب مولاي الشريف الحي المحمدي;022601977;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00341;AL JAHID;الجاحظ;12,RUE ALKOUDIA HAY MOHAMMADI;12 زنقة الكدية الحي المحمدي;022-60-12-72;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00342;LALLA ALYAKOUT;للا الياقوت;12,RUE ALKOUDIA HAY MOHAMMADI;12 زنقة الكدية الحي المحمدي;022-60-10-89;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00343;ABOU BAKRE ESSADIK;أبوبكر الصديق;HAY AL MADRASSA HAY MOHAMMADI;حي المدرسة الحي المحمدي;022-62-04-07;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00344;Chawki jilali;شوقي الجيلالي;HAY ALMADRASSA HAY MOHAMMADI;حي المدرسة الحي المحمدي;022615984;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00345;AL HASSAN EL YOUSSI;الحسن اليوسي;bd GRANDE CEINTURE HAY MOHAMMADI;شارع الحزام الكبير الحي المحمدي;0673253511;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00346;AL IMAM MOUSLIM;الإمام مسلم;bd GRANDE CEINTURE HAY MOHAMMADI;شارع الحزام الكبير الحي المحمدي;0673253552;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00347;IBNOU KOUTAIBA;ابن قتيبة;AL ANTARIA1 RUE2 HAY MOHAMMADI;العنترية 1 الزنقة 2 الحي المحمدي;0522616018;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00348;MOULAY IDRISS 1;مولاي إدريس الأول;BOULEVARD EMILE ZOLA ROCHES NOIRES;شارع إميل زولا الصخور السوداء;022441485;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00349;CHEIKH ABDOU;الشيخ عبده;25BD BORiD ROCHES NOIRES;25 شارع بوريد الصخور السوداء;0522403393;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00350;IBNOU HICHAM;ابن هشام;32,RUE JULES CESAR ROCHES NOIRES;32 زنقة جيل سيزار الصخور السوداء;0522-24-47-10;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00351;OQBA BNOU NAFII;عقبة بن نافع;BD OKBA BNOU NAFII hay mohammadi;شارع عقبة بن نافع الحي المحمدي;0522-62-07-63;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00352;RAHAL AL MASKINI;رحال المسكيني;BD abou laadraa el morrakochi hay mohammadi;شارع أبو العدراء المراكشي الحي المحمدي;0522608950;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00353;AL MOUWAHIDINE;الموحدين;BOULEVARD AL FOUARAT hay adil;شارع الفوارات حي عادل;0673253601;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00354;IBNOU TABIT;ابن ثابت;HAY LAMIA BD FOUARAT;حي لمياء شارع الفوارات;0522-60-12-89;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00355;IBNOU SAID AL MAGHRIBI;ابن سعيد المغربي;HAY JAMAL rue 1 hay mohammadi;حي جمال زنقة 1 الحي المحمدي;0673253575;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00356;AL WAKIDI;الواقدي;BD HASSAN AL ALAOUI AIN EL BORJA;شارع حسن العلوي عين البرجة;073407842;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00357;Abderrahman bnou ghazala;عبد الرحمان بن غزالة;HAY eddakhla bd. Fouarat hay mohammadi;حي الداخلة شارع الفوارات الحي المحمدي;0675378567;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00358;LALLA KENZA;للا كنزة;1RUE TINGHIR AIN SEBAA;رقم 1 زنقة تنغير عين السبع;0522 40 31 98;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00359;Mohamed ben mekki;محمد بن المكي;RUE AL GARA HAY LESSIEUR AIN SEBAA;زنقة الكارة حي لوسيورعين السبع;0673253598;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00360;IBNOU AL KHATIB;ابن الخطيب;ROUTE ALWAHDA AIN SEBAA;طريق الوحدة عين السبع;022.66.07.10;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00361;IBNOU ABDOU RABBIH;ابن عبد ربه;HAY OUKACHA AIN SEBAA;حي عكاشة عين السبع;0673253600;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00362;IDRISS II;إدريس الثاني;260 BD.chafchaouni ain sebaa;260 شارع الشفشاوني عين السبع;- - -;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00363;CHEFCHAOUNI;الشفشاوني;263 BD ECHAFCHAOUNI AIN SEBAA;263 شارع الشفشاوني عين السبع;022-35-04-70;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00364;ANNABIGHA;النابغة;BD BRICHARDIASS AIN SEBAA;شارع بريتشار دياس عين السبع;0667059685;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00365;CHAIR AL HAMRA;شاعر الحمراء;BD BRITCHARDIaS AIN SEBAA;شارع بريتشاردياس عين السبع;0522660949;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00366;IBNOU HANBAL;ابن حنبل;BOULEVARD C AIN SEBAA;شارع س عين السبع;0673253581;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00367;IMAM BOUKHARI;الإمام البخاري;BOULEVARD C ain sebaa;شارع س عين السبع;0522-62-02-94;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00368;OTHMANE BNOU AFFANE;عثمان بن عفان;CARRIERE LaKRAIMATE;كريان الكريمات عين السبع;0673253642;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00369;ABI HOURAIRA;أبي هريرة;CARRIERE LaKRAIMATE;كريان الكريمات عين السبع;022608581;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00370;AL MASSOUDI;المسعودي;BD IBNOU OUANANE AIN SEBAA;شارع ابن الونان عين السبع;0522660964;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00371;AHMED ERRACHIDI;أحمد الراشدي;BOULEVARD ALI YAATA AIN SEBAA;شارع علي يعتة عين السبع;0673253539;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00372;AL ACHARI;الأشعري;BD GRANDE CEINTURE AIN SEBAA;شارع الحزام الكبير عين السبع;- - -;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00373;ABDELMAJID BEN JELLOUN;عبد المجيد بن جلون;BOULEVARD CHAFCHAOUNI AIN SEBAA;شارع الشفشاوني عين السبع;0637253491;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00374;AL KAWAKIBI;الكواكبي;BDALI YATA dar laman AIN SBAA;شارع علي يعتة دار لمان عين السبع;0673253544;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00375;IBNOU AL AMID;ابن العميد;BD MOULAY ISMAIL Km 5,5 ain sebaa;شارع مولاي اسماعيل كلم 5,5 عين السبع;- - -;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00376;ZINEB ISHAK;زينب إسحاق;BD KHALED BNOU ALWALID ain sebaa;شارع خالد بن الوليد عين السبع;075378548;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00377;ERRAFII;الرافعي;HAY CHABAB AIN SEBAA;حي الشباب عين السبع;022740906;Ain Sebaa_Hay Mohammadi;Grand Casablanca;Primaire
+ETAB_00378;IBNOU BADIS;ابن باديس;BOULEVARD NASSIBA BENT KAAB SIDI MOUMEN JDID;شارع نسيبة بنت كعب سيدي مومن الجديد;022702699;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00379;ERHAMNA;الرحامنة;TOMA SIDI MOUMEN;طوما سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00380;MOUSSA BNOU NOUSSAIR;موسى بن نصير;bpulevard elhoussin soussi SIDI MOUMEN;شارع الحسين السوسي سيدي مومن;022705000;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00381;OUED AL MAKHAZINE;وادي المخازن;rue amzil mouha groupe 6 SIDI MOUMEN JDID;زنقة امزيل موحا مجموعة 6 سيدي مومن الجديد;0661880199;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00382;AL KADI AYAD;القاضي عياض;BOULEVARD MY HICHAM SIDI MOUMEN;شارع مولاي هشام سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00383;IBNOU TOFAIL;ابن طفيل;boulevard hassan el SOUSSI SIDI MOUMEN;شارع حسن السوسي سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00384;IBNOU NAFIS;ابن النفيس;HAY al oualaa SIDI MOUMEN;حي الولاء سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00385;ABDELKRIM AL KHATTABI;عبد الكريم الخطابي;HAY SIDI MOUMEN JDID;حي سيدي مومن الجديد;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00386;3 MARS;3 مارس;HAY RAKBOUT SIDI MOUMEN JDID;حي الركبوت سيدي مومن الجديد;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00387;AL JOULANE;الجولان;HAY el walaa tranche 6 ATTACHAROUK SIDI MOUMEN;حي الولاء الشطر 6 التشارك سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00388;JAMAL EDDINE AL AFGHANI;جمال الدين الأفغاني;HAY eL WALAA SIDI MOUMEN;حي الولاء سيدي مومن;0661827692;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00389;ENNASR;النصر;LOTANNASR yamna SIDI MOUMEN;تجزئة النصر ويامنة سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00390;IBNOU ZAYDOUNE;ابن زيدون;rue 11 SIDI MOUMEN;الزنقة 11 سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00391;MED BELHASSAN AL OUAZZANI;محمد بلحسن الوزاني;HAY el houria SIDI MOUMEN;حي الحورية سيدي مومن;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00392;IMAM ALI;الإمام علي;BLOC 18 SIDI BERNOUSSI;بلوك 18 سيدي البرنوصي;0661848923;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00393;EL MOURABITINE;المرابطين;BLOC 18 SIDI BERNOUSSI CASA;بلوك 18 سيدي البرنوصي;0522-73-22-64;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00394;YAKOUB EL MANSOUR;يعقوب المنصور;BLOC 105 SIDI BERNOUSSI;بلوك 105 سيدي البرنوصي;0661900789;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00395;YOUSSEF BNOU TACHFINE;يوسف بن تاشفين;BLOC 106 SIDI BERNOUSSI;بلوك 106 سيدي البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00396;EL BOUSSAIRI;البصيري;BLOC takadoum 37 SIDI BERNOUSSI;بلوك التقدم 37 سيدي البرنوصي;0522739620;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00397;MOUAD BNOU JABAL;معاذ بن جبل;BLOC takkaddoum 34 SIDI BERNOUSSI;بلوك التقدم 34 سيدي البرنوصي;0661768312;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00398;TARIK BNOU ZIAD;طارق بن زياد;HAY TARIK rue 14 SIDI BERNOUSSI;حي طارق زنقة 14 سيدي البرنوصي;0661882595;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00399;ZIRI BNOU ATIA;زيري بن عطية;HAY TARIK SIDI BERNOUSSI CASA;حي طارق الزنقة 15 سيدي البرنوصي;06855766;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00400;EL MALKI primaire;االمالقي الابتدائية;RUE E mansour 2 SIDI BERNOUSSI;شارع - و- منصور 2 سيدي البرنوصي;0661079087;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00401;CHEIKH MOHAMED ABDO;الشيخ محمد عبده;RUE AHMED AHRAS sidi BERNOUSSI;شارع احمد أهراس سيدي البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00402;ABI INNAN;أبي عنان;lot al baida HAY AL QODS BERNOUSSI;تجزئة البيضاء حي القدس سيدي البرنوصي;0661074563;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00403;ABDELLAH GUENNOUNE;عبدالله كنون;RUE AHMED AHRAS BERNOUSSI;شارع احمد اهراس سيدي البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00404;IBNOU KHALDOUN;ابن خلدون;DALILA 2 SECTEUR INDUSTRIEL SIDI BERNOUSSI;حي د ليلة 2 الحي الصناعي سيدي البرنوصي;0661829987;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00405;EL MANFALOUTI;المنفلوطي;AMAL 4 RUE 26 BERNOUSSI;أمل 4 الزنقة 26 سيدي البرنوصي;0661099018;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00406;EL KISSAI;الكسائي;ROUTE de rabat PRINCIPALE NO 1 PK 1250 BERNOUSSI;طريق الرباط الرئيسية رقم 1 كلم 12,5 سيدي البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00407;OUSSAMA BNOU ZAID;أسامة بن زيد;AVENUE BENSAID SALEH MOHAMED HAY AL QODS BERNOUSSI;شارع بنسعيد صالح محمد حي القدس سيدس البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00408;SAFI EDDINE EL HILLI;صفي الدين الحلي;groupe zenata HAY AL QODS SIDI BERNOUSSI;مجموعة زناتة حي القدس سيدي البرنوصي;0522768234;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00409;EL AMAL;الأمل;boulevard souhaib roumi sidi BERNOUSSI;شارع صهيب الرومي - سيدي البرنوصي;0661102706;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00410;ABI DAR EL GHIFFARI;أبي ذرالغفاري;BOULEVARD SOUHAB ERROUMI AMAL4 BERNOUSSI;شارع صهيب الرومي أمل 4 سيدي البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00411;hay sinai;الحي الصناعي;KM 115 ROUTE DE RABAT SIDI BERNOUSSI;كلم 11,5 طريق الرباط سيدي البرنوصي;0661886175;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00412;IBNOU RACHIK;ابن رشيق;MUNICIPALITE TIT MELLIL;بلدية تيط مليل;0661056324;Mediouna;Grand Casablanca;Primaire
+ETAB_00413;TIT MELLIL;تيط مليل;MUNICIPALITE TIT MELLIL;بلدية تيط مليل;0661056386;Mediouna;Grand Casablanca;Primaire
+ETAB_00414;EZZAHRAOUI;الزهراوي;AHL LOGHLAM SIDI MOUMEN;أهل الغلام سيدي مومن;0661052611;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00415;Mai ziada;مي زيادة;cite panorama ahl loughlam sidi BERNOUSSI;حي بانوراما أهل الغلام سيدي البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00416;EL AZHAR;الأزهار;tranche 31 hay alazhar ahl loughlam;شطر 3/1 حي الأزهار أهل الغلام;0661802391;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00417;AIN HARROUDA 1;عين حرودة 1;PK 17 AIN HARROUDA CASA;km17 عين حرودة البيضاء;0522329992;Mohammadia;Grand Casablanca;Primaire
+ETAB_00418;AIN HARROUDA 2;عين حرودة 2;PK 17 AIN HARROUDA CASA;ن ك 17 عين حرودة البيضاء;0522329994;Mohammadia;Grand Casablanca;Primaire
+ETAB_00419;SIHAM 2;سهام 2;DOUAR BIKI PK 15 MUNICIPALITE AIN HAROUDA;دوار بيكي ن ك 15 عين حرودة;0522329995;Mohammadia;Grand Casablanca;Primaire
+ETAB_00420;SIHAM 1;سهام 1;DOUAR BIKI PK 15 MUNCIPALITE AIN HARROUDA CASA;دوار بيكي ن ك 15 عين حرودة البيضاء;0522329996;Mohammadia;Grand Casablanca;Primaire
+ETAB_00421;EL BRAHMA;البراهمة;DOUAR EL BRAHMA 2 commune echchellalat;دوار البراهمة 2 جماعة الشلالات;0522332939;Mohammadia;Grand Casablanca;Primaire
+ETAB_00422;IBNOU HANI;ابن هانئ;route 107 km 14 ahl loughlam sidi bernoussi;الطريق 107 كلم 14 أهل الغلام سيدي البرنوصي;0661094691;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00423;HAJ TABAA TABAA;الحاج التباع التباع;avenue AHL LOUGHLAM sidi BERNOUSSI;شارع اهل الغلام سيدي البرنوصي;0661088107;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00424;AHL LOUGHLAM CHARKIA;أهل الغلام الشرقية;DOUAR AHL LOGHLAM BERNOUSSI;دوار أهل الغلام البرنوصي;- - -;Sidi Bernoussi;Grand Casablanca;Primaire
+ETAB_00425;EL JARRAOUI;الجراوي;PK 15 MUNICIPALITE AIN HARROUDA CASA;ن ك 15 عين حرودة البيضاء;0522329902;Mohammadia;Grand Casablanca;Primaire
+ETAB_00426;LAHRAOUYINE;الهراويين;LAHRAOUYINE Sidi othman;الهراويين سيدي عثمان;0675378177;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00427;EL HALHAL;الحلحال;DOUAR EL HALHAL commune LAHRAOUYINE;دوار الحلحال جماعة الهراويين;- - -;Mediouna;Grand Casablanca;Primaire
+ETAB_00428;ABI BAKR ES SADDIK;أبي بكر الصديق;DOUAR EL MADIOUNI DJAMAATE LAHRAOUYINE;دوار المديوني جماعة الهراويين;0661056356;Mediouna;Grand Casablanca;Primaire
+ETAB_00429;OULED EL HARET;اولاد الحارث;DOUAR OULAD EL HARET C SIDI HAJJAJ OUED HASSAR;دوار اولاد الحارث جماعة سيدي حجاج;0661056378;Mediouna;Grand Casablanca;Primaire
+ETAB_00430;CHAHID ABDELLAH HADAOUI;الشهيد عبد الله الحداوي;ROUTE BEN SLIMANE PK 20 SIDI HAJJAJ CASA;طريق بن سليمان كم 20 سيدي حجاج;0522331502;Mediouna;Grand Casablanca;Primaire
+ETAB_00431;SIDI MESSOUD;سيدي مسعود;DOUAR OUELED SIDI MESSOUD ROUTE BEN SLIMANE CASA;دواراولاد سيدي مسعود طريق بن سليمان الدار البيضاء;0522331685;Mediouna;Grand Casablanca;Primaire
+ETAB_00432;DAR EL BAROUD;دارالبارود;douar erramlia sidi hajjaj ouad hassar;دوار الرملية سيدي حجاج وادي حصار;0678977650;Mediouna;Grand Casablanca;Primaire
+ETAB_00433;OULED SIDI ABDENNEBI;اولاد سيدي عبد النبي;DOUAR OULED ABDENNEBI COMMUNE CHELLALATE;دوار اولاد عبد النبي جماعة الشلالات;0673272674;Mohammadia;Grand Casablanca;Primaire
+ETAB_00434;ECHELLAL;الشلال;CASCADE COMMUNE CHELLALATE mohammedia;الشلال جماعة الشلالات المحمدية;0522329290;Mohammadia;Grand Casablanca;Primaire
+ETAB_00435;ss OUARKOU;مجموعة مدارس واركو;DOUAR OURKOU COMMUNE CHELLALETE mohammedia;دوار واركو جماعة الشلالات المحمدية;- - -;Mohammadia;Grand Casablanca;Primaire
+ETAB_00436;BIR LAHLOU;بئر لحلو;DOUAR BRAHMA1 Commune ECHchELLALAT;دوار البراهمة 1 جماعة الشلالات;0522329368;Mohammadia;Grand Casablanca;Primaire
+ETAB_00437;OULED MAAZA;اولاد معزة;DOUAR OULED MAAZA Commune CHELLALATE;دوار اولاد معزة جماعة الشلالات;0522329377;Mohammadia;Grand Casablanca;Primaire
+ETAB_00438;IBN DOURAID;ابن دريد;RUE 54 SIDI OTHMANE;الزنقة 54 سيدي عثمان;0673272166;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00439;EL KHANSAA;الخنساء;BLOC 54 SIDI OTHMANE;بلوك 54 سيدي عثمان;022-56-11-08;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00440;EL MASJID;المسجد;BLOC 22 SIDI OTHMANE;بلوك 22 سيدي عثمان;0522-37-10-54;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00441;ABOU AL HASSAN EL MARINI;أبو الحسن المريني;HAY MOHAMED BEN LARBI EL ALAOUI MABROUKA;حي محمد بلعربي العلوي مبروكة;022-37-27-13;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00442;LALLA EL YAKOUT;للاالياقوت;HAY MOHAMED BEN LARBI EL ALAOUI MABROUKA;حي محمد بلعربي العلوي مبروكة;0522-37-06-05;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00443;LAGOUIRA;الكويرة;105 RUE 30 MABROUKA;105 زنقة 30 مبروكة;0522-37-27-15;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00444;IBN TAYMIA;ابن تيمية;Rue Abderrahmane AZHARI EX RUE 27 HAY MABROUKA;زنقة عبدالرحمن الأزهري (زنقة 27 سابقا ) حي مبروكة;0673272068;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00445;LALLA NEZHA;للا نزهة;RUE43 BLOC II HAY ESSALAMA I;زنقة 43 بلوك 2 حي السلامة 1;0661538750;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00446;EL AKKAD;العقاد;BLOC 1 HAY ESSALAMA III;بلوك 1 حي السلامة 3;0673271863;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00447;ERGUIBI;الركيبي;RUE EL MAATI BEN ZIAD HAY ESSALAMA I;زنقة المعطي بن زياد حي السلامة 1;0522-57-61-23;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00448;MOHAMED BEN EL ALARBI EL ALAOUI;محمد بلعربي العلوي;RUE EL MAATI BEN ZIAD HAY ESSALAMA I;زنقة المعطي بن زياد حي السلامة1;0672869774;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00449;MOULAY HICHAM;مولاي هشام;HAY LALLA MERYEM SIDI OTHMANE;حي للا مريم سيدي عثمان;0672869910;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00450;LALLA MERYEM;للا مريم;BLOC 73 RUE 65 HAY LALLA MERYEM SIDI OTHMANE;بلوك 73 زقة 65 حي للا مريم سيدي عثمان;0522-57-61-42;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00451;LALLA HASNAA;للا حسناء;HAY LALLA MERYEM SIDI OTHMANE;حي للا مريم سيدي عثمان;0678881062;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00452;LALLA ASMAA;للا أسماء;HAY LALLA MERYEM SIDI OTHMANE;حي للا مريم سيدي عثمان;0673272283;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00453;MGALA;أمغالة;CASERNE DES FORCES AUXILIAIRES MOULAY RACHID 2;ثكنة القوات المساعدة مولاي رشيد 2;0672869763;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00454;IBN EL AMID;ابن العميد;SALMIA 2;السالمية 2;0522377026;Ben Msik;Grand Casablanca;Primaire
+ETAB_00455;SOUKAINA BENT EL HOUSSINE;سكينة بنت الحسين;HAY LALLA MERYEM SIDI OTHMANE;حي للا مريم سيدي عثمان;06722589371;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00456;MOHAMMED EL FASSI;محمد الفاسي;SALMIA II RUE 20;السالمية 2 الزنقة 20;0522291577;Ben Msik;Grand Casablanca;Primaire
+ETAB_00457;BILAL;بلال;ecole bilal HAY MOULAY RACHID2;2مدرسة بلال حي مولاي رشيد;0673271846;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00458;LALLA MALIKA;للا مليكة;BOURNAZEL HAY MOULAY RACHID;بورنازيل حي مولاي رشيد;022-70-54-03;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00459;ABDERRAHMANE ENNASSER;عبد الرحمان الناصر;GROUPE 3 RUE 1 HAY ESSADRI;مجموعة 3 زنقة 1 حي السدري;0661904691;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00460;EL MASSIRA EL KHADRA;المسيرة الخضراء;AVENUE EL AKID EL ALLAM HAY MOULAY RACHID;شارع العقيد العلام حي مولاي رشيد;022-70-96-19;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00461;EL KODS;القدس;BD KHALIFA BEN SMAIL HAY EL FALAH;شارع خليفة بن اسماعيل حي الفلاح;022-70-96-30;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00462;ABDERRAHMANE LEMKHANET;عبد الرحمان لمخنث;HAY SADRI GROUPE 2 HAY MOULAY RACHID;حي السدري مجموعة 2 حي مولاي رشيد;0661923568;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00463;TARIK BEN ZIYAD;طارق بن زياد;HAY MOULAY RACHID GROUPE 2;حي مولاي رشيد مجموعة 2;0522-70-96-39;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00464;OKBA BNOU NAFII;عقبة بن نافع;RUE G GROUPE 3 HAY MOULAY RACHID;مجموعة 3 زنقة ج حي مولاي رشيد;0522-70-97-16;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00465;ABDERRAHMEN EDDAKHIL;عبد الرحمان الداخل;HAY ERRAHMA MOULAYY RACHID;حي الرحمة مولاي رشيد;022-70-97-22;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00466;ABDELKARIM EL KHATTABI;عبد الكريم الخطابي;BD JOUDAR HAY MOULAY RACHID GRPOUPE 5;شارع جودار حي مولاي رشيد مجموعة 5;0522-70-97-24;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00467;ISLI;إسلي;EL MASSIRA 3 HAY MOULAY RACHID;المسيرة 3 حي مولاي رشيد;0522-70-97-36;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00468;IMAM MALIK;الإمام مالك;HAY MOULAY RACHID GROUPE 3;حي مولاي رشيد مجموعة 3;0673272221;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00469;IBNO EL HAYTEM;إبن الهيثم;RUE M GROUPE 2 HAY MOULAY RACHID;شارع M محموعة 2 حي مولاي رشيد;022-70-97-60;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00470;GENERAL KETTANI;الجنرال الكتاني;HAY MOULAY RACHID GROUPE 1;حي مولاي رشيد مجموعة 1;0522-70-97-66;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00471;ABDERRAHMEN BEN ZIDANE;عبد الرحمان بن زيدان;AVMED BOUZIANE HAY MOULAY RACHID;شارع محمد بوزيان حي مولاي رشيد;0668478934;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00472;MOHAMMED EL KORRI;محمد القري;HAY ESSADRI MOULAY RACHID;حي السدري مولاي رشيد;022-70-97-75;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00473;RABIA EL ADAOUIA;رابعة العدوية;RUE 44 HAY EL MASSIRA 2 MOULAY RACHID;الزنقة 44 حي المسيرة 2 مولاي رشيد;022-70-97-97;Moulay R'chid_Sidi Otmane;Grand Casablanca;Primaire
+ETAB_00474;LALLA AMINA;للا أمينة;AVSAKIA EL HAMRA JAMILA 4;شارع الساقية الحمراء جميلة 4 قر ية الجماعة;0522373123;Ben Msik;Grand Casablanca;Primaire
+ETAB_00475;FATIMA EL BOURKADI;فاطمة البورقادي;JAMILA 5 RUE 74 CITE DJEMAA;جمبلة 5 الزقنة 74 جميلة 5;0522291845;Ben Msik;Grand Casablanca;Primaire
+ETAB_00476;IBN KHAFAJA;ابن خفاجة;JAMILA VI RUE 74 CITE DJEMAA;جميلة 5 زنقة 74 قرية الجماعة;0522372194;Ben Msik;Grand Casablanca;Primaire
+ETAB_00477;ANOUAL;أنوال;JAMILA 5 RUE 139 CITE DJEMAA;جميلة 5 زنقة 139 قرية الجماعة;0522291151;Ben Msik;Grand Casablanca;Primaire
+ETAB_00478;TINMIL;تنمل;JAMILA 5 RUE 139 CITE DJEMAA;جميلة 5 زنقة 139 قرية الجماعة;0522291162;Ben Msik;Grand Casablanca;Primaire
+ETAB_00479;AHMED EL HIBA;أحمد الهيبة;AVSAKIA EL HAMRA;شارع الساقية الحمراء;0522371466;Ben Msik;Grand Casablanca;Primaire
+ETAB_00480;11 JANVIER 1061;61/10 11 يناير;HAY KHALID rue 10 ESBATA;حي خالد الزنقة 10اسباتة;0673253403;Ben Msik;Grand Casablanca;Primaire
+ETAB_00481;DRISS LAHRIZI;إدريس الحريزي;133 boulevard ECHAHID ELHRIZI;رقم 133 شارع الشهيد بوشعيب مقداد الحريزي;0522291568;Ben Msik;Grand Casablanca;Primaire
+ETAB_00482;ALI BEN ABI TALIB;علي بن أبي طالب;bv sakia elhamra;شارع الساقية الحمراء;0673253426;Ben Msik;Grand Casablanca;Primaire
+ETAB_00483;ACHAHID AHMED AL HANSALI;الشهيد أحمد الحنصالي;hay alwahda 2 route 1016;حي الوحدة 2الطريق 1016;;Mediouna;Grand Casablanca;Primaire
+ETAB_00484;EL BOUHTORI;البحتري;hay annasr 2;حي النصر 2;0522291572;Ben Msik;Grand Casablanca;Primaire
+ETAB_00485;AHMED EL MANSOUR EDDAHBI;أحمد المنصور الذهبي;HAY KHALID RUE 11 CITE DJEMAA;حي خالد الزنقة 11 قرية الجماعة;0673253318;Ben Msik;Grand Casablanca;Primaire
+ETAB_00486;HASSAN PREMIER;الحسن الأول;LOTISSEMENT EL HASSANIA BLOC 16;حي الحسنية ابن امسيك;0522372676;Ben Msik;Grand Casablanca;Primaire
+ETAB_00487;TARFAYA;طرفاية;LOTISSEMENT ELHASSANIA 3;الحسنية;0522373859;Ben Msik;Grand Casablanca;Primaire
+ETAB_00488;YOUSSEF BEN TACHFINE;يوسف بن تاشفين;AVOUED ZEM HAY MOHAMED BELHASSANE ELOUAZANI;حي محمد بلحسن الوزاني شارع وادي زم;0673253490;Ben Msik;Grand Casablanca;Primaire
+ETAB_00489;IKHOUANE ESSAFA;إخوان الصفا;AVENUE 6 NOVEMBRE EL AHD EL JADID CITE DJEMAA;شارع 6 نونبر العهد الجديد قرية الجماعة;0522371591;Ben Msik;Grand Casablanca;Primaire
+ETAB_00490;ERRAFII;الرافعي;RUE ECHAHID WALIDI ESSAGHIR HAY JAWADI;زنقة الشهيد الوليدي الصغير حي جوادي;0522370415;Ben Msik;Grand Casablanca;Primaire
+ETAB_00491;LALLA AICHA;الأميرة للا عائشة;HAY IFRIQUIA RUE 69;حي افريقيا زنقة 69;0522370799;Ben Msik;Grand Casablanca;Primaire
+ETAB_00492;FATIMA EZZAHRA;الأميرة فاطمة الزهراء;BD ELJOULANE;شارع الجولان ابن امسيك;0522372475;Ben Msik;Grand Casablanca;Primaire
+ETAB_00493;IBN SINA;ابن سينا;HAY AL MANSSOUR RUE 1 IBN M4SIK;حي المنصور زنقة 1 ابن امسيك;0673253462;Ben Msik;Grand Casablanca;Primaire
+ETAB_00494;IBN ZAYDOUNE;ابن زيدون;JAMILA I RUE 6 CITE DJEMAA;جميلة 1 زنقة 6 قرية الجماعة;0522291117;Ben Msik;Grand Casablanca;Primaire
+ETAB_00495;HOUMMANE EL FATOUAKI;حمان الفطواكي;BV MOHAMED 6 Cité DJAMAA;شارع محمد السادس قرية الجماعة;0522291131;Ben Msik;Grand Casablanca;Primaire
+ETAB_00496;HALIMA ES SAADIA;حليمة السعدية;CITE DJEMAA ben m sik;قرية الجماعة ابن امسيك;0673253404;Ben Msik;Grand Casablanca;Primaire
+ETAB_00497;MOULAY EL HASSAN;مولاي الحسن;HAY ARTISANA N10;حي ارتزانا رقم 10;0522371896;Ben Msik;Grand Casablanca;Primaire
+ETAB_00498;ABOU EL KASSIM ECHABBI;أبو القاسم الشابي;CITE DJEMAA ibn m sik;قرية الجماعة ابن امسيك;0673253371;Ben Msik;Grand Casablanca;Primaire
+ETAB_00499;JAMAL EDDINE EL AFGHANI;جمال الدين الأفغاني;darb FRAIHA ben msik;درب افريحة ابن امسيك;0673253467;Ben Msik;Grand Casablanca;Primaire
+ETAB_00500;BADR;بدر;HAY ARTISANA CITE DJEMAA;حي ارتزانا قرية الجماعة;0522291137;Ben Msik;Grand Casablanca;Primaire
