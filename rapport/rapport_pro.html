@@ -372,38 +372,49 @@
   Enfin, nous remercions nos familles et nos collègues de promotion pour leur soutien constant, leur esprit d'entraide et les échanges constructifs qui ont contribué à l'aboutissement de ce travail.
 </p>
 
-<!-- ==================== RESUME & ABSTRACT ==================== -->
+<!-- ==================== RESUME (PAGE DEDIEE) ==================== -->
 <div class="page-break"></div>
-<h1>Résumé &amp; Abstract</h1>
+<h1>Résumé</h1>
 
 <div class="abstract-box">
-  <div class="abstract-title">Résumé</div>
   <p>
     La planification des infrastructures scolaires publiques au Maroc exige une vision consolidée et actualisée de l'offre éducative sur l'ensemble du territoire national. Ce projet met en œuvre une architecture décisionnelle Big Data de bout en bout basée sur <strong>Apache Spark 3.5.5</strong>, exploitant les données ouvertes officielles du Ministère de l'Éducation Nationale, du Préscolaire et des Sports (MENPS) issues du portail <code>data.gov.ma</code>.
   </p>
   <p>
-    Après une phase d'harmonisation de <strong>10 331 établissements</strong> répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont ingérées en temps réel simulé via <strong>Spark Structured Streaming</strong> (avec schéma strict <code>StructType</code> et <em>checkpointing</em>) vers un stockage colonnaire <strong>Parquet</strong>. La couche analytique <strong>Spark SQL</strong> permet d'évaluer le ratio d'accès au secondaire et d'établir un classement régional par fonction de fenêtre (<code>RANK() OVER</code>), tout en vérifiant les optimisations de l'engine <strong>Catalyst</strong> (<em>Column Pruning</em> et <em>Predicate Pushdown</em>). Enfin, deux modèles <strong>Spark MLlib</strong> sont entraînés : un classifieur <code>RandomForestClassifier</code> atteignant <strong>78,20 %</strong> d'exactitude pour prédire le cycle d'enseignement, et un algorithme <code>KMeans</code> (k=3, Score Silhouette de <strong>0,5121</strong>) segmentant les provinces en trois profils décisionnels. L'ensemble est restitué dans une application interactive <strong>Streamlit</strong> ainsi qu'un script prêt pour <strong>Databricks</strong>.
+    Après une phase d'harmonisation de <strong>10 331 établissements</strong> répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont ingérées en temps réel simulé via <strong>Spark Structured Streaming</strong> (avec schéma strict <code>StructType</code> et <em>checkpointing</em>) vers un stockage colonnaire <strong>Parquet</strong>. La couche analytique <strong>Spark SQL</strong> permet d'évaluer le ratio d'accès au secondaire et d'établir un classement régional par fonction de fenêtre (<code>RANK() OVER</code>), tout en vérifiant les optimisations de l'engine <strong>Catalyst</strong> (<em>Column Pruning</em> et <em>Predicate Pushdown</em>).
+  </p>
+  <p>
+    Enfin, deux modèles <strong>Spark MLlib</strong> sont entraînés : un classifieur <code>RandomForestClassifier</code> atteignant <strong>78,20 %</strong> d'exactitude pour prédire le cycle d'enseignement, et un algorithme <code>KMeans</code> (k=3, Score Silhouette de <strong>0,5121</strong>) segmentant les provinces en trois profils décisionnels. L'ensemble est restitué dans une application interactive <strong>Streamlit</strong> ainsi qu'un script prêt pour <strong>Databricks</strong>.
   </p>
   <div class="keywords"><strong>Mots-clés :</strong> Big Data, Apache Spark, Structured Streaming, Spark SQL, Catalyst, MLlib, Parquet, Aide à la décision, MENPS Maroc.</div>
 </div>
 
+<!-- ==================== ABSTRACT (PAGE DEDIEE) ==================== -->
+<div class="page-break"></div>
+<h1>Abstract</h1>
+
 <div class="abstract-box">
-  <div class="abstract-title">Abstract</div>
   <p>
     Planning public school infrastructure in Morocco requires a unified, data-driven view of educational coverage across all regions and provinces. This project implements an end-to-end Big Data decision-support pipeline powered by <strong>Apache Spark 3.5.5</strong>, leveraging official open datasets published by the Ministry of National Education (MENPS) on <code>data.gov.ma</code>.
   </p>
   <p>
-    Following schema harmonization of <strong>10,331 public schools</strong> spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time using <strong>Spark Structured Streaming</strong> (enforcing an explicit <code>StructType</code> schema and fault-tolerant checkpointing) into columnar <strong>Parquet</strong> storage. <strong>Spark SQL</strong> analytics compute secondary-school access ratios and regional rankings via window functions (<code>RANK() OVER</code>), while <strong>Catalyst</strong> physical execution plans validate <em>Column Pruning</em> and <em>Predicate Pushdown</em>. In the machine learning layer, <strong>Spark MLlib</strong> trains a <code>RandomForestClassifier</code> (<strong>78.20%</strong> accuracy) to predict the school cycle and a <code>KMeans</code> clustering model (k=3, Silhouette score <strong>0.5121</strong>) to group provinces into three actionable profiles. Results are exposed through an interactive <strong>Streamlit</strong> dashboard alongside a <strong>Databricks</strong>-ready notebook.
+    Following schema harmonization of <strong>10,331 public schools</strong> spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time using <strong>Spark Structured Streaming</strong> (enforcing an explicit <code>StructType</code> schema and fault-tolerant checkpointing) into columnar <strong>Parquet</strong> storage. <strong>Spark SQL</strong> analytics compute secondary-school access ratios and regional rankings via window functions (<code>RANK() OVER</code>), while <strong>Catalyst</strong> physical execution plans validate <em>Column Pruning</em> and <em>Predicate Pushdown</em>.
+  </p>
+  <p>
+    In the machine learning layer, <strong>Spark MLlib</strong> trains a <code>RandomForestClassifier</code> (<strong>78.20%</strong> accuracy) to predict the school cycle and a <code>KMeans</code> clustering model (k=3, Silhouette score <strong>0.5121</strong>) to group provinces into three actionable profiles. Results are exposed through an interactive <strong>Streamlit</strong> dashboard alongside a <strong>Databricks</strong>-ready notebook.
   </p>
   <div class="keywords"><strong>Keywords:</strong> Big Data, Apache Spark, Structured Streaming, Spark SQL, Catalyst Optimizer, MLlib, Parquet, Decision Support.</div>
 </div>
 
-<!-- ==================== SOMMAIRE & LISTES ==================== -->
+<!-- ==================== TABLE DES MATIERES (PAGE DEDIEE) ==================== -->
 <div class="page-break"></div>
 <h1>Table des matières</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Remerciements</strong></span><span>—</span></div>
-  <div class="toc-item"><span><strong>Résumé &amp; Abstract</strong></span><span>—</span></div>
+  <div class="toc-item"><span><strong>Remerciements</strong></span><span>Page préliminaire</span></div>
+  <div class="toc-item"><span><strong>Résumé</strong></span><span>Page préliminaire</span></div>
+  <div class="toc-item"><span><strong>Abstract</strong></span><span>Page préliminaire</span></div>
+  <div class="toc-item"><span><strong>Liste des figures</strong></span><span>Page préliminaire</span></div>
+  <div class="toc-item"><span><strong>Liste des tableaux</strong></span><span>Page préliminaire</span></div>
   <div class="toc-item"><span><strong>Introduction générale</strong></span><span>Contexte &amp; Problématique</span></div>
   <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>Fusion &amp; Nettoyage</span></div>
   <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>Parquet &amp; Checkpointing</span></div>
@@ -414,7 +425,9 @@
   <div class="toc-item"><span><strong>Webographie</strong></span><span>Sources officielles</span></div>
 </div>
 
-<h2>Liste des figures</h2>
+<!-- ==================== LISTE DES FIGURES (PAGE DEDIEE) ==================== -->
+<div class="page-break"></div>
+<h1>Liste des figures</h1>
 <div class="toc-box">
   <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>Chapitre 2</span></div>
   <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>Chapitre 2</span></div>
@@ -426,7 +439,9 @@
   <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>Chapitre 5</span></div>
 </div>
 
-<h2>Liste des tableaux</h2>
+<!-- ==================== LISTE DES TABLEAUX (PAGE DEDIEE) ==================== -->
+<div class="page-break"></div>
+<h1>Liste des tableaux</h1>
 <div class="toc-box">
   <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>Chapitre 1</span></div>
   <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>Chapitre 3</span></div>
@@ -459,6 +474,7 @@
 </div>
 
 <!-- ==================== CHAPITRE 1 ==================== -->
+<div class="page-break"></div>
 <h1>Chapitre 1 — Données Officielles &amp; Préparation ETL</h1>
 <p>
   Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail <code>data.gov.ma</code>. Elles se présentent sous forme de trois classeurs Excel (<code>.xls</code>) distincts dont les caractéristiques sont synthétisées ci-dessous.
@@ -714,6 +730,7 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
   <li><strong>Industrialisation temps réel :</strong> connecter <code>spark.readStream</code> à un broker <strong>Apache Kafka</strong> et stocker les tables analytiques sous <strong>Delta Lake</strong>.</li>
 </ul>
 
+<div class="page-break"></div>
 <h1>Webographie</h1>
 <ul>
   <li><strong>Portail National des Données Ouvertes (data.gov.ma) :</strong> <em>Listes des établissements scolaires publics — MENPS</em> — <a href="https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics">https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics</a></li>
