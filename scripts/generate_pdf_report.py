@@ -1,4 +1,4 @@
-"""Genere les figures haute resolution (300 DPI) et le rapport PDF professionnel EMSI."""
+"""Genere les figures haute resolution (300 DPI) et le rapport PDF academique EMSI complet."""
 
 from __future__ import annotations
 
@@ -17,9 +17,12 @@ HTML_PATH = PROJECT_ROOT / "rapport" / "rapport_pro.html"
 PDF_PATH = PROJECT_ROOT / "rapport" / "Rapport_Projet_BigData_EMSI.pdf"
 CHROME_BIN = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 
+LOGO_EMSI = PROJECT_ROOT / "rapport" / "logo-emsi.webp"
+LOGO_HONORIS = PROJECT_ROOT / "rapport" / "Honoris_United_Universities'_Logo.jpg"
+
 
 def generate_charts() -> None:
-    """Genere les 4 figures analytiques et MLlib a partir des sorties Spark."""
+    """Genere les figures analytiques et MLlib a partir des sorties Spark."""
     CAPTURES_DIR.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.family": "sans-serif", "font.size": 10})
 
@@ -30,10 +33,10 @@ def generate_charts() -> None:
     clusters_df = pd.DataFrame(clusters_payload["provinces"])
 
     # Figure 1 : Repartition globale par Cycle & Cycle x Milieu
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4.3), dpi=300)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4.2), dpi=300)
     cycle_agg = rep_df.groupby("CYCLE")["nb_etablissements"].sum().reindex(["Primaire", "Collegial", "Qualifiant"])
     colors_cycle = ["#007A3D", "#1E88E5", "#F59E0B"]
-    wedges, texts, autotexts = ax1.pie(
+    _, _, autotexts = ax1.pie(
         cycle_agg.values,
         labels=cycle_agg.index,
         autopct=lambda p: f"{p:.1f}%\n({int(round(p * cycle_agg.sum() / 100)):,})".replace(",", " "),
@@ -69,7 +72,7 @@ def generate_charts() -> None:
     plt.close(fig)
 
     # Figure 2 : Regions x Cycle & Top 12 provinces deficitaires
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5.2), dpi=300)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5.1), dpi=300)
     reg_piv = rep_df.pivot_table(index="REGION", columns="CYCLE", values="nb_etablissements", aggfunc="sum").fillna(0)
     reg_piv["total"] = reg_piv.sum(axis=1)
     reg_piv = reg_piv.sort_values("total", ascending=True)
@@ -100,7 +103,7 @@ def generate_charts() -> None:
     plt.close(fig)
 
     # Figure 3 : Clustering KMeans (k=3)
-    fig, ax = plt.subplots(figsize=(10, 4.6), dpi=300)
+    fig, ax = plt.subplots(figsize=(10, 4.4), dpi=300)
     palette = {
         "Forte densite primaire & deficit secondaire": "#DC2626",
         "Provinces intermediaires equilibrees": "#1E88E5",
@@ -117,7 +120,6 @@ def generate_charts() -> None:
             linewidth=0.8,
             label=f"{prof} ({len(grp)} prov.)",
         )
-    # Annoter quelques provinces remarquables
     highlights = ["Chichaoua", "Al Haouz", "Ain Chok", "Skhirate Temara", "Casablanca Anfa", "Agadir Ida Outanane"]
     for _, row in clusters_df[clusters_df["PROVINCE"].isin(highlights)].iterrows():
         ax.annotate(
@@ -144,7 +146,7 @@ def generate_charts() -> None:
     # Figure 4 : Matrice de confusion RandomForestClassifier
     cm = np.array(clf_metrics["confusion_matrix"])
     labels = clf_metrics["labels"]
-    fig, ax = plt.subplots(figsize=(6.2, 4.4), dpi=300)
+    fig, ax = plt.subplots(figsize=(6.0, 4.2), dpi=300)
     im = ax.imshow(cm, cmap="Greens")
     ax.set_xticks(np.arange(len(labels)))
     ax.set_yticks(np.arange(len(labels)))
@@ -177,7 +179,10 @@ def generate_charts() -> None:
 
 
 def build_html_report() -> None:
-    """Construit le rapport HTML structure avec page de garde EMSI et captures reelles."""
+    """Construit un rapport academique complet (page de garde, remerciements, abstract, chapitres)."""
+    emsi_logo_uri = LOGO_EMSI.resolve().as_uri()
+    honoris_logo_uri = LOGO_HONORIS.resolve().as_uri()
+
     fig1_uri = (CAPTURES_DIR / "fig1_cycle_milieu.png").resolve().as_uri()
     fig2_uri = (CAPTURES_DIR / "fig2_regions_deficit.png").resolve().as_uri()
     fig4_uri = (CAPTURES_DIR / "fig4_confusion_matrix.png").resolve().as_uri()
@@ -194,13 +199,13 @@ def build_html_report() -> None:
 <style>
   @page {{
     size: A4;
-    margin: 22mm 18mm 22mm 18mm;
+    margin: 23mm 18mm 22mm 18mm;
     @top-left {{
       content: "EMSI — Filière Intelligence Artificielle & Data";
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 8pt;
       color: #6B7280;
-      border-bottom: 0.5pt solid #E5E7EB;
+      border-bottom: 0.5pt solid #D1D5DB;
       padding-bottom: 3pt;
     }}
     @top-right {{
@@ -209,11 +214,11 @@ def build_html_report() -> None:
       font-size: 8pt;
       color: #007A3D;
       font-weight: 600;
-      border-bottom: 0.5pt solid #E5E7EB;
+      border-bottom: 0.5pt solid #D1D5DB;
       padding-bottom: 3pt;
     }}
     @bottom-left {{
-      content: "Mokadami Zouhair & Mhamdi Alaoui Hamza — 2026/2027";
+      content: "Mokadami Zouhair & Mhamdi Alaoui Hamza — Année 2026/2027";
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 8pt;
       color: #6B7280;
@@ -227,7 +232,7 @@ def build_html_report() -> None:
     }}
   }}
   @page :first {{
-    margin: 16mm 18mm 16mm 18mm;
+    margin: 15mm 18mm 15mm 18mm;
     @top-left {{ content: none; }}
     @top-right {{ content: none; }}
     @bottom-left {{ content: none; }}
@@ -237,115 +242,79 @@ def build_html_report() -> None:
     box-sizing: border-box;
   }}
   body {{
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Georgia", "Times New Roman", serif;
     color: #1F2937;
-    line-height: 1.55;
-    font-size: 10.2pt;
+    line-height: 1.6;
+    font-size: 10.5pt;
     margin: 0;
     padding: 0;
   }}
+  h1, h2, h3, .sans, .toc-box, table, .kpi-grid, .figure-caption {{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }}
 
-  /* PAGE DE GARDE : HONORIS A GAUCHE, EMSI A DROITE */
+  /* PAGE DE GARDE */
   .cover-page {{
     page-break-after: always;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 258mm;
+    min-height: 262mm;
     text-align: center;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   }}
   .cover-header {{
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-    width: 100%;
-    margin-bottom: 16mm;
-  }}
-  .honoris-box {{
-    text-align: left;
-    width: 42%;
-    padding-top: 4px;
-  }}
-  .honoris-title {{
-    font-size: 17pt;
-    letter-spacing: 4px;
-    color: #1F2937;
-    font-weight: 400;
-  }}
-  .honoris-sub {{
-    font-size: 7.5pt;
-    letter-spacing: 2.5px;
-    color: #4B5563;
-    border-top: 1px solid #9CA3AF;
-    padding-top: 3px;
-    margin-top: 3px;
-    display: inline-block;
-  }}
-  .emsi-box {{
-    text-align: right;
-    width: 52%;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-  }}
-  .emsi-top {{
-    display: flex;
     align-items: center;
-    gap: 8px;
-    justify-content: flex-end;
+    width: 100%;
+    padding-bottom: 8mm;
+    border-bottom: 1.5pt solid #007A3D;
   }}
-  .emsi-text-title {{
-    color: #007A3D;
-    font-weight: 800;
-    font-size: 9.5pt;
-    line-height: 1.15;
-    letter-spacing: 0.2px;
+  .logo-left {{
     text-align: left;
   }}
-  .emsi-text-sub {{
-    color: #374151;
-    font-size: 6.5pt;
-    margin-top: 2px;
-    text-align: left;
+  .logo-left img {{
+    height: 70px;
+    width: auto;
+    object-fit: contain;
   }}
-  .emsi-badge {{
-    background-color: #007A3D;
-    color: #FFFFFF;
-    font-weight: 700;
-    font-size: 9pt;
-    padding: 5px 12px;
-    margin-top: 6px;
-    display: inline-block;
-    border-radius: 2px;
+  .logo-right {{
+    text-align: right;
+  }}
+  .logo-right img {{
+    height: 62px;
+    width: auto;
+    object-fit: contain;
   }}
 
   .cover-center {{
     margin: auto 0;
-    padding: 8mm 0;
+    padding: 6mm 0;
   }}
   .school-name {{
     font-size: 14.5pt;
     font-weight: 700;
     color: #111827;
-    margin-bottom: 6px;
+    margin-bottom: 5px;
   }}
   .filiere {{
     font-size: 11pt;
     color: #374151;
-    margin-bottom: 20mm;
+    margin-bottom: 18mm;
   }}
   .report-label {{
-    font-size: 20pt;
+    font-size: 21pt;
     font-weight: 800;
     color: #007A3D;
-    letter-spacing: 1px;
+    letter-spacing: 1.2px;
     margin-bottom: 9mm;
   }}
   .project-title {{
     font-size: 18.5pt;
     font-weight: 800;
     color: #111827;
-    line-height: 1.3;
+    line-height: 1.35;
     margin-bottom: 6mm;
   }}
   .project-subtitle {{
@@ -362,16 +331,17 @@ def build_html_report() -> None:
   .authors-block {{
     font-size: 11.5pt;
     color: #111827;
-    line-height: 1.8;
+    line-height: 1.85;
   }}
   .cover-footer {{
     font-size: 10.5pt;
     font-weight: 700;
     color: #111827;
-    padding-bottom: 4mm;
+    padding-top: 6mm;
+    border-top: 1pt solid #E5E7EB;
   }}
 
-  /* CONTENU DU RAPPORT */
+  /* STRUCTURE ACADEMIQUE */
   .page-break {{
     page-break-before: always;
   }}
@@ -380,45 +350,76 @@ def build_html_report() -> None:
     font-size: 15pt;
     border-bottom: 2px solid #007A3D;
     padding-bottom: 4px;
-    margin-top: 14px;
-    margin-bottom: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
     page-break-after: avoid;
   }}
   h2 {{
     color: #111827;
     font-size: 12pt;
-    margin-top: 12px;
+    margin-top: 14px;
     margin-bottom: 6px;
     page-break-after: avoid;
   }}
   p {{
     text-align: justify;
     margin-top: 0;
-    margin-bottom: 8px;
+    margin-bottom: 9px;
   }}
   ul {{
     margin-top: 4px;
     margin-bottom: 10px;
-    padding-left: 20px;
+    padding-left: 22px;
   }}
   li {{
-    margin-bottom: 4px;
+    margin-bottom: 5px;
+    text-align: justify;
   }}
+  code {{
+    font-family: "Menlo", "Consolas", monospace;
+    font-size: 9pt;
+    background: #F3F4F6;
+    padding: 1px 4px;
+    border-radius: 3px;
+    color: #111827;
+  }}
+
+  .abstract-box {{
+    background: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    border-left: 4px solid #007A3D;
+    padding: 14px 16px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    page-break-inside: avoid;
+  }}
+  .abstract-title {{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    color: #007A3D;
+    font-size: 11pt;
+    margin-bottom: 6px;
+  }}
+  .keywords {{
+    font-size: 9.2pt;
+    color: #374151;
+    margin-top: 8px;
+  }}
+
   .toc-box {{
     background: #F9FAFB;
     border: 1px solid #E5E7EB;
     border-left: 4px solid #007A3D;
-    padding: 14px 18px;
+    padding: 12px 16px;
     border-radius: 4px;
-    margin-top: 10px;
     margin-bottom: 16px;
   }}
   .toc-item {{
     display: flex;
     justify-content: space-between;
-    padding: 6px 0;
+    padding: 5px 0;
     border-bottom: 1px dashed #D1D5DB;
-    font-size: 10.2pt;
+    font-size: 9.8pt;
   }}
   .toc-item:last-child {{
     border-bottom: none;
@@ -440,12 +441,12 @@ def build_html_report() -> None:
     text-align: center;
   }}
   .kpi-val {{
-    font-size: 14.5pt;
+    font-size: 14pt;
     font-weight: 800;
     color: #007A3D;
   }}
   .kpi-lbl {{
-    font-size: 8.5pt;
+    font-size: 8.3pt;
     color: #374151;
     margin-top: 2px;
   }}
@@ -454,7 +455,7 @@ def build_html_report() -> None:
     width: 100%;
     border-collapse: collapse;
     margin: 10px 0 14px 0;
-    font-size: 9pt;
+    font-size: 8.8pt;
     page-break-inside: avoid;
   }}
   th {{
@@ -481,7 +482,7 @@ def build_html_report() -> None:
     max-width: 100%;
     height: auto;
     border: 1px solid #D1D5DB;
-    border-radius: 5px;
+    border-radius: 4px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
   }}
   .figure-caption {{
@@ -496,7 +497,7 @@ def build_html_report() -> None:
     border-left: 4px solid #007A3D;
     padding: 10px 14px;
     margin: 10px 0;
-    font-size: 9.6pt;
+    font-size: 9.5pt;
     page-break-inside: avoid;
   }}
   pre {{
@@ -504,7 +505,7 @@ def build_html_report() -> None:
     color: #E5E7EB;
     padding: 10px 12px;
     border-radius: 4px;
-    font-size: 8pt;
+    font-size: 7.8pt;
     line-height: 1.4;
     overflow-x: auto;
     white-space: pre-wrap;
@@ -517,30 +518,13 @@ def build_html_report() -> None:
 <!-- ==================== PAGE DE GARDE ==================== -->
 <div class="cover-page">
   <div class="cover-header">
-    <!-- Logo HONORIS en haut a gauche -->
-    <div class="honoris-box">
-      <div class="honoris-title">HON<span style="color:#C8102E;">&#9737;</span>RIS</div>
-      <div class="honoris-sub">UNITED UNIVERSITIES</div>
+    <!-- Logo EMSI en haut a GAUCHE -->
+    <div class="logo-left">
+      <img src="{emsi_logo_uri}" alt="Logo EMSI">
     </div>
-
-    <!-- Logo EMSI en haut a droite -->
-    <div class="emsi-box">
-      <div class="emsi-top">
-        <svg width="36" height="36" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-          <rect x="2" y="18" width="6" height="18" fill="#007A3D"/>
-          <rect x="11" y="10" width="6" height="26" fill="#007A3D"/>
-          <rect x="20" y="14" width="6" height="22" fill="#007A3D"/>
-          <rect x="29" y="6" width="6" height="30" fill="#007A3D"/>
-          <circle cx="5" cy="13" r="3" fill="#007A3D"/>
-          <circle cx="14" cy="5" r="3" fill="#007A3D"/>
-          <circle cx="23" cy="9" r="3" fill="#007A3D"/>
-        </svg>
-        <div>
-          <div class="emsi-text-title">ECOLE MAROCAINE DES<br>SCIENCES DE L'INGENIEUR</div>
-          <div class="emsi-text-sub">Membre de <strong>HONORIS</strong> UNITED UNIVERSITIES</div>
-        </div>
-      </div>
-      <div class="emsi-badge">Ecole Reconnue par l'Etat</div>
+    <!-- Logo HONORIS en haut a DROITE -->
+    <div class="logo-right">
+      <img src="{honoris_logo_uri}" alt="Logo Honoris United Universities">
     </div>
   </div>
 
@@ -569,15 +553,96 @@ def build_html_report() -> None:
   <div class="cover-footer">Année universitaire : 2026–2027</div>
 </div>
 
-<!-- ==================== SOMMAIRE & PARTIE 1 ==================== -->
-<h1>Sommaire</h1>
-<div class="toc-box">
-  <div class="toc-item"><span><strong>1. Contexte, Données Officielles &amp; Problématique</strong></span><span>Chapitre 1</span></div>
-  <div class="toc-item"><span><strong>2. Architecture Technique &amp; Spark Structured Streaming</strong></span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>3. Analyses Décisionnelles Spark SQL &amp; Plans Catalyst</strong></span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>4. Modélisation Spark MLlib (Classification &amp; K-Means)</strong></span><span>Chapitre 4</span></div>
-  <div class="toc-item"><span><strong>5. Application Interactive, Déploiement &amp; Perspectives</strong></span><span>Chapitre 5</span></div>
+<!-- ==================== REMERCIEMENTS ==================== -->
+<h1>Remerciements</h1>
+<p>
+  Nous tenons tout d'abord à exprimer notre profonde gratitude à notre professeur encadrant du module <strong>Processus décisionnel Big Data</strong> à l'<strong>École Marocaine des Sciences de l'Ingénieur (EMSI)</strong>, pour la qualité de son enseignement, ses conseils avisés tout au long des travaux pratiques et son accompagnement dans la maîtrise des architectures distribuées sous Apache Spark.
+</p>
+<p>
+  Nos remerciements s'adressent également à l'ensemble du corps professoral et administratif de la filière <strong>Intelligence Artificielle &amp; Data</strong>, qui nous fournit les bases théoriques et techniques indispensables pour mener à bien des projets d'ingénierie à forte valeur ajoutée.
+</p>
+<p>
+  Enfin, nous remercions nos familles et nos collègues de promotion pour leur soutien constant, leur esprit d'entraide et les échanges constructifs qui ont contribué à l'aboutissement de ce travail.
+</p>
+
+<!-- ==================== RESUME & ABSTRACT ==================== -->
+<div class="page-break"></div>
+<h1>Résumé &amp; Abstract</h1>
+
+<div class="abstract-box">
+  <div class="abstract-title">Résumé</div>
+  <p>
+    La planification des infrastructures scolaires publiques au Maroc exige une vision consolidée et actualisée de l'offre éducative sur l'ensemble du territoire national. Ce projet met en œuvre une architecture décisionnelle Big Data de bout en bout basée sur <strong>Apache Spark 3.5.5</strong>, exploitant les données ouvertes officielles du Ministère de l'Éducation Nationale, du Préscolaire et des Sports (MENPS) issues du portail <code>data.gov.ma</code>.
+  </p>
+  <p>
+    Après une phase d'harmonisation de <strong>10 331 établissements</strong> répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont ingérées en temps réel simulé via <strong>Spark Structured Streaming</strong> (avec schéma strict <code>StructType</code> et <em>checkpointing</em>) vers un stockage colonnaire <strong>Parquet</strong>. La couche analytique <strong>Spark SQL</strong> permet d'évaluer le ratio d'accès au secondaire et d'établir un classement régional par fonction de fenêtre (<code>RANK() OVER</code>), tout en vérifiant les optimisations de l'engine <strong>Catalyst</strong> (<em>Column Pruning</em> et <em>Predicate Pushdown</em>). Enfin, deux modèles <strong>Spark MLlib</strong> sont entraînés : un classifieur <code>RandomForestClassifier</code> atteignant <strong>78,20 %</strong> d'exactitude pour prédire le cycle d'enseignement, et un algorithme <code>KMeans</code> (k=3, Score Silhouette de <strong>0,5121</strong>) segmentant les provinces en trois profils décisionnels. L'ensemble est restitué dans une application interactive <strong>Streamlit</strong> ainsi qu'un script prêt pour <strong>Databricks</strong>.
+  </p>
+  <div class="keywords"><strong>Mots-clés :</strong> Big Data, Apache Spark, Structured Streaming, Spark SQL, Catalyst, MLlib, Parquet, Aide à la décision, MENPS Maroc.</div>
 </div>
+
+<div class="abstract-box">
+  <div class="abstract-title">Abstract</div>
+  <p>
+    Planning public school infrastructure in Morocco requires a unified, data-driven view of educational coverage across all regions and provinces. This project implements an end-to-end Big Data decision-support pipeline powered by <strong>Apache Spark 3.5.5</strong>, leveraging official open datasets published by the Ministry of National Education (MENPS) on <code>data.gov.ma</code>.
+  </p>
+  <p>
+    Following schema harmonization of <strong>10,331 public schools</strong> spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time using <strong>Spark Structured Streaming</strong> (enforcing an explicit <code>StructType</code> schema and fault-tolerant checkpointing) into columnar <strong>Parquet</strong> storage. <strong>Spark SQL</strong> analytics compute secondary-school access ratios and regional rankings via window functions (<code>RANK() OVER</code>), while <strong>Catalyst</strong> physical execution plans validate <em>Column Pruning</em> and <em>Predicate Pushdown</em>. In the machine learning layer, <strong>Spark MLlib</strong> trains a <code>RandomForestClassifier</code> (<strong>78.20%</strong> accuracy) to predict the school cycle and a <code>KMeans</code> clustering model (k=3, Silhouette score <strong>0.5121</strong>) to group provinces into three actionable profiles. Results are exposed through an interactive <strong>Streamlit</strong> dashboard alongside a <strong>Databricks</strong>-ready notebook.
+  </p>
+  <div class="keywords"><strong>Keywords:</strong> Big Data, Apache Spark, Structured Streaming, Spark SQL, Catalyst Optimizer, MLlib, Parquet, Decision Support.</div>
+</div>
+
+<!-- ==================== SOMMAIRE & LISTES ==================== -->
+<div class="page-break"></div>
+<h1>Table des matières</h1>
+<div class="toc-box">
+  <div class="toc-item"><span><strong>Remerciements</strong></span><span>—</span></div>
+  <div class="toc-item"><span><strong>Résumé &amp; Abstract</strong></span><span>—</span></div>
+  <div class="toc-item"><span><strong>Introduction générale</strong></span><span>Contexte &amp; Problématique</span></div>
+  <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>Fusion &amp; Nettoyage</span></div>
+  <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>Parquet &amp; Checkpointing</span></div>
+  <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>Ratio, RANK() &amp; Plans</span></div>
+  <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>RandomForest &amp; K-Means</span></div>
+  <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>Streamlit &amp; Databricks</span></div>
+  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>Limites &amp; Évolutions</span></div>
+  <div class="toc-item"><span><strong>Webographie</strong></span><span>Sources officielles</span></div>
+</div>
+
+<h2>Liste des figures</h2>
+<div class="toc-box">
+  <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>Chapitre 2</span></div>
+  <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>Chapitre 2</span></div>
+  <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>Chapitre 2</span></div>
+  <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>Chapitre 3</span></div>
+  <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>Chapitre 3</span></div>
+  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle RandomForestClassifier</span><span>Chapitre 4</span></div>
+  <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>Chapitre 4</span></div>
+  <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>Chapitre 5</span></div>
+</div>
+
+<h2>Liste des tableaux</h2>
+<div class="toc-box">
+  <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>Chapitre 1</span></div>
+  <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>Chapitre 3</span></div>
+  <div class="toc-item"><span><strong>Tableau 3 :</strong> Profils décisionnels des 82 provinces issus de K-Means (k=3)</span><span>Chapitre 4</span></div>
+</div>
+
+<!-- ==================== INTRODUCTION GENERALE ==================== -->
+<div class="page-break"></div>
+<h1>Introduction générale</h1>
+<p>
+  À l'ère de la transformation numérique des administrations publiques, l'exploitation stratégique des données ouvertes (<em>Open Data</em>) constitue un levier majeur pour optimiser les politiques publiques. Dans le secteur de l'éducation nationale au Maroc, la répartition équitable des établissements scolaires — entre enseignement primaire, secondaire collégial et secondaire qualifiant, ainsi qu'entre zones urbaines et rurales — représente un enjeu socio-économique déterminant pour lutter contre le décrochage scolaire.
+</p>
+<p>
+  Bien que le Ministère de l'Éducation Nationale, du Préscolaire et des Sports (<strong>MENPS</strong>) publie les listes officielles des établissements publics sur le portail national <code>data.gov.ma</code>, ces données sont diffusées sous forme de fichiers Excel distincts par cycle d'enseignement, présentant des hétérogénéités de schéma et d'encodage. Leur exploitation à des fins décisionnelles nécessite une chaîne de traitement robuste, automatisée et scalable.
+</p>
+<p>
+  L'objectif de ce projet est de concevoir et d'implémenter un <strong>processus décisionnel Big Data complet</strong> sous <strong>Apache Spark</strong> répondant à trois problématiques principales :
+</p>
+<ul>
+  <li><strong>Ingérer et fiabiliser en continu</strong> des flux d'établissements scolaires sans retraitement redondant ni perte de données ;</li>
+  <li><strong>Mesurer les disparités territoriales</strong> d'accès au secondaire entre les 16 régions et 82 provinces via des requêtes analytiques optimisées ;</li>
+  <li><strong>Fournir des modèles prédictifs et de segmentation</strong> (Machine Learning distribué) permettant de catégoriser automatiquement les établissements et d'identifier les profils de provinces prioritaires.</li>
+</ul>
 
 <div class="kpi-grid">
   <div class="kpi-card"><div class="kpi-val">10 331</div><div class="kpi-lbl">Établissements publics</div></div>
@@ -586,95 +651,118 @@ def build_html_report() -> None:
   <div class="kpi-card"><div class="kpi-val">0,5121</div><div class="kpi-lbl">Silhouette K-Means (k=3)</div></div>
 </div>
 
-<h1>1. Contexte, Données Officielles &amp; Problématique</h1>
+<!-- ==================== CHAPITRE 1 ==================== -->
+<h1>Chapitre 1 — Données Officielles &amp; Préparation ETL</h1>
 <p>
-  Dans le cadre du module <strong>Processus décisionnel Big Data</strong> (5<sup>e</sup> année IA &amp; Data à l'EMSI), ce projet conçoit et déploie une chaîne décisionnelle complète sous <strong>Apache Spark 3.5.5</strong> appliquée au référentiel officiel des établissements scolaires publics du Maroc (<strong>MENPS</strong>), publié sur le portail national des données ouvertes <code>data.gov.ma</code>.
-</p>
-<h2>1.1 Sources brutes et harmonisation du schéma</h2>
-<ul>
-  <li><strong>Cycle Primaire</strong> (<code>etab-ensprimaire-public-men-2.xls</code>, feuille <code>EDATAETABPRIM</code>) : <strong>7 574</strong> établissements. Anomalie identifiée et corrigée : la colonne région était orthographiée <code>REGIN</code> au lieu de <code>REGION</code>.</li>
-  <li><strong>Secondaire Collégial</strong> (<code>etab-ensseccollegial-public.xls</code>, feuille <code>EDATAETABCOL</code>) : <strong>1 753</strong> établissements.</li>
-  <li><strong>Secondaire Qualifiant</strong> (<code>etab-enssecqualifiant-public-men.xls</code>, feuille <code>EDATAETABQUAL</code>) : <strong>1 004</strong> établissements.</li>
-</ul>
-<p>
-  Le module de préparation (<code>scripts/prepare_data.py</code>) fusionne les 3 classeurs via <code>pandas</code> et <code>xlrd</code>, corrige <code>REGIN &rarr; REGION</code>, applique une normalisation Unicode (NFC), harmonise les espaces autour des tirets géographiques (garantissant exactement <strong>16 régions</strong> et <strong>82 provinces</strong> distinctes), attribue un identifiant unique <code>ID_ETAB</code> et exporte <code>data/etablissements_maroc.csv</code> (UTF-8, séparateur <code>;</code>).
+  Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail <code>data.gov.ma</code>. Elles se présentent sous forme de trois classeurs Excel (<code>.xls</code>) distincts dont les caractéristiques sont synthétisées ci-dessous.
 </p>
 
-<!-- ==================== PARTIE 2 ==================== -->
-<div class="page-break"></div>
-<h1>2. Architecture Technique &amp; Spark Structured Streaming</h1>
+<table>
+  <thead>
+    <tr>
+      <th>Cycle d'enseignement</th>
+      <th>Fichier source (.xls)</th>
+      <th>Feuille Excel</th>
+      <th>Effectif</th>
+      <th>Anomalie détectée</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Primaire</strong></td><td><code>etab-ensprimaire-public-men-2.xls</code></td><td><code>EDATAETABPRIM</code></td><td>7 574</td><td>Colonne nommée <code>REGIN</code> au lieu de <code>REGION</code></td></tr>
+    <tr><td><strong>Collégial</strong></td><td><code>etab-ensseccollegial-public.xls</code></td><td><code>EDATAETABCOL</code></td><td>1 753</td><td>Espaces multiples dans les libellés</td></tr>
+    <tr><td><strong>Qualifiant</strong></td><td><code>etab-enssecqualifiant-public-men.xls</code></td><td><code>EDATAETABQUAL</code></td><td>1 004</td><td>Variations d'espacement autour des tirets</td></tr>
+  </tbody>
+</table>
+
+<h2>1.1 Pipeline de nettoyage et d'harmonisation</h2>
 <p>
-  La <code>SparkSession</code> est configurée avec <code>spark.sql.shuffle.partitions = 8</code> et <code>spark.driver.memory = 2g</code>. Tous les traitements distribués reposent exclusivement sur les fonctions natives <code>pyspark.sql.functions</code> (sans UDF Python ni <code>.collect()</code> sur de gros volumes).
+  Le script <code>scripts/prepare_data.py</code> (également intégré dans le notebook Jupyter) automatise la consolidation des trois sources via <code>pandas</code> et <code>xlrd</code> :
+</p>
+<ul>
+  <li><strong>Correction de schéma :</strong> renommage systématique de la colonne <code>REGIN</code> en <code>REGION</code> pour le fichier primaire.</li>
+  <li><strong>Normalisation textuelle :</strong> passage en forme Unicode <code>NFC</code>, suppression des sauts de ligne et espaces multiples, remplacement des points-virgules internes pour garantir un export CSV propre.</li>
+  <li><strong>Harmonisation géographique :</strong> uniformisation des libellés de régions et de provinces (ex. <code>Sous-Massa-Draa</code> et <code>Sous - Massa - Draa</code> unifiés), permettant d'obtenir exactement <strong>16 régions</strong> et <strong>82 provinces</strong> cohérentes.</li>
+  <li><strong>Enrichissement structurel :</strong> ajout de la colonne <code>CYCLE</code> et génération d'une clé primaire unique <code>ID_ETAB</code> (<code>ETAB_00001</code> à <code>ETAB_10331</code>) avant export dans <code>data/etablissements_maroc.csv</code> (UTF-8, séparateur <code>;</code>).</li>
+</ul>
+
+<!-- ==================== CHAPITRE 2 ==================== -->
+<div class="page-break"></div>
+<h1>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</h1>
+<p>
+  L'architecture technique repose sur <strong>Apache Spark 3.5.5</strong>. La <code>SparkSession</code> est configurée avec <code>spark.sql.shuffle.partitions = 8</code> (évitant la création de 200 partitions sous-utilisées lors des shuffles) et <code>spark.driver.memory = 2g</code>. Tous les traitements respectent les bonnes pratiques Spark : aucune fonction UDF Python et aucun appel à <code>.collect()</code> sur de gros volumes.
 </p>
 
 <div class="figure">
-  <svg width="100%" height="122" viewBox="0 0 760 122" xmlns="http://www.w3.org/2000/svg">
+  <svg width="100%" height="120" viewBox="0 0 760 120" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
         <path d="M0,0 L0,6 L8,3 z" fill="#007A3D"/>
       </marker>
     </defs>
-    <rect x="8" y="24" width="122" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
-    <text x="69" y="50" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">1. Sources .xls</text>
-    <text x="69" y="66" text-anchor="middle" font-size="8.5" fill="#374151">Fusion Pandas/xlrd</text>
-    <text x="69" y="79" text-anchor="middle" font-size="8.5" fill="#374151">10 331 lignes CSV</text>
+    <rect x="8" y="22" width="122" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
+    <text x="69" y="48" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">1. Sources .xls</text>
+    <text x="69" y="64" text-anchor="middle" font-size="8.5" fill="#374151">Fusion Pandas/xlrd</text>
+    <text x="69" y="77" text-anchor="middle" font-size="8.5" fill="#374151">10 331 lignes CSV</text>
 
-    <line x1="130" y1="60" x2="156" y2="60" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <line x1="130" y1="58" x2="156" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
-    <rect x="160" y="24" width="132" height="72" rx="6" fill="#EFF6FF" stroke="#1E88E5" stroke-width="1.5"/>
-    <text x="226" y="49" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#1E88E5">2. Flux Simulé</text>
-    <text x="226" y="65" text-anchor="middle" font-size="8.5" fill="#374151">21 micro-lots (500 l.)</text>
-    <text x="226" y="78" text-anchor="middle" font-size="8.5" fill="#374151">Structured Streaming</text>
+    <rect x="160" y="22" width="132" height="72" rx="6" fill="#EFF6FF" stroke="#1E88E5" stroke-width="1.5"/>
+    <text x="226" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#1E88E5">2. Flux Simulé</text>
+    <text x="226" y="63" text-anchor="middle" font-size="8.5" fill="#374151">21 micro-lots (500 l.)</text>
+    <text x="226" y="76" text-anchor="middle" font-size="8.5" fill="#374151">Structured Streaming</text>
 
-    <line x1="292" y1="60" x2="318" y2="60" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <line x1="292" y1="58" x2="318" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
-    <rect x="322" y="24" width="132" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
-    <text x="388" y="49" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">3. Parquet &amp; Ckpt</text>
-    <text x="388" y="65" text-anchor="middle" font-size="8.5" fill="#374151">Enrichissement JVM</text>
-    <text x="388" y="78" text-anchor="middle" font-size="8.5" fill="#374151">has_phone, milieu</text>
+    <rect x="322" y="22" width="132" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
+    <text x="388" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">3. Parquet &amp; Ckpt</text>
+    <text x="388" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Enrichissement JVM</text>
+    <text x="388" y="76" text-anchor="middle" font-size="8.5" fill="#374151">has_phone, milieu</text>
 
-    <line x1="454" y1="60" x2="480" y2="60" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <line x1="454" y1="58" x2="480" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
-    <rect x="484" y="24" width="128" height="72" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
-    <text x="548" y="49" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#B45309">4. SQL &amp; MLlib</text>
-    <text x="548" y="65" text-anchor="middle" font-size="8.5" fill="#374151">Catalyst, RANK()</text>
-    <text x="548" y="78" text-anchor="middle" font-size="8.5" fill="#374151">RF &amp; K-Means (k=3)</text>
+    <rect x="484" y="22" width="128" height="72" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <text x="548" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#B45309">4. SQL &amp; MLlib</text>
+    <text x="548" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Catalyst, RANK()</text>
+    <text x="548" y="76" text-anchor="middle" font-size="8.5" fill="#374151">RF &amp; K-Means (k=3)</text>
 
-    <line x1="612" y1="60" x2="638" y2="60" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <line x1="612" y1="58" x2="638" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
-    <rect x="642" y="24" width="110" height="72" rx="6" fill="#F3F4F6" stroke="#374151" stroke-width="1.5"/>
-    <text x="697" y="49" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111827">5. Restitution</text>
-    <text x="697" y="65" text-anchor="middle" font-size="8.5" fill="#374151">Dashboard Streamlit</text>
-    <text x="697" y="78" text-anchor="middle" font-size="8.5" fill="#374151">&amp; Databricks</text>
+    <rect x="642" y="22" width="110" height="72" rx="6" fill="#F3F4F6" stroke="#374151" stroke-width="1.5"/>
+    <text x="697" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111827">5. Restitution</text>
+    <text x="697" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Dashboard Streamlit</text>
+    <text x="697" y="76" text-anchor="middle" font-size="8.5" fill="#374151">&amp; Databricks</text>
   </svg>
   <div class="figure-caption">Figure 1 : Architecture globale du pipeline Big Data (de la donnée brute à l'aide à la décision).</div>
 </div>
 
-<h2>2.1 Ingestion temps réel et monitoring applicatif</h2>
+<h2>2.1 Ingestion temps réel avec Spark Structured Streaming</h2>
 <p>
-  Le pipeline <code>spark_pipeline/streaming_etl.py</code> ingère les 21 micro-lots générés par <code>stream_simulator.py</code> à l'aide d'un schéma explicite <code>StructType</code>. Il enrichit chaque établissement avec <code>has_phone</code> (83,52 % de joignabilité) et <code>milieu</code> (32,73 % <code>Rural</code> contre 67,27 % <code>Urbain</code>), puis écrit en <strong>Parquet</strong> avec <strong>checkpointing</strong>.
+  Afin de simuler une arrivée progressive des données, <code>scripts/stream_simulator.py</code> découpe le jeu consolidé en <strong>21 micro-lots</strong> de 500 lignes déposés dans <code>data/stream_input/</code>. Le pipeline <code>spark_pipeline/streaming_etl.py</code> surveille ce répertoire via <code>spark.readStream</code> en imposant un schéma explicite <code>StructType</code> (interdiction d'utiliser <code>inferSchema</code>).
+</p>
+<p>
+  Chaque lot est enrichi nativement en JVM via <code>pyspark.sql.functions</code> : calcul du booléen <code>has_phone</code> (<strong>8 628 / 10 331</strong> établissements joignables, soit <strong>83,52 %</strong>) et déduction du <code>milieu</code> (<code>Rural</code> si l'adresse contient <code>DOUAR</code>, <code>COMMUNE RURALE</code>, <code>C.R</code> ou <code>S/S</code>, soit <strong>3 381</strong> établissements / <strong>32,73 %</strong> ; sinon <code>Urbain</code>, soit <strong>6 950</strong> / <strong>67,27 %</strong>). Les résultats sont écrits en <strong>Parquet</strong> avec <strong>checkpointing</strong> dans <code>data/checkpoints/</code>, garantissant une ingestion incrémentale sans doublon.
 </p>
 
 <div class="figure">
-  <img src="{ui_tab1_uri}" alt="Capture de l'interface Onglet 1 - Monitoring Streaming">
-  <div class="figure-caption">Figure 2 : Capture de l'application Streamlit (Onglet 1) — Pilotage en direct du flux Structured Streaming et répartition globale.</div>
+  <img src="{ui_tab1_uri}" alt="Interface Streamlit Onglet 1 - Monitoring Streaming">
+  <div class="figure-caption">Figure 2 : Interface Streamlit (Onglet 1) — Pilotage en direct du flux Structured Streaming et indicateurs globaux.</div>
 </div>
 
 <div class="figure">
-  <img src="{fig1_uri}" alt="Répartition globale par Cycle et Milieu" style="max-width: 92%;">
-  <div class="figure-caption">Figure 3 : Détail statistique de la répartition des 10 331 établissements par Cycle et par Milieu.</div>
+  <img src="{fig1_uri}" alt="Répartition globale par Cycle et Milieu" style="max-width: 90%;">
+  <div class="figure-caption">Figure 3 : Répartition statistique des 10 331 établissements par Cycle d'enseignement et par Milieu.</div>
 </div>
 
-<!-- ==================== PARTIE 3 ==================== -->
+<!-- ==================== CHAPITRE 3 ==================== -->
 <div class="page-break"></div>
-<h1>3. Analyses Décisionnelles Spark SQL &amp; Plans Catalyst</h1>
+<h1>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</h1>
 <p>
-  Les données Parquet sont exposées via la vue temporaire <code>etablissements</code> dans <code>spark_pipeline/analytics_sql.py</code> pour mesurer les déséquilibres territoriaux entre les 16 régions et 82 provinces.
+  Les données Parquet nettoyées sont chargées dans une vue temporaire SQL nommée <code>etablissements</code> (<code>spark_pipeline/analytics_sql.py</code>). Trois axes d'analyse décisionnelle ont été implémentés pour éclairer la planification scolaire territoriale.
 </p>
 
 <h2>3.1 Ratio d'accès au secondaire et classement régional</h2>
 <p>
-  Le ratio d'accès au secondaire par province <code>(nb_collegial + nb_qualifiant) / nb_primaire</code> met en évidence les territoires en déficit d'infrastructures secondaires :
+  Pour identifier les provinces en déficit d'infrastructures secondaires, nous calculons le ratio <code>(nb_collegial + nb_qualifiant) / nb_primaire</code>. Les provinces rurales affichent les ratios les plus faibles, révélant un goulot d'étranglement entre le primaire et le secondaire :
 </p>
 
 <table>
@@ -699,19 +787,23 @@ def build_html_report() -> None:
   </tbody>
 </table>
 
+<p>
+  En parallèle, une requête analytique basée sur la fonction de fenêtre <code>RANK() OVER (PARTITION BY REGION ORDER BY total_etab DESC)</code> hiérarchise les provinces au sein de chacune des 16 régions.
+</p>
+
 <div class="figure">
-  <img src="{ui_tab2_uri}" alt="Capture de l'interface Onglet 2 - Analyse Spark SQL">
-  <div class="figure-caption">Figure 4 : Capture de l'application Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL, provinces déficitaires et classement RANK().</div>
+  <img src="{ui_tab2_uri}" alt="Interface Streamlit Onglet 2 - Analyse Spark SQL">
+  <div class="figure-caption">Figure 4 : Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL, provinces déficitaires et classement régional.</div>
 </div>
 
 <div class="figure">
-  <img src="{fig2_uri}" alt="Distribution régionale et Top 12 provinces déficitaires" style="max-width: 92%;">
+  <img src="{fig2_uri}" alt="Distribution régionale et Top 12 provinces déficitaires" style="max-width: 90%;">
   <div class="figure-caption">Figure 5 : Distribution régionale par cycle (16 régions) et Top 12 des provinces les plus déficitaires.</div>
 </div>
 
-<h2>3.2 Optimisation des requêtes par Catalyst</h2>
+<h2>3.2 Optimisation des plans d'exécution Catalyst</h2>
 <p>
-  L'inspection de <code>.explain(mode="formatted")</code> (enregistrée dans <code>rapport/catalyst_plans.txt</code>) valide les optimisations natives sur Parquet :
+  L'inspection des plans physiques avec <code>.explain(mode="formatted")</code> (archivée dans <code>rapport/catalyst_plans.txt</code>) démontre le rôle de l'optimiseur <strong>Catalyst</strong> sur les fichiers Parquet :
 </p>
 <pre>== Physical Plan ==
 * Project (4) &lt;-&gt; * Filter (3) &lt;-&gt; * ColumnarToRow (2) &lt;-&gt; Scan parquet (1)
@@ -720,31 +812,34 @@ Output [6]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, REGION#7, CYCLE#8, mili
 PushedFilters: [EqualTo(REGION,Sous - Massa - Draa), EqualTo(milieu,Rural)]
 ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,REGION:string,CYCLE:string,milieu:string&gt;</pre>
 <div class="callout">
-  <strong>Interprétation Catalyst :</strong> <strong>Column Pruning</strong> (<code>ReadSchema</code> ne lit que les 6 colonnes strictement nécessaires sur disque) et <strong>Predicate Pushdown</strong> (<code>PushedFilters</code> filtre les row-groups Parquet avant leur chargement en mémoire JVM). Le classement par fenêtre <code>RANK() OVER (PARTITION BY REGION ORDER BY total_etab DESC)</code> déclenche un <code>Exchange hashpartitioning(REGION, 8)</code> suivi d'un tri local et de l'opérateur <code>Window</code>.
+  <strong>Analyse Catalyst :</strong>
+  <ul>
+    <li><strong>Column Pruning (Élagage de colonnes) :</strong> <code>ReadSchema</code> ne charge depuis le disque que les 6 colonnes strictement requises, ignorant les libellés arabes, les adresses et l'horodatage.</li>
+    <li><strong>Predicate Pushdown (Descente de prédicats) :</strong> <code>PushedFilters</code> pousse les filtres <code>REGION</code> et <code>milieu</code> directement au lecteur Parquet pour écarter les <em>row-groups</em> non pertinents avant désérialisation.</li>
+    <li><strong>Shuffle &amp; Fenêtrage :</strong> le classement <code>RANK() OVER</code> s'exécute via un <code>Exchange hashpartitioning(REGION, 8)</code>, suivi d'un tri local (<code>Sort</code>) et de l'opérateur <code>Window</code>.</li>
+  </ul>
 </div>
 
-<!-- ==================== PARTIE 4 ==================== -->
+<!-- ==================== CHAPITRE 4 ==================== -->
 <div class="page-break"></div>
-<h1>4. Modélisation Spark MLlib (Classification &amp; K-Means)</h1>
+<h1>Chapitre 4 — Modélisation Spark MLlib</h1>
 
-<h2>4.1 Classification supervisée du CYCLE (RandomForestClassifier)</h2>
+<h2>4.1 Classification supervisée du cycle (RandomForestClassifier)</h2>
 <p>
-  Le pipeline MLlib combine <code>StringIndexer</code> (<code>handleInvalid="keep"</code>), <code>OneHotEncoder</code>, <code>VectorAssembler</code> (incluant <code>has_phone_num</code> et les mots-clés <code>kw_lycee</code>, <code>kw_college</code>, <code>kw_ss</code>, <code>kw_ecole</code>) et <code>RandomForestClassifier</code> (60 arbres, profondeur max 10). Évalué sur <strong>2 009</strong> établissements de test (pour <strong>8 322</strong> d'entraînement) :
+  Afin d'automatiser la catégorisation d'un établissement dans son cycle (<code>Primaire</code>, <code>Collegial</code>, <code>Qualifiant</code>), un pipeline <strong>Spark MLlib</strong> enchaîne <code>StringIndexer</code> (avec <code>handleInvalid="keep"</code>), <code>OneHotEncoder</code>, <code>VectorAssembler</code> (incluant <code>has_phone_num</code> et les indicateurs lexicaux <code>kw_lycee</code>, <code>kw_college</code>, <code>kw_ss</code>, <code>kw_ecole</code>) et un modèle <code>RandomForestClassifier</code> (60 arbres, profondeur max 10).
 </p>
-<ul>
-  <li><strong>Accuracy globale :</strong> <strong>78,20 %</strong> (<code>0.7820</code>)</li>
-  <li><strong>Weighted F1-score :</strong> <strong>72,16 %</strong> (<code>0.7216</code>)</li>
-  <li><strong>Rappel sur le Primaire :</strong> <strong>100 %</strong> (1 475 / 1 475 bien classés).</li>
-</ul>
+<p>
+  Entraîné sur <strong>8 322 établissements</strong> (80 %) et évalué sur <strong>2 009 établissements</strong> (20 %), le modèle obtient une <strong>Accuracy de 78,20 %</strong> et un <strong>Weighted F1-score de 72,16 %</strong>, avec un rappel de <strong>100 %</strong> sur la classe <code>Primaire</code> (1 475 / 1 475).
+</p>
 
 <div class="figure">
-  <img src="{fig4_uri}" alt="Matrice de confusion RandomForest" style="max-width: 65%;">
-  <div class="figure-caption">Figure 6 : Matrice de confusion du modèle RandomForestClassifier (jeu de test, N = 2 009).</div>
+  <img src="{fig4_uri}" alt="Matrice de confusion RandomForest" style="max-width: 62%;">
+  <div class="figure-caption">Figure 6 : Matrice de confusion du modèle RandomForestClassifier sur le jeu de test (N = 2 009).</div>
 </div>
 
-<h2>4.2 Segmentation des 82 provinces (K-Means, k = 3)</h2>
+<h2>4.2 Segmentation des 82 provinces par K-Means (k = 3)</h2>
 <p>
-  Après standardisation (<code>StandardScaler</code>), le clustering <code>KMeans</code> (<code>k = 3</code>) obtient un <strong>Score Silhouette de 0,5121</strong> et identifie trois profils territoriaux :
+  Pour regrouper les territoires selon leur structure scolaire, les variables <code>nb_primaire</code>, <code>nb_collegial</code>, <code>nb_qualifiant</code> et <code>ratio_secondaire_primaire</code> sont standardisées (<code>StandardScaler</code>) puis segmentées par <code>KMeans</code> (<code>k = 3</code>). Le modèle obtient un <strong>Score Silhouette de 0,5121</strong> et dégage trois profils décisionnels exploitables :
 </p>
 
 <table>
@@ -766,34 +861,58 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
 </table>
 
 <div class="figure">
-  <img src="{ui_tab3_km_uri}" alt="Capture de l'interface Onglet 3 - Clustering K-Means">
-  <div class="figure-caption">Figure 7 : Capture de l'application Streamlit (Onglet 3) — Typologie K-Means des 82 provinces.</div>
+  <img src="{ui_tab3_km_uri}" alt="Interface Streamlit Onglet 3 - Clustering K-Means">
+  <div class="figure-caption">Figure 7 : Interface Streamlit (Onglet 3) — Typologie K-Means des 82 provinces selon leur profil scolaire.</div>
 </div>
 
-<!-- ==================== PARTIE 5 ==================== -->
+<!-- ==================== CHAPITRE 5 ==================== -->
 <div class="page-break"></div>
-<h1>5. Application Interactive, Déploiement &amp; Perspectives</h1>
+<h1>Chapitre 5 — Restitution Interactive &amp; Déploiement</h1>
 
-<h2>5.1 Simulateur MLlib en cascade &amp; déploiement Cloud</h2>
+<h2>5.1 Simulateur interactif MLlib en cascade</h2>
 <p>
-  Le simulateur intégré à l'onglet 3 propose une sélection en cascade (<strong>Région &rarr; Province &rarr; Établissement</strong>), détecte automatiquement le milieu et exécute l'inférence en temps réel via le modèle <code>PipelineModel</code> sauvegardé dans <code>models/rf_cycle_model</code>.
+  L'application web <code>app/dashboard.py</code> permet aux utilisateurs non techniques d'explorer les résultats Spark SQL et de tester le modèle de classification sauvegardé (<code>models/rf_cycle_model</code>). Un sélecteur en cascade (<strong>Région &rarr; Province &rarr; Établissement</strong>) filtre dynamiquement le catalogue des établissements, détecte automatiquement le milieu (<code>Urbain</code> / <code>Rural</code>) et affiche le cycle prédit accompagné des probabilités par classe.
 </p>
 
 <div class="figure">
-  <img src="{ui_tab3_sim_uri}" alt="Capture de l'interface Onglet 3 - Simulateur MLlib">
-  <div class="figure-caption">Figure 8 : Capture du simulateur interactif MLlib — Prédiction du cycle et probabilités associées.</div>
+  <img src="{ui_tab3_sim_uri}" alt="Interface Streamlit Onglet 3 - Simulateur MLlib">
+  <div class="figure-caption">Figure 8 : Simulateur interactif MLlib — Sélection en cascade et prédiction en direct avec probabilités.</div>
 </div>
 
+<h2>5.2 Déploiement multi-environnements &amp; Databricks</h2>
 <p>
-  L'ensemble du projet est versionné sur GitHub (<code>hdi2jefu-sudo/precessusbigdata</code>), conteneurisé via <code>Dockerfile</code>, prêt pour <strong>Streamlit Community Cloud</strong> (<code>requirements.txt</code> + <code>packages.txt</code>) et transposé au format <strong>Databricks</strong> dans <code>notebooks/Databricks_Version.py</code>.
+  Le projet est versionné sur GitHub (<code>hdi2jefu-sudo/precessusbigdata</code>) et configuré pour un déploiement immédiat dans trois environnements :
+</p>
+<ul>
+  <li><strong>Streamlit Community Cloud :</strong> déploiement direct depuis GitHub grâce aux fichiers <code>requirements.txt</code> (incluant <code>setuptools</code> pour la compatibilité Python 3.12+) et <code>packages.txt</code> (<code>default-jre</code>).</li>
+  <li><strong>Conteneurisation Docker :</strong> image autonome définie dans <code>Dockerfile</code> embarquant Python 3.11, OpenJDK et Streamlit sur le port <code>8501</code>.</li>
+  <li><strong>Databricks Cloud :</strong> transposition complète du pipeline Spark (Structured Streaming, SQL, Catalyst et MLlib) au format natif Databricks dans <code>notebooks/Databricks_Version.py</code>.</li>
+</ul>
+
+<!-- ==================== CONCLUSION & WEBOGRAPHIE ==================== -->
+<div class="page-break"></div>
+<h1>Conclusion générale &amp; Perspectives</h1>
+<p>
+  Ce projet a permis de concevoir et d'exécuter de bout en bout une chaîne décisionnelle Big Data complète sous <strong>Apache Spark</strong> appliquée au réseau scolaire public marocain. En partant de fichiers hétérogènes du MENPS, nous avons démontré la capacité de <strong>Spark Structured Streaming</strong> à ingérer des micro-lots de manière incrémentale et tolérante aux pannes (Parquet + <em>checkpointing</em>), puis exploité <strong>Spark SQL</strong> et son optimiseur <strong>Catalyst</strong> pour mettre en lumière les provinces déficitaires en collèges et lycées (telles que Chichaoua, Sidi Ifni ou Al Haouz).
+</p>
+<p>
+  Sur le plan prédictif, l'utilisation de <strong>Spark MLlib</strong> a abouti à un modèle <code>RandomForestClassifier</code> opérationnel (78,20 % d'exactitude) et à une segmentation <code>KMeans</code> pertinente des 82 provinces (Score Silhouette de 0,5121), offrant aux décideurs une base objective pour orienter les investissements éducatifs.
 </p>
 
-<h2>5.2 Limites identifiées &amp; Perspectives d'évolution</h2>
+<h2>Limites et perspectives d'évolution</h2>
 <ul>
-  <li><strong>Découpage administratif :</strong> les données MENPS utilisent l'ancien découpage à 16 régions ; un mapping vers les 12 régions actuelles actualisera le reporting territorial.</li>
-  <li><strong>Capacité d'accueil &amp; géolocalisation :</strong> l'ajout des effectifs d'élèves et des coordonnées GPS permettra de mesurer la surcharge réelle des classes et les distances d'accès en milieu rural.</li>
-  <li><strong>Enrichissement NLP (MLlib) :</strong> l'utilisation de <code>Tokenizer</code> + <code>HashingTF</code> + <code>IDF</code> sur les libellés français et arabes améliorera la distinction entre collèges et lycées nommés d'après des personnalités.</li>
-  <li><strong>Industrialisation Cloud :</strong> connexion à <strong>Apache Kafka</strong> et stockage <strong>Delta Lake</strong> sur Databricks pour le Time Travel et la gouvernance.</li>
+  <li><strong>Actualisation du découpage administratif :</strong> intégrer une table de correspondance entre les 16 anciennes régions des fichiers MENPS et les 12 régions administratives actuelles.</li>
+  <li><strong>Données de capacité et géolocalisation :</strong> enrichir le jeu de données avec les effectifs d'élèves, le nombre de salles et les coordonnées GPS afin de calculer la surcharge réelle et l'accessibilité géographique en milieu rural.</li>
+  <li><strong>Modélisation NLP avancée :</strong> utiliser <code>Tokenizer</code>, <code>HashingTF</code> et <code>IDF</code> sur les noms français et arabes pour mieux discriminer les collèges et lycées portant des noms de personnalités.</li>
+  <li><strong>Industrialisation temps réel :</strong> connecter <code>spark.readStream</code> à un broker <strong>Apache Kafka</strong> et stocker les tables analytiques sous <strong>Delta Lake</strong>.</li>
+</ul>
+
+<h1>Webographie</h1>
+<ul>
+  <li><strong>Portail National des Données Ouvertes (data.gov.ma) :</strong> <em>Listes des établissements scolaires publics — MENPS</em> — <a href="https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics">https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics</a></li>
+  <li><strong>Apache Spark Documentation (v3.5.5) :</strong> <em>Structured Streaming, Spark SQL &amp; Catalyst Optimizer</em> — <a href="https://spark.apache.org/docs/3.5.5/">https://spark.apache.org/docs/3.5.5/</a></li>
+  <li><strong>Apache Spark MLlib Guide :</strong> <em>ML Pipelines, Classification &amp; Clustering</em> — <a href="https://spark.apache.org/docs/3.5.5/ml-guide.html">https://spark.apache.org/docs/3.5.5/ml-guide.html</a></li>
+  <li><strong>Streamlit Documentation :</strong> <em>Build &amp; Deploy Interactive Data Apps</em> — <a href="https://docs.streamlit.io/">https://docs.streamlit.io/</a></li>
 </ul>
 
 </body>
