@@ -231,6 +231,20 @@
   .toc-item:last-child {
     border-bottom: none;
   }
+  .toc-sub {
+    padding-left: 22px;
+    font-size: 9.2pt;
+    color: #374151;
+  }
+  .table-caption {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    font-weight: 700;
+    color: #1F2937;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    page-break-after: avoid;
+  }
 
   .kpi-grid {
     display: flex;
@@ -410,42 +424,52 @@
 <div class="page-break"></div>
 <h1>Table des matières</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Remerciements</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Résumé</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Abstract</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Liste des figures</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Liste des tableaux</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Introduction générale</strong></span><span>Contexte &amp; Problématique</span></div>
-  <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>Fusion &amp; Nettoyage</span></div>
-  <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>Parquet &amp; Checkpointing</span></div>
-  <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>Ratio, RANK() &amp; Plans</span></div>
-  <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>RandomForest &amp; K-Means</span></div>
-  <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>Streamlit &amp; Databricks</span></div>
-  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>Limites &amp; Évolutions</span></div>
-  <div class="toc-item"><span><strong>Webographie</strong></span><span>Sources officielles</span></div>
+  <div class="toc-item"><span><strong>Remerciements</strong></span><span>2</span></div>
+  <div class="toc-item"><span><strong>Résumé</strong></span><span>3</span></div>
+  <div class="toc-item"><span><strong>Abstract</strong></span><span>4</span></div>
+  <div class="toc-item"><span><strong>Table des matières</strong></span><span>5</span></div>
+  <div class="toc-item"><span><strong>Liste des figures</strong></span><span>6</span></div>
+  <div class="toc-item"><span><strong>Liste des tableaux</strong></span><span>7</span></div>
+  <div class="toc-item"><span><strong>Introduction générale</strong></span><span>8</span></div>
+  <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>9</span></div>
+  <div class="toc-item toc-sub"><span>1.1 Pipeline de nettoyage et d'harmonisation</span><span>9</span></div>
+  <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>10</span></div>
+  <div class="toc-item toc-sub"><span>2.1 Ingestion temps réel avec Spark Structured Streaming</span><span>10</span></div>
+  <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>12</span></div>
+  <div class="toc-item toc-sub"><span>3.1 Ratio d'accès au secondaire et classement régional</span><span>12</span></div>
+  <div class="toc-item toc-sub"><span>3.2 Optimisation des plans d'exécution Catalyst</span><span>13</span></div>
+  <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>15</span></div>
+  <div class="toc-item toc-sub"><span>4.1 Classification supervisée du cycle (RandomForestClassifier)</span><span>15</span></div>
+  <div class="toc-item toc-sub"><span>4.2 Segmentation des 82 provinces par K-Means (k = 3)</span><span>15</span></div>
+  <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>17</span></div>
+  <div class="toc-item toc-sub"><span>5.1 Simulateur interactif MLlib en cascade</span><span>17</span></div>
+  <div class="toc-item toc-sub"><span>5.2 Déploiement multi-environnements &amp; Databricks</span><span>17</span></div>
+  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>19</span></div>
+  <div class="toc-item toc-sub"><span>Limites et perspectives d'évolution</span><span>19</span></div>
+  <div class="toc-item"><span><strong>Webographie</strong></span><span>20</span></div>
 </div>
 
 <!-- ==================== LISTE DES FIGURES (PAGE DEDIEE) ==================== -->
 <div class="page-break"></div>
 <h1>Liste des figures</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle RandomForestClassifier</span><span>Chapitre 4</span></div>
-  <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>Chapitre 4</span></div>
-  <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>Chapitre 5</span></div>
+  <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>10</span></div>
+  <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>11</span></div>
+  <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>11</span></div>
+  <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>13</span></div>
+  <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>13</span></div>
+  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle RandomForestClassifier</span><span>15</span></div>
+  <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>16</span></div>
+  <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>17</span></div>
 </div>
 
 <!-- ==================== LISTE DES TABLEAUX (PAGE DEDIEE) ==================== -->
 <div class="page-break"></div>
 <h1>Liste des tableaux</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>Chapitre 1</span></div>
-  <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>Tableau 3 :</strong> Profils décisionnels des 82 provinces issus de K-Means (k=3)</span><span>Chapitre 4</span></div>
+  <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>9</span></div>
+  <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>12</span></div>
+  <div class="toc-item"><span><strong>Tableau 3 :</strong> Profils décisionnels des 82 provinces issus de K-Means (k=3)</span><span>15</span></div>
 </div>
 
 <!-- ==================== INTRODUCTION GENERALE ==================== -->
@@ -480,10 +504,8 @@
   Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail <code>data.gov.ma</code>. Elles se présentent sous forme de trois classeurs Excel (<code>.xls</code>) distincts dont les caractéristiques sont synthétisées ci-dessous.
 </p>
 
+<div class="table-caption">Tableau 1 : Inventaire des sources brutes MENPS et anomalies corrigées</div>
 <table>
-  <thead>
-    <tr>
-      <th>Cycle d'enseignement</th>
       <th>Fichier source (.xls)</th>
       <th>Feuille Excel</th>
       <th>Effectif</th>
@@ -588,11 +610,8 @@
   Pour identifier les provinces en déficit d'infrastructures secondaires, nous calculons le ratio <code>(nb_collegial + nb_qualifiant) / nb_primaire</code>. Les provinces rurales affichent les ratios les plus faibles, révélant un goulot d'étranglement entre le primaire et le secondaire :
 </p>
 
+<div class="table-caption">Tableau 2 : Top 5 des provinces les plus déficitaires en secondaire</div>
 <table>
-  <thead>
-    <tr>
-      <th>Rang</th>
-      <th>Région</th>
       <th>Province</th>
       <th>Primaire</th>
       <th>Collégial</th>
@@ -665,11 +684,8 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
   Pour regrouper les territoires selon leur structure scolaire, les variables <code>nb_primaire</code>, <code>nb_collegial</code>, <code>nb_qualifiant</code> et <code>ratio_secondaire_primaire</code> sont standardisées (<code>StandardScaler</code>) puis segmentées par <code>KMeans</code> (<code>k = 3</code>). Le modèle obtient un <strong>Score Silhouette de 0,5121</strong> et dégage trois profils décisionnels exploitables :
 </p>
 
+<div class="table-caption">Tableau 3 : Profils décisionnels des 82 provinces issus de K-Means (k=3)</div>
 <table>
-  <thead>
-    <tr>
-      <th>Cluster</th>
-      <th>Profil décisionnel</th>
       <th>Provinces</th>
       <th>Moy. total étab.</th>
       <th>Moy. ratio sec.</th>

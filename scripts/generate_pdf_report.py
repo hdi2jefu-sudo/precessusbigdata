@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
+import unicodedata
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from pypdf import PdfReader
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 ANALYTICS_DIR = PROJECT_ROOT / "data" / "analytics_outputs"
@@ -424,6 +427,20 @@ def build_html_report() -> None:
   .toc-item:last-child {{
     border-bottom: none;
   }}
+  .toc-sub {{
+    padding-left: 22px;
+    font-size: 9.2pt;
+    color: #374151;
+  }}
+  .table-caption {{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    font-weight: 700;
+    color: #1F2937;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    page-break-after: avoid;
+  }}
 
   .kpi-grid {{
     display: flex;
@@ -603,42 +620,52 @@ def build_html_report() -> None:
 <div class="page-break"></div>
 <h1>Table des matières</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Remerciements</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Résumé</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Abstract</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Liste des figures</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Liste des tableaux</strong></span><span>Page préliminaire</span></div>
-  <div class="toc-item"><span><strong>Introduction générale</strong></span><span>Contexte &amp; Problématique</span></div>
-  <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>Fusion &amp; Nettoyage</span></div>
-  <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>Parquet &amp; Checkpointing</span></div>
-  <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>Ratio, RANK() &amp; Plans</span></div>
-  <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>RandomForest &amp; K-Means</span></div>
-  <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>Streamlit &amp; Databricks</span></div>
-  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>Limites &amp; Évolutions</span></div>
-  <div class="toc-item"><span><strong>Webographie</strong></span><span>Sources officielles</span></div>
+  <div class="toc-item"><span><strong>Remerciements</strong></span><span>{{PG_REM}}</span></div>
+  <div class="toc-item"><span><strong>Résumé</strong></span><span>{{PG_RES}}</span></div>
+  <div class="toc-item"><span><strong>Abstract</strong></span><span>{{PG_ABS}}</span></div>
+  <div class="toc-item"><span><strong>Table des matières</strong></span><span>{{PG_TDM}}</span></div>
+  <div class="toc-item"><span><strong>Liste des figures</strong></span><span>{{PG_LFIG}}</span></div>
+  <div class="toc-item"><span><strong>Liste des tableaux</strong></span><span>{{PG_LTAB}}</span></div>
+  <div class="toc-item"><span><strong>Introduction générale</strong></span><span>{{PG_INTRO}}</span></div>
+  <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>{{PG_CH1}}</span></div>
+  <div class="toc-item toc-sub"><span>1.1 Pipeline de nettoyage et d'harmonisation</span><span>{{PG_S11}}</span></div>
+  <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>{{PG_CH2}}</span></div>
+  <div class="toc-item toc-sub"><span>2.1 Ingestion temps réel avec Spark Structured Streaming</span><span>{{PG_S21}}</span></div>
+  <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>{{PG_CH3}}</span></div>
+  <div class="toc-item toc-sub"><span>3.1 Ratio d'accès au secondaire et classement régional</span><span>{{PG_S31}}</span></div>
+  <div class="toc-item toc-sub"><span>3.2 Optimisation des plans d'exécution Catalyst</span><span>{{PG_S32}}</span></div>
+  <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>{{PG_CH4}}</span></div>
+  <div class="toc-item toc-sub"><span>4.1 Classification supervisée du cycle (RandomForestClassifier)</span><span>{{PG_S41}}</span></div>
+  <div class="toc-item toc-sub"><span>4.2 Segmentation des 82 provinces par K-Means (k = 3)</span><span>{{PG_S42}}</span></div>
+  <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>{{PG_CH5}}</span></div>
+  <div class="toc-item toc-sub"><span>5.1 Simulateur interactif MLlib en cascade</span><span>{{PG_S51}}</span></div>
+  <div class="toc-item toc-sub"><span>5.2 Déploiement multi-environnements &amp; Databricks</span><span>{{PG_S52}}</span></div>
+  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>{{PG_CONC}}</span></div>
+  <div class="toc-item toc-sub"><span>Limites et perspectives d'évolution</span><span>{{PG_LIM}}</span></div>
+  <div class="toc-item"><span><strong>Webographie</strong></span><span>{{PG_WEB}}</span></div>
 </div>
 
 <!-- ==================== LISTE DES FIGURES (PAGE DEDIEE) ==================== -->
 <div class="page-break"></div>
 <h1>Liste des figures</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>Chapitre 2</span></div>
-  <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle RandomForestClassifier</span><span>Chapitre 4</span></div>
-  <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>Chapitre 4</span></div>
-  <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>Chapitre 5</span></div>
+  <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>{{PG_F1}}</span></div>
+  <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>{{PG_F2}}</span></div>
+  <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>{{PG_F3}}</span></div>
+  <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>{{PG_F4}}</span></div>
+  <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>{{PG_F5}}</span></div>
+  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle RandomForestClassifier</span><span>{{PG_F6}}</span></div>
+  <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>{{PG_F7}}</span></div>
+  <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>{{PG_F8}}</span></div>
 </div>
 
 <!-- ==================== LISTE DES TABLEAUX (PAGE DEDIEE) ==================== -->
 <div class="page-break"></div>
 <h1>Liste des tableaux</h1>
 <div class="toc-box">
-  <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>Chapitre 1</span></div>
-  <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>Chapitre 3</span></div>
-  <div class="toc-item"><span><strong>Tableau 3 :</strong> Profils décisionnels des 82 provinces issus de K-Means (k=3)</span><span>Chapitre 4</span></div>
+  <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>{{PG_T1}}</span></div>
+  <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>{{PG_T2}}</span></div>
+  <div class="toc-item"><span><strong>Tableau 3 :</strong> Profils décisionnels des 82 provinces issus de K-Means (k=3)</span><span>{{PG_T3}}</span></div>
 </div>
 
 <!-- ==================== INTRODUCTION GENERALE ==================== -->
@@ -673,10 +700,8 @@ def build_html_report() -> None:
   Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail <code>data.gov.ma</code>. Elles se présentent sous forme de trois classeurs Excel (<code>.xls</code>) distincts dont les caractéristiques sont synthétisées ci-dessous.
 </p>
 
+<div class="table-caption">Tableau 1 : Inventaire des sources brutes MENPS et anomalies corrigées</div>
 <table>
-  <thead>
-    <tr>
-      <th>Cycle d'enseignement</th>
       <th>Fichier source (.xls)</th>
       <th>Feuille Excel</th>
       <th>Effectif</th>
@@ -781,11 +806,8 @@ def build_html_report() -> None:
   Pour identifier les provinces en déficit d'infrastructures secondaires, nous calculons le ratio <code>(nb_collegial + nb_qualifiant) / nb_primaire</code>. Les provinces rurales affichent les ratios les plus faibles, révélant un goulot d'étranglement entre le primaire et le secondaire :
 </p>
 
+<div class="table-caption">Tableau 2 : Top 5 des provinces les plus déficitaires en secondaire</div>
 <table>
-  <thead>
-    <tr>
-      <th>Rang</th>
-      <th>Région</th>
       <th>Province</th>
       <th>Primaire</th>
       <th>Collégial</th>
@@ -858,11 +880,8 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
   Pour regrouper les territoires selon leur structure scolaire, les variables <code>nb_primaire</code>, <code>nb_collegial</code>, <code>nb_qualifiant</code> et <code>ratio_secondaire_primaire</code> sont standardisées (<code>StandardScaler</code>) puis segmentées par <code>KMeans</code> (<code>k = 3</code>). Le modèle obtient un <strong>Score Silhouette de 0,5121</strong> et dégage trois profils décisionnels exploitables :
 </p>
 
+<div class="table-caption">Tableau 3 : Profils décisionnels des 82 provinces issus de K-Means (k=3)</div>
 <table>
-  <thead>
-    <tr>
-      <th>Cluster</th>
-      <th>Profil décisionnel</th>
       <th>Provinces</th>
       <th>Moy. total étab.</th>
       <th>Moy. ratio sec.</th>
@@ -955,9 +974,83 @@ def render_pdf() -> None:
     print(f"Rapport PDF genere avec succes : {PDF_PATH} ({PDF_PATH.stat().st_size // 1024} Ko)")
 
 
+def resolve_toc_page_numbers() -> None:
+    """Lit le PDF genere et injecte les vrais numeros de page dans la TDM et les listes."""
+    reader = PdfReader(str(PDF_PATH))
+    def norm(s: str) -> str:
+        s = unicodedata.normalize("NFKD", s)
+        s = "".join(ch for ch in s if not unicodedata.combining(ch))
+        return re.sub(r"\s+", " ", s).strip().lower()
+
+    pages_norm = [norm(page.extract_text() or "") for page in reader.pages]
+
+    def find_page(needle: str, min_page: int = 1) -> str:
+        target = norm(needle)
+        for idx in range(min_page - 1, len(pages_norm)):
+            if target in pages_norm[idx]:
+                return str(idx + 1)
+        return "—"
+
+    # Pages preliminaires (1..7)
+    tdm_page = find_page("Table des matieres", min_page=2)
+    lfig_page = find_page("Liste des figures", min_page=(int(tdm_page) + 1) if tdm_page.isdigit() else 6)
+    ltab_page = find_page("Liste des tableaux", min_page=(int(lfig_page) + 1) if lfig_page.isdigit() else 7)
+    mapping = {
+        "{PG_REM}": find_page("Remerciements", min_page=2),
+        "{PG_RES}": find_page("Mots-cles :", min_page=2),
+        "{PG_ABS}": find_page("Keywords:", min_page=2),
+        "{PG_TDM}": tdm_page,
+        "{PG_LFIG}": lfig_page,
+        "{PG_LTAB}": ltab_page,
+    }
+
+    # Corps du rapport (a partir de la page suivant la Liste des tableaux)
+    body_start = int(mapping["{PG_LTAB}"]) + 1 if mapping["{PG_LTAB}"].isdigit() else 8
+    body_markers = {
+        "{PG_INTRO}": "Introduction générale",
+        "{PG_CH1}": "Chapitre 1 — Données Officielles",
+        "{PG_S11}": "1.1 Pipeline de nettoyage",
+        "{PG_CH2}": "Chapitre 2 — Architecture Big Data",
+        "{PG_S21}": "2.1 Ingestion temps réel",
+        "{PG_CH3}": "Chapitre 3 — Analyses Décisionnelles",
+        "{PG_S31}": "3.1 Ratio d'accès au secondaire",
+        "{PG_S32}": "3.2 Optimisation des plans",
+        "{PG_CH4}": "Chapitre 4 — Modélisation Spark MLlib",
+        "{PG_S41}": "4.1 Classification supervisée",
+        "{PG_S42}": "4.2 Segmentation des 82 provinces",
+        "{PG_CH5}": "Chapitre 5 — Restitution Interactive",
+        "{PG_S51}": "5.1 Simulateur interactif",
+        "{PG_S52}": "5.2 Déploiement multi-environnements",
+        "{PG_CONC}": "Conclusion générale & Perspectives",
+        "{PG_LIM}": "Limites et perspectives d'évolution",
+        "{PG_WEB}": "Webographie",
+        "{PG_F1}": "Figure 1 : Architecture globale",
+        "{PG_F2}": "Figure 2 : Interface Streamlit (Onglet 1)",
+        "{PG_F3}": "Figure 3 : Répartition statistique",
+        "{PG_F4}": "Figure 4 : Interface Streamlit (Onglet 2)",
+        "{PG_F5}": "Figure 5 : Distribution régionale",
+        "{PG_F6}": "Figure 6 : Matrice de confusion",
+        "{PG_F7}": "Figure 7 : Interface Streamlit (Onglet 3)",
+        "{PG_F8}": "Figure 8 : Simulateur interactif MLlib",
+        "{PG_T1}": "Tableau 1 : Inventaire des sources brutes",
+        "{PG_T2}": "Tableau 2 : Top 5 des provinces",
+        "{PG_T3}": "Tableau 3 : Profils décisionnels",
+    }
+    for key, marker in body_markers.items():
+        mapping[key] = find_page(marker, min_page=body_start)
+
+    html_content = HTML_PATH.read_text(encoding="utf-8")
+    for placeholder, page_num in mapping.items():
+        html_content = html_content.replace(placeholder, page_num)
+    HTML_PATH.write_text(html_content, encoding="utf-8")
+    print("Numeros de page resolus :", {k.strip("{}"): v for k, v in mapping.items()})
+
+
 def main() -> None:
     generate_charts()
     build_html_report()
+    render_pdf()
+    resolve_toc_page_numbers()
     render_pdf()
 
 
