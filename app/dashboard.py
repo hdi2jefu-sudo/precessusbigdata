@@ -33,7 +33,9 @@ st.set_page_config(
 
 
 def configure_java_home() -> None:
-    """Configure JAVA_HOME si absent (macOS avec JBR)."""
+    """Configure JAVA_HOME et PYSPARK_PYTHON (evite Python version mismatch)."""
+    os.environ.setdefault("PYSPARK_PYTHON", sys.executable)
+    os.environ.setdefault("PYSPARK_DRIVER_PYTHON", sys.executable)
     if not os.environ.get("JAVA_HOME"):
         jbr_path = Path("/Applications/IntelliJ IDEA.app/Contents/jbr/Contents/Home")
         if jbr_path.exists():
