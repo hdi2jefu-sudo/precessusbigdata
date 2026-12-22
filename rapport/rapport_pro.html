@@ -392,15 +392,15 @@
 
 <div class="abstract-box">
   <p>
-    La planification des infrastructures scolaires publiques au Maroc exige une vision consolidée et actualisée de l'offre éducative sur l'ensemble du territoire national. Ce projet met en œuvre une architecture décisionnelle Big Data de bout en bout basée sur <strong>Apache Spark 3.5.5</strong>, exploitant les données ouvertes officielles du Ministère de l'Éducation Nationale, du Préscolaire et des Sports (MENPS) issues du portail <code>data.gov.ma</code>.
+    La planification des infrastructures scolaires publiques au Maroc exige une vision consolidée et actualisée de l'offre éducative sur l'ensemble du territoire national. Ce projet met en œuvre une architecture décisionnelle Big Data de bout en bout basée sur <strong>Apache Spark</strong>, exploitant les données ouvertes officielles du Ministère de l'Éducation Nationale, du Préscolaire et des Sports (MENPS) issues du portail national des données ouvertes.
   </p>
   <p>
-    Après une phase d'harmonisation de <strong>10 331 établissements</strong> répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont ingérées en temps réel simulé via <strong>Spark Structured Streaming</strong> (avec schéma strict <code>StructType</code> et <em>checkpointing</em>) vers un stockage colonnaire <strong>Parquet</strong>. La couche analytique <strong>Spark SQL</strong> permet d'évaluer le ratio d'accès au secondaire et d'établir un classement régional par fonction de fenêtre (<code>RANK() OVER</code>), tout en vérifiant les optimisations de l'engine <strong>Catalyst</strong> (<em>Column Pruning</em> et <em>Predicate Pushdown</em>).
+    Après une phase d'harmonisation de <strong>10 331 établissements</strong> répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont ingérées en temps réel simulé par flux continu sécurisé vers un stockage colonnaire optimisé. La couche analytique décisionnelle permet d'évaluer le ratio d'accès au secondaire et d'établir un classement régional des provinces, tout en tirant parti des mécanismes d'optimisation de Spark (élagage des colonnes et filtrage anticipé à la lecture).
   </p>
   <p>
-    Enfin, deux modèles <strong>Spark MLlib</strong> sont entraînés : un classifieur <code>RandomForestClassifier</code> atteignant <strong>78,20 %</strong> d'exactitude pour prédire le cycle d'enseignement, et un algorithme <code>KMeans</code> (k=3, Score Silhouette de <strong>0,5121</strong>) segmentant les provinces en trois profils décisionnels. L'ensemble est restitué dans une application interactive <strong>Streamlit</strong> ainsi qu'un script prêt pour <strong>Databricks</strong>.
+    Enfin, deux modèles d'apprentissage automatique sont entraînés : un modèle de classification par forêt aléatoire atteignant <strong>78,20 %</strong> d'exactitude pour prédire le cycle d'enseignement, et une segmentation K-Means en trois profils (Score Silhouette de <strong>0,5121</strong>) regroupant les provinces selon leurs besoins en infrastructures. L'ensemble est restitué dans un tableau de bord interactif ainsi que dans un environnement cloud Spark.
   </p>
-  <div class="keywords"><strong>Mots-clés :</strong> Big Data, Apache Spark, Structured Streaming, Spark SQL, Catalyst, MLlib, Parquet, Aide à la décision, MENPS Maroc.</div>
+  <div class="keywords"><strong>Mots-clés :</strong> Big Data, Apache Spark, Traitement temps réel, Analyse décisionnelle, Machine Learning, Aide à la décision, MENPS Maroc.</div>
 </div>
 
 <!-- ==================== ABSTRACT (PAGE DEDIEE) ==================== -->
@@ -409,15 +409,15 @@
 
 <div class="abstract-box">
   <p>
-    Planning public school infrastructure in Morocco requires a unified, data-driven view of educational coverage across all regions and provinces. This project implements an end-to-end Big Data decision-support pipeline powered by <strong>Apache Spark 3.5.5</strong>, leveraging official open datasets published by the Ministry of National Education (MENPS) on <code>data.gov.ma</code>.
+    Planning public school infrastructure in Morocco requires a unified, data-driven view of educational coverage across all regions and provinces. This project implements an end-to-end Big Data decision-support pipeline powered by <strong>Apache Spark</strong>, leveraging official open datasets published by the Ministry of National Education (MENPS) on Morocco's national open data portal.
   </p>
   <p>
-    Following schema harmonization of <strong>10,331 public schools</strong> spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time using <strong>Spark Structured Streaming</strong> (enforcing an explicit <code>StructType</code> schema and fault-tolerant checkpointing) into columnar <strong>Parquet</strong> storage. <strong>Spark SQL</strong> analytics compute secondary-school access ratios and regional rankings via window functions (<code>RANK() OVER</code>), while <strong>Catalyst</strong> physical execution plans validate <em>Column Pruning</em> and <em>Predicate Pushdown</em>.
+    Following schema harmonization of <strong>10,331 public schools</strong> spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time with strict schema enforcement and fault-tolerant recovery into columnar storage. Analytical queries compute secondary-school access ratios and regional rankings, benefiting from Spark's native query optimization (column pruning and predicate pushdown).
   </p>
   <p>
-    In the machine learning layer, <strong>Spark MLlib</strong> trains a <code>RandomForestClassifier</code> (<strong>78.20%</strong> accuracy) to predict the school cycle and a <code>KMeans</code> clustering model (k=3, Silhouette score <strong>0.5121</strong>) to group provinces into three actionable profiles. Results are exposed through an interactive <strong>Streamlit</strong> dashboard alongside a <strong>Databricks</strong>-ready notebook.
+    In the machine learning layer, a Random Forest classifier (<strong>78.20%</strong> accuracy) predicts the school cycle and a K-Means clustering model (k=3, Silhouette score <strong>0.5121</strong>) groups provinces into three actionable profiles. Results are exposed through an interactive decision-support dashboard alongside a cloud-ready notebook.
   </p>
-  <div class="keywords"><strong>Keywords:</strong> Big Data, Apache Spark, Structured Streaming, Spark SQL, Catalyst Optimizer, MLlib, Parquet, Decision Support.</div>
+  <div class="keywords"><strong>Keywords:</strong> Big Data, Apache Spark, Real-time Streaming, Decision Support, Machine Learning, Clustering, MENPS Morocco.</div>
 </div>
 
 <!-- ==================== TABLE DES MATIERES (PAGE DEDIEE) ==================== -->
@@ -437,16 +437,16 @@
   <div class="toc-item toc-sub"><span>2.1 Ingestion temps réel avec Spark Structured Streaming</span><span>10</span></div>
   <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>12</span></div>
   <div class="toc-item toc-sub"><span>3.1 Ratio d'accès au secondaire et classement régional</span><span>12</span></div>
-  <div class="toc-item toc-sub"><span>3.2 Optimisation des plans d'exécution Catalyst</span><span>13</span></div>
+  <div class="toc-item toc-sub"><span>3.2 Optimisation des requêtes par Catalyst</span><span>13</span></div>
   <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>15</span></div>
-  <div class="toc-item toc-sub"><span>4.1 Classification supervisée du cycle (RandomForestClassifier)</span><span>15</span></div>
+  <div class="toc-item toc-sub"><span>4.1 Classification supervisée du cycle (Forêt Aléatoire)</span><span>15</span></div>
   <div class="toc-item toc-sub"><span>4.2 Segmentation des 82 provinces par K-Means (k = 3)</span><span>15</span></div>
   <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>17</span></div>
   <div class="toc-item toc-sub"><span>5.1 Simulateur interactif MLlib en cascade</span><span>17</span></div>
   <div class="toc-item toc-sub"><span>5.2 Déploiement multi-environnements &amp; Databricks</span><span>17</span></div>
-  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>19</span></div>
-  <div class="toc-item toc-sub"><span>Limites et perspectives d'évolution</span><span>19</span></div>
-  <div class="toc-item"><span><strong>Webographie</strong></span><span>20</span></div>
+  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>18</span></div>
+  <div class="toc-item toc-sub"><span>Limites et perspectives d'évolution</span><span>18</span></div>
+  <div class="toc-item"><span><strong>Webographie</strong></span><span>19</span></div>
 </div>
 
 <!-- ==================== LISTE DES FIGURES (PAGE DEDIEE) ==================== -->
@@ -458,7 +458,7 @@
   <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>11</span></div>
   <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>13</span></div>
   <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>13</span></div>
-  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle RandomForestClassifier</span><span>15</span></div>
+  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle de classification</span><span>15</span></div>
   <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>16</span></div>
   <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>17</span></div>
 </div>
@@ -479,7 +479,7 @@
   À l'ère de la transformation numérique des administrations publiques, l'exploitation stratégique des données ouvertes (<em>Open Data</em>) constitue un levier majeur pour optimiser les politiques publiques. Dans le secteur de l'éducation nationale au Maroc, la répartition équitable des établissements scolaires — entre enseignement primaire, secondaire collégial et secondaire qualifiant, ainsi qu'entre zones urbaines et rurales — représente un enjeu socio-économique déterminant pour lutter contre le décrochage scolaire.
 </p>
 <p>
-  Bien que le Ministère de l'Éducation Nationale, du Préscolaire et des Sports (<strong>MENPS</strong>) publie les listes officielles des établissements publics sur le portail national <code>data.gov.ma</code>, ces données sont diffusées sous forme de fichiers Excel distincts par cycle d'enseignement, présentant des hétérogénéités de schéma et d'encodage. Leur exploitation à des fins décisionnelles nécessite une chaîne de traitement robuste, automatisée et scalable.
+  Bien que le Ministère de l'Éducation Nationale, du Préscolaire et des Sports (<strong>MENPS</strong>) publie les listes officielles des établissements publics sur le portail national des données ouvertes, ces données sont diffusées sous forme de fichiers distincts par cycle d'enseignement, présentant des hétérogénéités de structure et d'encodage. Leur exploitation à des fins décisionnelles nécessite une chaîne de traitement robuste, automatisée et évolutive.
 </p>
 <p>
   L'objectif de ce projet est de concevoir et d'implémenter un <strong>processus décisionnel Big Data complet</strong> sous <strong>Apache Spark</strong> répondant à trois problématiques principales :
@@ -501,40 +501,42 @@
 <div class="page-break"></div>
 <h1>Chapitre 1 — Données Officielles &amp; Préparation ETL</h1>
 <p>
-  Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail <code>data.gov.ma</code>. Elles se présentent sous forme de trois classeurs Excel (<code>.xls</code>) distincts dont les caractéristiques sont synthétisées ci-dessous.
+  Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail national des données ouvertes (data.gov.ma). Elles se présentent sous forme de trois classeurs distincts par cycle d'enseignement, dont les caractéristiques sont synthétisées ci-dessous.
 </p>
 
 <div class="table-caption">Tableau 1 : Inventaire des sources brutes MENPS et anomalies corrigées</div>
 <table>
-      <th>Fichier source (.xls)</th>
-      <th>Feuille Excel</th>
+  <thead>
+    <tr>
+      <th>Cycle d'enseignement</th>
+      <th>Source officielle</th>
       <th>Effectif</th>
-      <th>Anomalie détectée</th>
+      <th>Anomalie détectée et corrigée</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>Primaire</strong></td><td><code>etab-ensprimaire-public-men-2.xls</code></td><td><code>EDATAETABPRIM</code></td><td>7 574</td><td>Colonne nommée <code>REGIN</code> au lieu de <code>REGION</code></td></tr>
-    <tr><td><strong>Collégial</strong></td><td><code>etab-ensseccollegial-public.xls</code></td><td><code>EDATAETABCOL</code></td><td>1 753</td><td>Espaces multiples dans les libellés</td></tr>
-    <tr><td><strong>Qualifiant</strong></td><td><code>etab-enssecqualifiant-public-men.xls</code></td><td><code>EDATAETABQUAL</code></td><td>1 004</td><td>Variations d'espacement autour des tirets</td></tr>
+    <tr><td><strong>Primaire</strong></td><td>Liste des écoles primaires publiques</td><td>7 574</td><td>Colonne région mal orthographiée</td></tr>
+    <tr><td><strong>Collégial</strong></td><td>Liste des collèges publics</td><td>1 753</td><td>Espaces multiples dans les libellés</td></tr>
+    <tr><td><strong>Qualifiant</strong></td><td>Liste des lycées qualifiants publics</td><td>1 004</td><td>Variations d'espacement autour des tirets</td></tr>
   </tbody>
 </table>
 
 <h2>1.1 Pipeline de nettoyage et d'harmonisation</h2>
 <p>
-  Le script <code>scripts/prepare_data.py</code> (également intégré dans le notebook Jupyter) automatise la consolidation des trois sources via <code>pandas</code> et <code>xlrd</code> :
+  La phase de préparation consolide automatiquement les trois sources officielles afin de garantir une base fiable et uniforme :
 </p>
 <ul>
-  <li><strong>Correction de schéma :</strong> renommage systématique de la colonne <code>REGIN</code> en <code>REGION</code> pour le fichier primaire.</li>
-  <li><strong>Normalisation textuelle :</strong> passage en forme Unicode <code>NFC</code>, suppression des sauts de ligne et espaces multiples, remplacement des points-virgules internes pour garantir un export CSV propre.</li>
-  <li><strong>Harmonisation géographique :</strong> uniformisation des libellés de régions et de provinces (ex. <code>Sous-Massa-Draa</code> et <code>Sous - Massa - Draa</code> unifiés), permettant d'obtenir exactement <strong>16 régions</strong> et <strong>82 provinces</strong> cohérentes.</li>
-  <li><strong>Enrichissement structurel :</strong> ajout de la colonne <code>CYCLE</code> et génération d'une clé primaire unique <code>ID_ETAB</code> (<code>ETAB_00001</code> à <code>ETAB_10331</code>) avant export dans <code>data/etablissements_maroc.csv</code> (UTF-8, séparateur <code>;</code>).</li>
+  <li><strong>Correction de structure :</strong> alignement du nom de la colonne région entre les trois fichiers pour permettre leur fusion sans perte d'information.</li>
+  <li><strong>Normalisation textuelle :</strong> uniformisation des accents et caractères spéciaux, suppression des sauts de ligne et des espaces superflus.</li>
+  <li><strong>Harmonisation géographique :</strong> standardisation des libellés de régions et de provinces (notamment autour des tirets), permettant d'obtenir exactement <strong>16 régions</strong> et <strong>82 provinces</strong> cohérentes.</li>
+  <li><strong>Enrichissement structurel :</strong> ajout du cycle d'enseignement et attribution d'un identifiant unique à chacun des <strong>10 331 établissements</strong> avant l'exportation du jeu consolidé.</li>
 </ul>
 
 <!-- ==================== CHAPITRE 2 ==================== -->
 <div class="page-break"></div>
 <h1>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</h1>
 <p>
-  L'architecture technique repose sur <strong>Apache Spark 3.5.5</strong>. La <code>SparkSession</code> est configurée avec <code>spark.sql.shuffle.partitions = 8</code> (évitant la création de 200 partitions sous-utilisées lors des shuffles) et <code>spark.driver.memory = 2g</code>. Tous les traitements respectent les bonnes pratiques Spark : aucune fonction UDF Python et aucun appel à <code>.collect()</code> sur de gros volumes.
+  L'architecture technique repose sur <strong>Apache Spark</strong> configuré pour un traitement distribué optimisé en mémoire locale. L'ensemble des transformations est exécuté nativement par le moteur Spark afin de maximiser les performances et d'éviter les goulots d'étranglement liés aux transferts de données.
 </p>
 
 <div class="figure">
@@ -545,9 +547,9 @@
       </marker>
     </defs>
     <rect x="8" y="22" width="122" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
-    <text x="69" y="48" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">1. Sources .xls</text>
-    <text x="69" y="64" text-anchor="middle" font-size="8.5" fill="#374151">Fusion Pandas/xlrd</text>
-    <text x="69" y="77" text-anchor="middle" font-size="8.5" fill="#374151">10 331 lignes CSV</text>
+    <text x="69" y="48" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">1. Collecte &amp; ETL</text>
+    <text x="69" y="64" text-anchor="middle" font-size="8.5" fill="#374151">Fusion des 3 sources</text>
+    <text x="69" y="77" text-anchor="middle" font-size="8.5" fill="#374151">10 331 établissements</text>
 
     <line x1="130" y1="58" x2="156" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
@@ -559,33 +561,33 @@
     <line x1="292" y1="58" x2="318" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
     <rect x="322" y="22" width="132" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
-    <text x="388" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">3. Parquet &amp; Ckpt</text>
-    <text x="388" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Enrichissement JVM</text>
-    <text x="388" y="76" text-anchor="middle" font-size="8.5" fill="#374151">has_phone, milieu</text>
+    <text x="388" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">3. Stockage Parquet</text>
+    <text x="388" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Enrichissement temps réel</text>
+    <text x="388" y="76" text-anchor="middle" font-size="8.5" fill="#374151">Joignabilité &amp; Milieu</text>
 
     <line x1="454" y1="58" x2="480" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
     <rect x="484" y="22" width="128" height="72" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
-    <text x="548" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#B45309">4. SQL &amp; MLlib</text>
-    <text x="548" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Catalyst, RANK()</text>
-    <text x="548" y="76" text-anchor="middle" font-size="8.5" fill="#374151">RF &amp; K-Means (k=3)</text>
+    <text x="548" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#B45309">4. Analyse &amp; IA</text>
+    <text x="548" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Spark SQL &amp; Catalyst</text>
+    <text x="548" y="76" text-anchor="middle" font-size="8.5" fill="#374151">Prédiction &amp; K-Means</text>
 
     <line x1="612" y1="58" x2="638" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
 
     <rect x="642" y="22" width="110" height="72" rx="6" fill="#F3F4F6" stroke="#374151" stroke-width="1.5"/>
     <text x="697" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111827">5. Restitution</text>
-    <text x="697" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Dashboard Streamlit</text>
-    <text x="697" y="76" text-anchor="middle" font-size="8.5" fill="#374151">&amp; Databricks</text>
+    <text x="697" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Dashboard Interactif</text>
+    <text x="697" y="76" text-anchor="middle" font-size="8.5" fill="#374151">&amp; Cloud Databricks</text>
   </svg>
   <div class="figure-caption">Figure 1 : Architecture globale du pipeline Big Data (de la donnée brute à l'aide à la décision).</div>
 </div>
 
 <h2>2.1 Ingestion temps réel avec Spark Structured Streaming</h2>
 <p>
-  Afin de simuler une arrivée progressive des données, <code>scripts/stream_simulator.py</code> découpe le jeu consolidé en <strong>21 micro-lots</strong> de 500 lignes déposés dans <code>data/stream_input/</code>. Le pipeline <code>spark_pipeline/streaming_etl.py</code> surveille ce répertoire via <code>spark.readStream</code> en imposant un schéma explicite <code>StructType</code> (interdiction d'utiliser <code>inferSchema</code>).
+  Afin de simuler une arrivée progressive des données en temps réel, le jeu consolidé est découpé en <strong>21 micro-lots</strong> de 500 lignes déposés successivement dans un répertoire surveillé par <strong>Spark Structured Streaming</strong>, avec un schéma de données strictement défini à l'avance pour éviter toute erreur de typage.
 </p>
 <p>
-  Chaque lot est enrichi nativement en JVM via <code>pyspark.sql.functions</code> : calcul du booléen <code>has_phone</code> (<strong>8 628 / 10 331</strong> établissements joignables, soit <strong>83,52 %</strong>) et déduction du <code>milieu</code> (<code>Rural</code> si l'adresse contient <code>DOUAR</code>, <code>COMMUNE RURALE</code>, <code>C.R</code> ou <code>S/S</code>, soit <strong>3 381</strong> établissements / <strong>32,73 %</strong> ; sinon <code>Urbain</code>, soit <strong>6 950</strong> / <strong>67,27 %</strong>). Les résultats sont écrits en <strong>Parquet</strong> avec <strong>checkpointing</strong> dans <code>data/checkpoints/</code>, garantissant une ingestion incrémentale sans doublon.
+  Chaque lot est enrichi automatiquement à la volée : détection de la joignabilité téléphonique (<strong>8 628 / 10 331</strong> établissements joignables, soit <strong>83,52 %</strong>) et déduction du milieu géographique à partir de l'adresse (<strong>3 381</strong> établissements en milieu rural, soit <strong>32,73 %</strong>, contre <strong>6 950</strong> en milieu urbain, soit <strong>67,27 %</strong>). Les données traitées sont enregistrées en format colonnaire compressé avec un mécanisme de journalisation d'avancement (<em>checkpointing</em>), garantissant une ingestion incrémentale sans doublon en cas de reprise.
 </p>
 
 <div class="figure">
@@ -602,16 +604,20 @@
 <div class="page-break"></div>
 <h1>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</h1>
 <p>
-  Les données Parquet nettoyées sont chargées dans une vue temporaire SQL nommée <code>etablissements</code> (<code>spark_pipeline/analytics_sql.py</code>). Trois axes d'analyse décisionnelle ont été implémentés pour éclairer la planification scolaire territoriale.
+  Les données nettoyées sont interrogées via le moteur analytique <strong>Spark SQL</strong> afin de mesurer les déséquilibres territoriaux entre les 16 régions et 82 provinces du Royaume.
 </p>
 
 <h2>3.1 Ratio d'accès au secondaire et classement régional</h2>
 <p>
-  Pour identifier les provinces en déficit d'infrastructures secondaires, nous calculons le ratio <code>(nb_collegial + nb_qualifiant) / nb_primaire</code>. Les provinces rurales affichent les ratios les plus faibles, révélant un goulot d'étranglement entre le primaire et le secondaire :
+  Pour identifier les provinces en déficit d'infrastructures secondaires, nous calculons le ratio d'accès au secondaire (nombre d'établissements collégiaux et qualifiants rapporté au nombre d'écoles primaires). Les provinces rurales affichent les ratios les plus faibles, révélant un goulot d'étranglement entre le primaire et le secondaire :
 </p>
 
 <div class="table-caption">Tableau 2 : Top 5 des provinces les plus déficitaires en secondaire</div>
 <table>
+  <thead>
+    <tr>
+      <th>Rang</th>
+      <th>Région</th>
       <th>Province</th>
       <th>Primaire</th>
       <th>Collégial</th>
@@ -630,7 +636,7 @@
 </table>
 
 <p>
-  En parallèle, une requête analytique basée sur la fonction de fenêtre <code>RANK() OVER (PARTITION BY REGION ORDER BY total_etab DESC)</code> hiérarchise les provinces au sein de chacune des 16 régions.
+  En parallèle, une analyse par fenêtre glissante permet de classer automatiquement les provinces au sein de chacune des 16 régions selon leur nombre total d'établissements.
 </p>
 
 <div class="figure">
@@ -643,22 +649,16 @@
   <div class="figure-caption">Figure 5 : Distribution régionale par cycle (16 régions) et Top 12 des provinces les plus déficitaires.</div>
 </div>
 
-<h2>3.2 Optimisation des plans d'exécution Catalyst</h2>
+<h2>3.2 Optimisation des requêtes par Catalyst</h2>
 <p>
-  L'inspection des plans physiques avec <code>.explain(mode="formatted")</code> (archivée dans <code>rapport/catalyst_plans.txt</code>) démontre le rôle de l'optimiseur <strong>Catalyst</strong> sur les fichiers Parquet :
+  L'analyse des plans d'exécution générés par l'optimiseur <strong>Catalyst</strong> sur le stockage colonnaire confirme la mise en œuvre de deux mécanismes essentiels d'optimisation :
 </p>
-<pre>== Physical Plan ==
-* Project (4) &lt;-&gt; * Filter (3) &lt;-&gt; * ColumnarToRow (2) &lt;-&gt; Scan parquet (1)
-(1) Scan parquet
-Output [6]: [ID_ETAB#0, NOM_ETABLISSENTFR#1, PROVINCE#6, REGION#7, CYCLE#8, milieu#10]
-PushedFilters: [EqualTo(REGION,Sous - Massa - Draa), EqualTo(milieu,Rural)]
-ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,REGION:string,CYCLE:string,milieu:string&gt;</pre>
 <div class="callout">
-  <strong>Analyse Catalyst :</strong>
+  <strong>Analyse des optimisations Catalyst :</strong>
   <ul>
-    <li><strong>Column Pruning (Élagage de colonnes) :</strong> <code>ReadSchema</code> ne charge depuis le disque que les 6 colonnes strictement requises, ignorant les libellés arabes, les adresses et l'horodatage.</li>
-    <li><strong>Predicate Pushdown (Descente de prédicats) :</strong> <code>PushedFilters</code> pousse les filtres <code>REGION</code> et <code>milieu</code> directement au lecteur Parquet pour écarter les <em>row-groups</em> non pertinents avant désérialisation.</li>
-    <li><strong>Shuffle &amp; Fenêtrage :</strong> le classement <code>RANK() OVER</code> s'exécute via un <code>Exchange hashpartitioning(REGION, 8)</code>, suivi d'un tri local (<code>Sort</code>) et de l'opérateur <code>Window</code>.</li>
+    <li><strong>Élagage de colonnes (Column Pruning) :</strong> lors d'une requête ciblée, Spark ne lit depuis le disque que les 6 colonnes strictement nécessaires à l'affichage et au filtrage, en ignorant les colonnes superflues (adresses complètes, libellés en arabe, horodatage).</li>
+    <li><strong>Descente des filtres (Predicate Pushdown) :</strong> les critères géographiques et de milieu sont appliqués directement au niveau de la lecture des fichiers afin d'écarter les blocs de données non pertinents avant leur chargement en mémoire.</li>
+    <li><strong>Répartition optimisée :</strong> les agrégations et le classement régional s'appuient sur un partitionnement réduit et équilibré, limitant les échanges réseau entre nœuds.</li>
   </ul>
 </div>
 
@@ -666,26 +666,30 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
 <div class="page-break"></div>
 <h1>Chapitre 4 — Modélisation Spark MLlib</h1>
 
-<h2>4.1 Classification supervisée du cycle (RandomForestClassifier)</h2>
+<h2>4.1 Classification supervisée du cycle (Forêt Aléatoire)</h2>
 <p>
-  Afin d'automatiser la catégorisation d'un établissement dans son cycle (<code>Primaire</code>, <code>Collegial</code>, <code>Qualifiant</code>), un pipeline <strong>Spark MLlib</strong> enchaîne <code>StringIndexer</code> (avec <code>handleInvalid="keep"</code>), <code>OneHotEncoder</code>, <code>VectorAssembler</code> (incluant <code>has_phone_num</code> et les indicateurs lexicaux <code>kw_lycee</code>, <code>kw_college</code>, <code>kw_ss</code>, <code>kw_ecole</code>) et un modèle <code>RandomForestClassifier</code> (60 arbres, profondeur max 10).
+  Afin d'automatiser la catégorisation d'un établissement dans son cycle d'enseignement (Primaire, Collégial ou Qualifiant), une chaîne d'apprentissage supervisé a été construite avec <strong>Spark MLlib</strong>. Le modèle exploite la région, la province, le milieu, la joignabilité téléphonique ainsi que les indices lexicaux présents dans le nom de l'établissement.
 </p>
 <p>
-  Entraîné sur <strong>8 322 établissements</strong> (80 %) et évalué sur <strong>2 009 établissements</strong> (20 %), le modèle obtient une <strong>Accuracy de 78,20 %</strong> et un <strong>Weighted F1-score de 72,16 %</strong>, avec un rappel de <strong>100 %</strong> sur la classe <code>Primaire</code> (1 475 / 1 475).
+  Entraîné sur <strong>8 322 établissements</strong> (80 %) et évalué sur <strong>2 009 établissements</strong> (20 %), le modèle par forêt aléatoire (60 arbres) obtient une <strong>Accuracy de 78,20 %</strong> et un <strong>Weighted F1-score de 72,16 %</strong>, avec un rappel de <strong>100 %</strong> sur la classe Primaire (1 475 / 1 475).
 </p>
 
 <div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig4_confusion_matrix.png" alt="Matrice de confusion RandomForest" style="max-width: 62%;">
-  <div class="figure-caption">Figure 6 : Matrice de confusion du modèle RandomForestClassifier sur le jeu de test (N = 2 009).</div>
+  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig4_confusion_matrix.png" alt="Matrice de confusion du modèle de classification" style="max-width: 62%;">
+  <div class="figure-caption">Figure 6 : Matrice de confusion du modèle de classification sur le jeu de test (N = 2 009).</div>
 </div>
 
 <h2>4.2 Segmentation des 82 provinces par K-Means (k = 3)</h2>
 <p>
-  Pour regrouper les territoires selon leur structure scolaire, les variables <code>nb_primaire</code>, <code>nb_collegial</code>, <code>nb_qualifiant</code> et <code>ratio_secondaire_primaire</code> sont standardisées (<code>StandardScaler</code>) puis segmentées par <code>KMeans</code> (<code>k = 3</code>). Le modèle obtient un <strong>Score Silhouette de 0,5121</strong> et dégage trois profils décisionnels exploitables :
+  Pour regrouper les territoires selon leur structure scolaire, les indicateurs provinciaux (effectifs par cycle et ratio d'accès au secondaire) sont standardisés puis segmentés par l'algorithme <strong>K-Means</strong> en 3 groupes. Le modèle obtient un <strong>Score Silhouette de 0,5121</strong> et dégage trois profils décisionnels exploitables :
 </p>
 
 <div class="table-caption">Tableau 3 : Profils décisionnels des 82 provinces issus de K-Means (k=3)</div>
 <table>
+  <thead>
+    <tr>
+      <th>Cluster</th>
+      <th>Profil décisionnel</th>
       <th>Provinces</th>
       <th>Moy. total étab.</th>
       <th>Moy. ratio sec.</th>
@@ -710,7 +714,7 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
 
 <h2>5.1 Simulateur interactif MLlib en cascade</h2>
 <p>
-  L'application web <code>app/dashboard.py</code> permet aux utilisateurs non techniques d'explorer les résultats Spark SQL et de tester le modèle de classification sauvegardé (<code>models/rf_cycle_model</code>). Un sélecteur en cascade (<strong>Région &rarr; Province &rarr; Établissement</strong>) filtre dynamiquement le catalogue des établissements, détecte automatiquement le milieu (<code>Urbain</code> / <code>Rural</code>) et affiche le cycle prédit accompagné des probabilités par classe.
+  L'application web interactive permet aux décideurs d'explorer les indicateurs territoriaux et de tester le modèle prédictif sans aucune compétence technique. Un sélecteur en cascade (<strong>Région &rarr; Province &rarr; Établissement</strong>) filtre dynamiquement le catalogue des établissements, détecte automatiquement le milieu (Urbain / Rural) et affiche le cycle prédit accompagné des probabilités par classe.
 </p>
 
 <div class="figure">
@@ -720,30 +724,30 @@ ReadSchema: struct&lt;ID_ETAB:string,NOM_ETABLISSENTFR:string,PROVINCE:string,RE
 
 <h2>5.2 Déploiement multi-environnements &amp; Databricks</h2>
 <p>
-  Le projet est versionné sur GitHub (<code>hdi2jefu-sudo/precessusbigdata</code>) et configuré pour un déploiement immédiat dans trois environnements :
+  Le projet est structuré et configuré pour un déploiement immédiat dans plusieurs environnements :
 </p>
 <ul>
-  <li><strong>Streamlit Community Cloud :</strong> déploiement direct depuis GitHub grâce aux fichiers <code>requirements.txt</code> (incluant <code>setuptools</code> pour la compatibilité Python 3.12+) et <code>packages.txt</code> (<code>default-jre</code>).</li>
-  <li><strong>Conteneurisation Docker :</strong> image autonome définie dans <code>Dockerfile</code> embarquant Python 3.11, OpenJDK et Streamlit sur le port <code>8501</code>.</li>
-  <li><strong>Databricks Cloud :</strong> transposition complète du pipeline Spark (Structured Streaming, SQL, Catalyst et MLlib) au format natif Databricks dans <code>notebooks/Databricks_Version.py</code>.</li>
+  <li><strong>Hébergement Cloud interactif :</strong> déploiement direct en ligne du tableau de bord avec gestion automatisée de l'environnement d'exécution Java et Python.</li>
+  <li><strong>Conteneurisation :</strong> empaquetage complet dans une image autonome prête à être exécutée sur n'importe quel serveur.</li>
+  <li><strong>Environnement Cloud Spark (Databricks) :</strong> mise à disposition d'une version unifiée prête à être importée et exécutée sur un cluster Databricks.</li>
 </ul>
 
 <!-- ==================== CONCLUSION & WEBOGRAPHIE ==================== -->
 <div class="page-break"></div>
 <h1>Conclusion générale &amp; Perspectives</h1>
 <p>
-  Ce projet a permis de concevoir et d'exécuter de bout en bout une chaîne décisionnelle Big Data complète sous <strong>Apache Spark</strong> appliquée au réseau scolaire public marocain. En partant de fichiers hétérogènes du MENPS, nous avons démontré la capacité de <strong>Spark Structured Streaming</strong> à ingérer des micro-lots de manière incrémentale et tolérante aux pannes (Parquet + <em>checkpointing</em>), puis exploité <strong>Spark SQL</strong> et son optimiseur <strong>Catalyst</strong> pour mettre en lumière les provinces déficitaires en collèges et lycées (telles que Chichaoua, Sidi Ifni ou Al Haouz).
+  Ce projet a permis de concevoir et d'exécuter de bout en bout une chaîne décisionnelle Big Data complète sous <strong>Apache Spark</strong> appliquée au réseau scolaire public marocain. En partant de fichiers hétérogènes du MENPS, nous avons démontré l'efficacité d'une ingestion incrémentale en temps réel tolérante aux pannes, puis exploité l'analyse décisionnelle optimisée par <strong>Catalyst</strong> pour mettre en lumière les provinces déficitaires en collèges et lycées (telles que Chichaoua, Sidi Ifni ou Al Haouz).
 </p>
 <p>
-  Sur le plan prédictif, l'utilisation de <strong>Spark MLlib</strong> a abouti à un modèle <code>RandomForestClassifier</code> opérationnel (78,20 % d'exactitude) et à une segmentation <code>KMeans</code> pertinente des 82 provinces (Score Silhouette de 0,5121), offrant aux décideurs une base objective pour orienter les investissements éducatifs.
+  Sur le plan prédictif, l'utilisation de <strong>Spark MLlib</strong> a abouti à un modèle de classification opérationnel (78,20 % d'exactitude) et à une segmentation pertinente des 82 provinces (Score Silhouette de 0,5121), offrant aux décideurs une base objective pour orienter les investissements éducatifs.
 </p>
 
 <h2>Limites et perspectives d'évolution</h2>
 <ul>
   <li><strong>Actualisation du découpage administratif :</strong> intégrer une table de correspondance entre les 16 anciennes régions des fichiers MENPS et les 12 régions administratives actuelles.</li>
   <li><strong>Données de capacité et géolocalisation :</strong> enrichir le jeu de données avec les effectifs d'élèves, le nombre de salles et les coordonnées GPS afin de calculer la surcharge réelle et l'accessibilité géographique en milieu rural.</li>
-  <li><strong>Modélisation NLP avancée :</strong> utiliser <code>Tokenizer</code>, <code>HashingTF</code> et <code>IDF</code> sur les noms français et arabes pour mieux discriminer les collèges et lycées portant des noms de personnalités.</li>
-  <li><strong>Industrialisation temps réel :</strong> connecter <code>spark.readStream</code> à un broker <strong>Apache Kafka</strong> et stocker les tables analytiques sous <strong>Delta Lake</strong>.</li>
+  <li><strong>Enrichissement sémantique :</strong> exploiter des techniques avancées de traitement automatique du langage sur les noms français et arabes pour mieux distinguer les collèges et lycées portant des noms de personnalités.</li>
+  <li><strong>Industrialisation temps réel :</strong> connecter le pipeline d'ingestion à un bus de messages distribué en continu et à un lac de données transactionnel dans le cloud.</li>
 </ul>
 
 <div class="page-break"></div>
