@@ -425,7 +425,9 @@ def build_html_report() -> None:
     page-break-inside: avoid;
   }}
   .figure img {{
-    max-width: 100%;
+    max-width: 92%;
+    max-height: 72mm;
+    width: auto;
     height: auto;
     border: 1px solid #CBD5E1;
     border-radius: 3px;
@@ -449,7 +451,9 @@ def build_html_report() -> None:
     text-align: center;
   }}
   .two-cols img {{
-    width: 100%;
+    max-width: 100%;
+    max-height: 62mm;
+    width: auto;
     height: auto;
     border: 1px solid #CBD5E1;
     border-radius: 3px;
@@ -680,7 +684,7 @@ def build_html_report() -> None:
   Lors de l'ingestion, deux indicateurs métier sont calculés en temps réel directement par le moteur distribué : la <strong>joignabilité téléphonique</strong> (vérifiant la présence d'un numéro valide, atteignant <strong>83,52 %</strong> au niveau national) et le <strong>milieu géographique</strong> (identifié comme rural lorsque l'adresse mentionne un douar, une commune rurale ou un secteur scolaire rural, soit <strong>32,73 %</strong> des établissements). Le stockage s'effectue au format colonnaire compressé avec un suivi persistant de l'état d'avancement, permettant d'ajouter de nouveaux lots à tout moment sans jamais retraiter les précédents.
 </p>
 <div class="figure">
-  <img src="{ui_tab1_uri}" alt="Capture Onglet 1 - Monitoring Streaming" style="max-width: 86%;">
+  <img src="{ui_tab1_uri}" alt="Capture Onglet 1 - Monitoring Streaming">
   <div class="figure-caption">Figure 3 : Supervision du flux temps réel et des indicateurs nationaux dans l'interface web (Onglet 1).</div>
 </div>
 
@@ -717,7 +721,7 @@ def build_html_report() -> None:
   Ces cinq provinces, majoritairement rurales (jusqu'à 76,44 % à Chichaoua), présentent les ratios les plus critiques et constituent des cibles prioritaires pour la construction de nouveaux collèges et lycées. À l'inverse, les préfectures urbaines telles qu'Aïn Chock (ratio 0,8000) ou Skhirate-Témara (0,7436) affichent une couverture secondaire nettement plus dense. Un classement complet hiérarchise également chaque province au sein de sa région.
 </p>
 <div class="figure">
-  <img src="{fig2_uri}" alt="Distribution régionale et Top 12 provinces déficitaires">
+  <img src="{fig2_uri}" alt="Distribution régionale et Top 12 provinces déficitaires" style="max-height: 54mm;">
   <div class="figure-caption">Figure 4 : Répartition des établissements sur les 16 régions et Top 12 des provinces les plus déficitaires en secondaire.</div>
 </div>
 
@@ -741,7 +745,7 @@ def build_html_report() -> None:
 </p>
 <div class="two-cols">
   <div class="col" style="flex: 1.05;">
-    <img src="{fig4_uri}" alt="Matrice de confusion Forêt Aléatoire">
+    <img src="{fig4_uri}" alt="Matrice de confusion Forêt Aléatoire" style="max-height: 42mm;">
   </div>
   <div class="col" style="flex: 0.95; text-align: left; padding-top: 8px;">
     <p><strong>Performances mesurées sur le jeu de test :</strong></p>
@@ -778,8 +782,8 @@ def build_html_report() -> None:
     <tr><td><strong>2</strong></td><td><strong>Pôles urbains &amp; fort accès secondaire</strong></td><td>19</td><td>56,21</td><td>0,6799</td><td>4,42 %</td></tr>
   </tbody>
 </table>
-<div class="figure">
-  <img src="{fig3_uri}" alt="Segmentation K-Means des 82 provinces" style="max-width: 90%;">
+<div class="figure" style="margin: 4px 0 4px 0;">
+  <img src="{fig3_uri}" alt="Segmentation K-Means des 82 provinces" style="max-height: 43mm;">
   <div class="figure-caption">Figure 6 : Typologie des 82 provinces issues du clustering K-Means (k = 3, Score Silhouette = 0,5121).</div>
 </div>
 
@@ -792,7 +796,7 @@ def build_html_report() -> None:
   L'ensemble des résultats analytiques et des modèles d'intelligence artificielle est intégré au sein d'une application web interactive accessible depuis un navigateur. Le premier onglet assure le suivi et le déclenchement en direct de l'ingestion temps réel, tandis que le deuxième onglet (Figure 7) restitue les analyses territoriales, le classement régional des provinces et le palmarès des zones les plus déficitaires.
 </p>
 <div class="figure">
-  <img src="{ui_tab2_uri}" alt="Capture Onglet 2 - Analyse Spark SQL" style="max-width: 84%;">
+  <img src="{ui_tab2_uri}" alt="Capture Onglet 2 - Analyse Spark SQL">
   <div class="figure-caption">Figure 7 : Onglet d'analyse décisionnelle territoriale (répartition régionale, provinces déficitaires et classement).</div>
 </div>
 
