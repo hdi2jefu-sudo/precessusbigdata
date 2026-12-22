@@ -2,47 +2,27 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>Rapport de Projet - Processus Décisionnel Big Data (EMSI)</title>
+<title>Processus Décisionnel Big Data — Réseau Scolaire Public Marocain (MENPS)</title>
 <style>
   @page {
     size: A4;
-    margin: 23mm 18mm 22mm 18mm;
-    @top-left {
-      content: "EMSI — Filière Intelligence Artificielle & Data";
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 8pt;
-      color: #6B7280;
-      border-bottom: 0.5pt solid #D1D5DB;
-      padding-bottom: 3pt;
-    }
+    margin: 20mm 18mm 20mm 18mm;
     @top-right {
-      content: "Processus Décisionnel Big Data";
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 8pt;
-      color: #007A3D;
-      font-weight: 600;
-      border-bottom: 0.5pt solid #D1D5DB;
-      padding-bottom: 3pt;
-    }
-    @bottom-left {
-      content: "Mokadami Zouhair & Mhamdi Alaoui Hamza — Année 2026/2027";
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 8pt;
-      color: #6B7280;
+      content: "Processus Décisionnel Big Data — Réseau Scolaire Public Marocain (MENPS)";
+      font-family: "Georgia", serif;
+      font-size: 8.2pt;
+      color: #4B5563;
     }
     @bottom-right {
-      content: "Page " counter(page) " / " counter(pages);
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 8pt;
+      content: "Page " counter(page);
+      font-family: "Georgia", serif;
+      font-size: 8.5pt;
       color: #374151;
-      font-weight: 600;
     }
   }
   @page :first {
-    margin: 15mm 18mm 15mm 18mm;
-    @top-left { content: none; }
+    margin: 18mm 18mm 18mm 18mm;
     @top-right { content: none; }
-    @bottom-left { content: none; }
     @bottom-right { content: none; }
   }
   * {
@@ -51,568 +31,472 @@
   body {
     font-family: "Georgia", "Times New Roman", serif;
     color: #1F2937;
-    line-height: 1.6;
-    font-size: 10.5pt;
+    line-height: 1.52;
+    font-size: 10.1pt;
     margin: 0;
     padding: 0;
   }
-  h1, h2, h3, .sans, .toc-box, table, .kpi-grid, .figure-caption {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  }
 
-  /* PAGE DE GARDE */
+  /* PAGE DE GARDE (MODELE EXACT) */
   .cover-page {
     page-break-after: always;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    min-height: 262mm;
-    text-align: center;
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  }
-  .cover-header {
-    display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    min-height: 256mm;
+    text-align: center;
+    padding: 10mm 6mm;
+  }
+  .cover-top {
     width: 100%;
-    padding-bottom: 8mm;
-    border-bottom: 1.5pt solid #007A3D;
   }
-  .logo-left {
-    text-align: left;
-  }
-  .logo-left img {
-    height: 70px;
-    width: auto;
-    object-fit: contain;
-  }
-  .logo-right {
-    text-align: right;
-  }
-  .logo-right img {
+  .cover-logo {
     height: 62px;
     width: auto;
-    object-fit: contain;
+    margin-bottom: 10px;
   }
-
-  .cover-center {
-    margin: auto 0;
-    padding: 6mm 0;
-  }
-  .school-name {
-    font-size: 14.5pt;
+  .cover-school {
+    font-size: 11.5pt;
     font-weight: 700;
-    color: #111827;
-    margin-bottom: 5px;
-  }
-  .filiere {
-    font-size: 11pt;
-    color: #374151;
-    margin-bottom: 18mm;
-  }
-  .report-label {
-    font-size: 21pt;
-    font-weight: 800;
     color: #007A3D;
-    letter-spacing: 1.2px;
-    margin-bottom: 9mm;
+    letter-spacing: 0.3px;
   }
-  .project-title {
-    font-size: 18.5pt;
-    font-weight: 800;
-    color: #111827;
-    line-height: 1.35;
-    margin-bottom: 6mm;
-  }
-  .project-subtitle {
-    font-size: 11.5pt;
-    color: #374151;
-    font-weight: 500;
-    margin-bottom: 5mm;
-  }
-  .module-name {
-    font-size: 11pt;
-    color: #4B5563;
-    margin-bottom: 20mm;
-  }
-  .authors-block {
-    font-size: 11.5pt;
-    color: #111827;
-    line-height: 1.85;
-  }
-  .cover-footer {
+  .cover-year {
     font-size: 10.5pt;
     font-weight: 700;
-    color: #111827;
-    padding-top: 6mm;
-    border-top: 1pt solid #E5E7EB;
+    color: #007A3D;
+    margin-top: 3px;
+  }
+  .cover-rule {
+    width: 42%;
+    height: 2px;
+    background-color: #1E3A5F;
+    margin: 14px auto 0 auto;
+  }
+  .cover-middle {
+    margin: auto 0;
+    padding: 8mm 0;
+  }
+  .cover-title {
+    font-size: 27pt;
+    font-weight: 800;
+    color: #1E3A5F;
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+  .cover-subtitle {
+    font-size: 11.5pt;
+    color: #1F2937;
+    line-height: 1.6;
+    max-width: 88%;
+    margin: 0 auto;
+  }
+  .authors-box {
+    width: 88%;
+    margin: 18mm auto 0 auto;
+    background: #F8FAFC;
+    border-top: 2px solid #007A3D;
+    border-bottom: 2px solid #007A3D;
+    padding: 14px 20px;
+  }
+  .authors-label {
+    font-size: 9.5pt;
+    color: #374151;
+    margin-bottom: 4px;
+  }
+  .authors-names {
+    font-size: 12pt;
+    font-weight: 800;
+    color: #1E3A5F;
+    letter-spacing: 0.3px;
+  }
+  .cover-bottom {
+    font-size: 10pt;
+    color: #4B5563;
   }
 
-  /* STRUCTURE ACADEMIQUE */
+  /* TITRES & TYPOGRAPHIE */
   .page-break {
     page-break-before: always;
   }
   h1 {
-    color: #007A3D;
-    font-size: 15pt;
-    border-bottom: 2px solid #007A3D;
+    font-family: "Georgia", serif;
+    color: #1E3A5F;
+    font-size: 16pt;
+    border-bottom: 1.8px solid #007A3D;
     padding-bottom: 4px;
-    margin-top: 8px;
-    margin-bottom: 12px;
+    margin-top: 0;
+    margin-bottom: 10px;
     page-break-after: avoid;
   }
   h2 {
-    color: #111827;
-    font-size: 12pt;
-    margin-top: 14px;
-    margin-bottom: 6px;
+    font-family: "Georgia", serif;
+    color: #007A3D;
+    font-size: 11.8pt;
+    margin-top: 12px;
+    margin-bottom: 5px;
     page-break-after: avoid;
   }
   p {
     text-align: justify;
     margin-top: 0;
-    margin-bottom: 9px;
+    margin-bottom: 8px;
   }
   ul {
-    margin-top: 4px;
-    margin-bottom: 10px;
-    padding-left: 22px;
+    margin-top: 3px;
+    margin-bottom: 8px;
+    padding-left: 20px;
   }
   li {
-    margin-bottom: 5px;
+    margin-bottom: 4px;
     text-align: justify;
   }
-  code {
-    font-family: "Menlo", "Consolas", monospace;
-    font-size: 9pt;
-    background: #F3F4F6;
-    padding: 1px 4px;
-    border-radius: 3px;
-    color: #111827;
-  }
 
-  .abstract-box {
-    background: #F9FAFB;
-    border: 1px solid #E5E7EB;
-    border-left: 4px solid #007A3D;
-    padding: 14px 16px;
-    border-radius: 4px;
-    margin-bottom: 16px;
+  /* ENCADRE MOTS-CLES */
+  .keywords-box {
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #1E3A5F;
+    padding: 9px 14px;
+    font-size: 9.2pt;
+    margin-top: 12px;
     page-break-inside: avoid;
   }
-  .abstract-title {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-weight: 700;
-    color: #007A3D;
-    font-size: 11pt;
-    margin-bottom: 6px;
-  }
-  .keywords {
-    font-size: 9.2pt;
-    color: #374151;
+
+  /* SOMMAIRE PROFESSIONNEL AVEC POINTILLES */
+  .toc-list {
     margin-top: 8px;
   }
-
-  .toc-box {
-    background: #F9FAFB;
-    border: 1px solid #E5E7EB;
-    border-left: 4px solid #007A3D;
-    padding: 12px 16px;
-    border-radius: 4px;
-    margin-bottom: 16px;
-  }
-  .toc-item {
+  .toc-row {
     display: flex;
-    justify-content: space-between;
-    padding: 5px 0;
-    border-bottom: 1px dashed #D1D5DB;
-    font-size: 9.8pt;
+    align-items: baseline;
+    margin-bottom: 5px;
+    font-size: 10pt;
   }
-  .toc-item:last-child {
-    border-bottom: none;
-  }
-  .toc-sub {
+  .toc-row.sub {
     padding-left: 22px;
-    font-size: 9.2pt;
+    font-size: 9.3pt;
     color: #374151;
+    margin-bottom: 3.5px;
   }
-  .table-caption {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 9pt;
+  .toc-title {
+    white-space: nowrap;
+  }
+  .toc-row.main .toc-title {
     font-weight: 700;
-    color: #1F2937;
-    margin-top: 10px;
-    margin-bottom: 4px;
-    page-break-after: avoid;
+    color: #111827;
   }
-
-  .kpi-grid {
-    display: flex;
-    gap: 10px;
-    margin: 12px 0 14px 0;
-    page-break-inside: avoid;
-  }
-  .kpi-card {
+  .toc-dots {
     flex: 1;
-    background: #F0FDF4;
-    border: 1px solid #BBF7D0;
-    border-top: 3px solid #007A3D;
-    border-radius: 4px;
-    padding: 10px;
-    text-align: center;
+    border-bottom: 1px dotted #9CA3AF;
+    margin: 0 6px;
   }
-  .kpi-val {
-    font-size: 14pt;
-    font-weight: 800;
-    color: #007A3D;
-  }
-  .kpi-lbl {
-    font-size: 8.3pt;
-    color: #374151;
-    margin-top: 2px;
+  .toc-page {
+    font-weight: 600;
+    color: #1E3A5F;
+    min-width: 18px;
+    text-align: right;
   }
 
+  /* TABLEAUX BLEU MARINE */
   table {
     width: 100%;
     border-collapse: collapse;
-    margin: 10px 0 14px 0;
-    font-size: 8.8pt;
+    margin: 8px 0 12px 0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 8.7pt;
     page-break-inside: avoid;
   }
   th {
-    background-color: #007A3D;
+    background-color: #1E3A5F;
     color: #FFFFFF;
     text-align: left;
-    padding: 7px 8px;
+    padding: 6px 8px;
     font-weight: 700;
   }
   td {
-    padding: 6px 8px;
-    border-bottom: 1px solid #E5E7EB;
+    padding: 5.5px 8px;
+    border-bottom: 1px solid #E2E8F0;
   }
   tr:nth-child(even) td {
-    background-color: #F9FAFB;
+    background-color: #F8FAFC;
   }
 
+  /* FIGURES & CAPTURES */
   .figure {
     text-align: center;
-    margin: 12px 0 14px 0;
+    margin: 8px 0 10px 0;
     page-break-inside: avoid;
   }
   .figure img {
     max-width: 100%;
     height: auto;
-    border: 1px solid #D1D5DB;
-    border-radius: 4px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    border: 1px solid #CBD5E1;
+    border-radius: 3px;
   }
   .figure-caption {
     font-size: 8.6pt;
-    color: #4B5563;
+    color: #374151;
     font-style: italic;
-    margin-top: 5px;
+    margin-top: 4px;
   }
 
-  .callout {
-    background: #F9FAFB;
-    border-left: 4px solid #007A3D;
-    padding: 10px 14px;
-    margin: 10px 0;
-    font-size: 9.5pt;
+  .two-cols {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin: 8px 0 10px 0;
     page-break-inside: avoid;
   }
-  pre {
-    background: #111827;
-    color: #E5E7EB;
-    padding: 10px 12px;
-    border-radius: 4px;
-    font-size: 7.8pt;
-    line-height: 1.4;
-    overflow-x: auto;
-    white-space: pre-wrap;
-    page-break-inside: avoid;
+  .two-cols .col {
+    flex: 1;
+    text-align: center;
+  }
+  .two-cols img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #CBD5E1;
+    border-radius: 3px;
   }
 </style>
 </head>
 <body>
 
-<!-- ==================== PAGE DE GARDE ==================== -->
+<!-- ==================== PAGE 1 : PAGE DE GARDE ==================== -->
 <div class="cover-page">
-  <div class="cover-header">
-    <!-- Logo EMSI en haut a GAUCHE -->
-    <div class="logo-left">
-      <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/logo-emsi.webp" alt="Logo EMSI">
+  <div class="cover-top">
+    <img class="cover-logo" src="file:///Users/zouhair/Documents/processus_bigdata/rapport/logo-emsi.webp" alt="Logo EMSI">
+    <div class="cover-school">ÉCOLE MAROCAINE DES SCIENCES DE L'INGÉNIEUR</div>
+    <div class="cover-year">Année Universitaire 2026 / 2027</div>
+    <div class="cover-rule"></div>
+  </div>
+
+  <div class="cover-middle">
+    <div class="cover-title">Processus Décisionnel Big Data</div>
+    <div class="cover-subtitle">
+      Chaîne de Traitement Complète pour l'Analyse et la Prédiction du Réseau Scolaire Public Marocain (MENPS) :<br>
+      Harmonisation des Données, Ingestion Temps Réel, Analyse Décisionnelle,<br>
+      Apprentissage Automatique et Restitution Interactive
     </div>
-    <!-- Logo HONORIS en haut a DROITE -->
-    <div class="logo-right">
-      <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/Honoris_United_Universities%27_Logo.jpg" alt="Logo Honoris United Universities">
+
+    <div class="authors-box">
+      <div class="authors-label">Réalisé par :</div>
+      <div class="authors-names">MOKADAMI Zouhair &nbsp;&amp;&nbsp; MHAMDI ALAOUI Hamza</div>
     </div>
   </div>
 
-  <div class="cover-center">
-    <div class="school-name">École Marocaine des Sciences de l'Ingénieur</div>
-    <div class="filiere">Filière : Intelligence Artificielle &amp; Data (5<sup>e</sup> année)</div>
-
-    <div class="report-label">RAPPORT DE PROJET</div>
-
-    <div class="project-title">
-      Processus Décisionnel Big Data :<br>
-      Analyse et Prédiction du Réseau Scolaire Public Marocain
-    </div>
-    <div class="project-subtitle">
-      Apache Spark (Structured Streaming, Spark SQL, Catalyst, MLlib) &amp; Dashboard Streamlit
-    </div>
-    <div class="module-name">Module : Processus décisionnel Big Data</div>
-
-    <div class="authors-block">
-      <strong>Réalisé par :</strong><br>
-      Mokadami Zouhair<br>
-      Mhamdi Alaoui Hamza
-    </div>
-  </div>
-
-  <div class="cover-footer">Année universitaire : 2026–2027</div>
+  <div class="cover-bottom">Décembre 2026</div>
 </div>
 
-<!-- ==================== REMERCIEMENTS ==================== -->
-<h1>Remerciements</h1>
-<p>
-  Nous tenons tout d'abord à exprimer notre profonde gratitude à notre professeur encadrant du module <strong>Processus décisionnel Big Data</strong> à l'<strong>École Marocaine des Sciences de l'Ingénieur (EMSI)</strong>, pour la qualité de son enseignement, ses conseils avisés tout au long des travaux pratiques et son accompagnement dans la maîtrise des architectures distribuées sous Apache Spark.
-</p>
-<p>
-  Nos remerciements s'adressent également à l'ensemble du corps professoral et administratif de la filière <strong>Intelligence Artificielle &amp; Data</strong>, qui nous fournit les bases théoriques et techniques indispensables pour mener à bien des projets d'ingénierie à forte valeur ajoutée.
-</p>
-<p>
-  Enfin, nous remercions nos familles et nos collègues de promotion pour leur soutien constant, leur esprit d'entraide et les échanges constructifs qui ont contribué à l'aboutissement de ce travail.
-</p>
-
-<!-- ==================== RESUME (PAGE DEDIEE) ==================== -->
-<div class="page-break"></div>
+<!-- ==================== PAGE 2 : RESUME ==================== -->
 <h1>Résumé</h1>
-
-<div class="abstract-box">
-  <p>
-    La planification des infrastructures scolaires publiques au Maroc exige une vision consolidée et actualisée de l'offre éducative sur l'ensemble du territoire national. Ce projet met en œuvre une architecture décisionnelle Big Data de bout en bout basée sur <strong>Apache Spark</strong>, exploitant les données ouvertes officielles du Ministère de l'Éducation Nationale, du Préscolaire et des Sports (MENPS) issues du portail national des données ouvertes.
-  </p>
-  <p>
-    Après une phase d'harmonisation de <strong>10 331 établissements</strong> répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont ingérées en temps réel simulé par flux continu sécurisé vers un stockage colonnaire optimisé. La couche analytique décisionnelle permet d'évaluer le ratio d'accès au secondaire et d'établir un classement régional des provinces, tout en tirant parti des mécanismes d'optimisation de Spark (élagage des colonnes et filtrage anticipé à la lecture).
-  </p>
-  <p>
-    Enfin, deux modèles d'apprentissage automatique sont entraînés : un modèle de classification par forêt aléatoire atteignant <strong>78,20 %</strong> d'exactitude pour prédire le cycle d'enseignement, et une segmentation K-Means en trois profils (Score Silhouette de <strong>0,5121</strong>) regroupant les provinces selon leurs besoins en infrastructures. L'ensemble est restitué dans un tableau de bord interactif ainsi que dans un environnement cloud Spark.
-  </p>
-  <div class="keywords"><strong>Mots-clés :</strong> Big Data, Apache Spark, Traitement temps réel, Analyse décisionnelle, Machine Learning, Aide à la décision, MENPS Maroc.</div>
+<p>
+  La planification équitable des infrastructures scolaires publiques au Maroc constitue un enjeu stratégique majeur pour réduire les disparités territoriales entre zones urbaines et rurales. Bien que le Ministère de l'Éducation Nationale, du Préscolaire et des Sports (MENPS) publie les listes officielles des établissements scolaires publics sur le portail national des données ouvertes, ces informations sont diffusées sous forme de fichiers distincts par cycle d'enseignement, présentant des hétérogénéités de structure, de formatage et d'encodage qui freinent leur exploitation décisionnelle directe.
+</p>
+<p>
+  Ce rapport présente la conception, l'évaluation expérimentale et la mise en œuvre d'une chaîne complète de traitement Big Data basée sur <strong>Apache Spark</strong>. Après un audit et une phase d'harmonisation de <strong>10 331 établissements publics</strong> (7 574 écoles primaires, 1 753 collèges et 1 004 lycées qualifiants) répartis sur <strong>16 régions</strong> et <strong>82 provinces</strong>, les données sont soumises à une ingestion temps réel simulée par micro-lots avec schéma strict et reprise tolérante aux pannes vers un stockage colonnaire optimisé.
+</p>
+<p>
+  Sur le plan analytique, le moteur décisionnel calcule la répartition territoriale par cycle et par milieu (67,27 % urbain contre 32,73 % rural), évalue le ratio d'accès au secondaire par province pour identifier les zones déficitaires prioritaires (telles que Chichaoua avec un ratio de 0,1576 ou Sidi Ifni avec 0,1667), et établit un classement régional hiérarchisé tout en bénéficiant de l'élagage de colonnes et du filtrage anticipé à la lecture.
+</p>
+<p>
+  Enfin, la couche d'intelligence artificielle déploie deux modèles complémentaires : un modèle de classification supervisée par forêt aléatoire atteignant <strong>78,20 %</strong> d'exactitude (et 100 % de rappel sur le primaire) pour prédire automatiquement le cycle d'un établissement, et une segmentation non supervisée par K-Means en trois profils (Score Silhouette de <strong>0,5121</strong>) classant les 82 provinces selon leurs besoins en infrastructures. L'ensemble est restitué dans une application web interactive à trois onglets et transposé dans un environnement cloud Spark.
+</p>
+<div class="keywords-box">
+  <strong>Mots-clés :</strong> Processus décisionnel, Big Data, Apache Spark, Temps réel, Stockage colonnaire, Analyse territoriale, Apprentissage automatique, Forêt aléatoire, Segmentation K-Means, MENPS Maroc.
 </div>
 
-<!-- ==================== ABSTRACT (PAGE DEDIEE) ==================== -->
+<!-- ==================== PAGE 3 : ABSTRACT ==================== -->
 <div class="page-break"></div>
 <h1>Abstract</h1>
-
-<div class="abstract-box">
-  <p>
-    Planning public school infrastructure in Morocco requires a unified, data-driven view of educational coverage across all regions and provinces. This project implements an end-to-end Big Data decision-support pipeline powered by <strong>Apache Spark</strong>, leveraging official open datasets published by the Ministry of National Education (MENPS) on Morocco's national open data portal.
-  </p>
-  <p>
-    Following schema harmonization of <strong>10,331 public schools</strong> spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time with strict schema enforcement and fault-tolerant recovery into columnar storage. Analytical queries compute secondary-school access ratios and regional rankings, benefiting from Spark's native query optimization (column pruning and predicate pushdown).
-  </p>
-  <p>
-    In the machine learning layer, a Random Forest classifier (<strong>78.20%</strong> accuracy) predicts the school cycle and a K-Means clustering model (k=3, Silhouette score <strong>0.5121</strong>) groups provinces into three actionable profiles. Results are exposed through an interactive decision-support dashboard alongside a cloud-ready notebook.
-  </p>
-  <div class="keywords"><strong>Keywords:</strong> Big Data, Apache Spark, Real-time Streaming, Decision Support, Machine Learning, Clustering, MENPS Morocco.</div>
-</div>
-
-<!-- ==================== TABLE DES MATIERES (PAGE DEDIEE) ==================== -->
-<div class="page-break"></div>
-<h1>Table des matières</h1>
-<div class="toc-box">
-  <div class="toc-item"><span><strong>Remerciements</strong></span><span>2</span></div>
-  <div class="toc-item"><span><strong>Résumé</strong></span><span>3</span></div>
-  <div class="toc-item"><span><strong>Abstract</strong></span><span>4</span></div>
-  <div class="toc-item"><span><strong>Table des matières</strong></span><span>5</span></div>
-  <div class="toc-item"><span><strong>Liste des figures</strong></span><span>6</span></div>
-  <div class="toc-item"><span><strong>Liste des tableaux</strong></span><span>7</span></div>
-  <div class="toc-item"><span><strong>Introduction générale</strong></span><span>8</span></div>
-  <div class="toc-item"><span><strong>Chapitre 1 — Données Officielles &amp; Préparation ETL</strong></span><span>9</span></div>
-  <div class="toc-item toc-sub"><span>1.1 Pipeline de nettoyage et d'harmonisation</span><span>9</span></div>
-  <div class="toc-item"><span><strong>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</strong></span><span>10</span></div>
-  <div class="toc-item toc-sub"><span>2.1 Ingestion temps réel avec Spark Structured Streaming</span><span>10</span></div>
-  <div class="toc-item"><span><strong>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</strong></span><span>12</span></div>
-  <div class="toc-item toc-sub"><span>3.1 Ratio d'accès au secondaire et classement régional</span><span>12</span></div>
-  <div class="toc-item toc-sub"><span>3.2 Optimisation des requêtes par Catalyst</span><span>13</span></div>
-  <div class="toc-item"><span><strong>Chapitre 4 — Modélisation Spark MLlib</strong></span><span>15</span></div>
-  <div class="toc-item toc-sub"><span>4.1 Classification supervisée du cycle (Forêt Aléatoire)</span><span>15</span></div>
-  <div class="toc-item toc-sub"><span>4.2 Segmentation des 82 provinces par K-Means (k = 3)</span><span>15</span></div>
-  <div class="toc-item"><span><strong>Chapitre 5 — Restitution Interactive &amp; Déploiement</strong></span><span>17</span></div>
-  <div class="toc-item toc-sub"><span>5.1 Simulateur interactif MLlib en cascade</span><span>17</span></div>
-  <div class="toc-item toc-sub"><span>5.2 Déploiement multi-environnements &amp; Databricks</span><span>17</span></div>
-  <div class="toc-item"><span><strong>Conclusion générale &amp; Perspectives</strong></span><span>18</span></div>
-  <div class="toc-item toc-sub"><span>Limites et perspectives d'évolution</span><span>18</span></div>
-  <div class="toc-item"><span><strong>Webographie</strong></span><span>19</span></div>
-</div>
-
-<!-- ==================== LISTE DES FIGURES (PAGE DEDIEE) ==================== -->
-<div class="page-break"></div>
-<h1>Liste des figures</h1>
-<div class="toc-box">
-  <div class="toc-item"><span><strong>Figure 1 :</strong> Architecture globale du pipeline Big Data</span><span>10</span></div>
-  <div class="toc-item"><span><strong>Figure 2 :</strong> Interface Streamlit (Onglet 1) — Monitoring Structured Streaming</span><span>11</span></div>
-  <div class="toc-item"><span><strong>Figure 3 :</strong> Répartition statistique par Cycle et Milieu (Urbain vs Rural)</span><span>11</span></div>
-  <div class="toc-item"><span><strong>Figure 4 :</strong> Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL</span><span>13</span></div>
-  <div class="toc-item"><span><strong>Figure 5 :</strong> Distribution régionale et Top 12 des provinces déficitaires</span><span>13</span></div>
-  <div class="toc-item"><span><strong>Figure 6 :</strong> Matrice de confusion du modèle de classification</span><span>15</span></div>
-  <div class="toc-item"><span><strong>Figure 7 :</strong> Interface Streamlit (Onglet 3) — Segmentation K-Means (k=3)</span><span>16</span></div>
-  <div class="toc-item"><span><strong>Figure 8 :</strong> Simulateur interactif MLlib en cascade avec prédiction en direct</span><span>17</span></div>
-</div>
-
-<!-- ==================== LISTE DES TABLEAUX (PAGE DEDIEE) ==================== -->
-<div class="page-break"></div>
-<h1>Liste des tableaux</h1>
-<div class="toc-box">
-  <div class="toc-item"><span><strong>Tableau 1 :</strong> Inventaire des sources brutes MENPS et anomalies corrigées</span><span>9</span></div>
-  <div class="toc-item"><span><strong>Tableau 2 :</strong> Top 5 des provinces les plus déficitaires en secondaire</span><span>12</span></div>
-  <div class="toc-item"><span><strong>Tableau 3 :</strong> Profils décisionnels des 82 provinces issus de K-Means (k=3)</span><span>15</span></div>
-</div>
-
-<!-- ==================== INTRODUCTION GENERALE ==================== -->
-<div class="page-break"></div>
-<h1>Introduction générale</h1>
 <p>
-  À l'ère de la transformation numérique des administrations publiques, l'exploitation stratégique des données ouvertes (<em>Open Data</em>) constitue un levier majeur pour optimiser les politiques publiques. Dans le secteur de l'éducation nationale au Maroc, la répartition équitable des établissements scolaires — entre enseignement primaire, secondaire collégial et secondaire qualifiant, ainsi qu'entre zones urbaines et rurales — représente un enjeu socio-économique déterminant pour lutter contre le décrochage scolaire.
+  Equitable planning of public school infrastructure across Morocco is a key strategic challenge to reduce territorial disparities between urban and rural areas. Although the Ministry of National Education (MENPS) publishes official lists of public schools on Morocco's national open data portal, these datasets are distributed as separate files per educational cycle with structural and formatting inconsistencies that hinder direct decision-support analysis.
 </p>
 <p>
-  Bien que le Ministère de l'Éducation Nationale, du Préscolaire et des Sports (<strong>MENPS</strong>) publie les listes officielles des établissements publics sur le portail national des données ouvertes, ces données sont diffusées sous forme de fichiers distincts par cycle d'enseignement, présentant des hétérogénéités de structure et d'encodage. Leur exploitation à des fins décisionnelles nécessite une chaîne de traitement robuste, automatisée et évolutive.
+  This report presents the design, experimental evaluation, and deployment of an end-to-end Big Data decision-support pipeline powered by <strong>Apache Spark</strong>. Following data auditing and schema harmonization of <strong>10,331 public schools</strong> (7,574 primary schools, 1,753 middle schools, and 1,004 high schools) spanning <strong>16 regions</strong> and <strong>82 provinces</strong>, records are ingested in simulated real time through micro-batches with strict schema enforcement and fault-tolerant recovery into columnar storage.
 </p>
 <p>
-  L'objectif de ce projet est de concevoir et d'implémenter un <strong>processus décisionnel Big Data complet</strong> sous <strong>Apache Spark</strong> répondant à trois problématiques principales :
+  In the analytical layer, the system computes territorial distributions by cycle and environment (67.27% urban vs. 32.73% rural), evaluates secondary-school access ratios per province to pinpoint underserved territories (such as Chichaoua at 0.1576 and Sidi Ifni at 0.1667), and establishes regional rankings while leveraging native query optimization (column pruning and predicate pushdown).
 </p>
-<ul>
-  <li><strong>Ingérer et fiabiliser en continu</strong> des flux d'établissements scolaires sans retraitement redondant ni perte de données ;</li>
-  <li><strong>Mesurer les disparités territoriales</strong> d'accès au secondaire entre les 16 régions et 82 provinces via des requêtes analytiques optimisées ;</li>
-  <li><strong>Fournir des modèles prédictifs et de segmentation</strong> (Machine Learning distribué) permettant de catégoriser automatiquement les établissements et d'identifier les profils de provinces prioritaires.</li>
-</ul>
+<p>
+  Finally, the machine learning layer trains two complementary models: a supervised Random Forest classifier achieving <strong>78.20%</strong> accuracy (100% recall on primary schools) to automatically predict an institution's cycle, and an unsupervised K-Means clustering model (k=3, Silhouette score <strong>0.5121</strong>) grouping all 82 provinces into three actionable infrastructure profiles. Results are exposed through a three-tab interactive web dashboard and a cloud-ready Spark workspace.
+</p>
+<div class="keywords-box">
+  <strong>Keywords:</strong> Decision Support, Big Data, Apache Spark, Real-time Ingestion, Columnar Storage, Territorial Analytics, Machine Learning, Random Forest, K-Means Clustering, Morocco Education.
+</div>
 
-<div class="kpi-grid">
-  <div class="kpi-card"><div class="kpi-val">10 331</div><div class="kpi-lbl">Établissements publics</div></div>
-  <div class="kpi-card"><div class="kpi-val">16 / 82</div><div class="kpi-lbl">Régions / Provinces</div></div>
-  <div class="kpi-card"><div class="kpi-val">78,20 %</div><div class="kpi-lbl">Accuracy RandomForest</div></div>
-  <div class="kpi-card"><div class="kpi-val">0,5121</div><div class="kpi-lbl">Silhouette K-Means (k=3)</div></div>
+<!-- ==================== PAGE 4 : SOMMAIRE ==================== -->
+<div class="page-break"></div>
+<h1>Sommaire</h1>
+<div class="toc-list">
+  <div class="toc-row main"><span class="toc-title">Résumé</span><span class="toc-dots"></span><span class="toc-page">2</span></div>
+  <div class="toc-row main"><span class="toc-title">Abstract</span><span class="toc-dots"></span><span class="toc-page">3</span></div>
+  <div class="toc-row main"><span class="toc-title">1. Contexte, Problématique et Analyse des Besoins</span><span class="toc-dots"></span><span class="toc-page">5</span></div>
+  <div class="toc-row sub"><span class="toc-title">1.1 Contexte éducatif et verrous techniques</span><span class="toc-dots"></span><span class="toc-page">5</span></div>
+  <div class="toc-row sub"><span class="toc-title">1.2 Objectifs du système et utilisateurs cibles</span><span class="toc-dots"></span><span class="toc-page">5</span></div>
+  <div class="toc-row sub"><span class="toc-title">1.3 Besoins fonctionnels, non fonctionnels et critères d'évaluation</span><span class="toc-dots"></span><span class="toc-page">5</span></div>
+  <div class="toc-row main"><span class="toc-title">2. Base de Données, Audit et Préparation ETL</span><span class="toc-dots"></span><span class="toc-page">6</span></div>
+  <div class="toc-row sub"><span class="toc-title">2.1 Inventaire des sources officielles MENPS</span><span class="toc-dots"></span><span class="toc-page">6</span></div>
+  <div class="toc-row sub"><span class="toc-title">2.2 Harmonisation et répartition globale du réseau</span><span class="toc-dots"></span><span class="toc-page">6</span></div>
+  <div class="toc-row main"><span class="toc-title">3. Architecture Big Data et Ingestion Temps Réel</span><span class="toc-dots"></span><span class="toc-page">7</span></div>
+  <div class="toc-row sub"><span class="toc-title">3.1 Architecture globale du pipeline décisionnel</span><span class="toc-dots"></span><span class="toc-page">7</span></div>
+  <div class="toc-row sub"><span class="toc-title">3.2 Flux temps réel simulé, enrichissement et tolérance aux pannes</span><span class="toc-dots"></span><span class="toc-page">7</span></div>
+  <div class="toc-row main"><span class="toc-title">4. Analyses Décisionnelles et Optimisation Catalyst</span><span class="toc-dots"></span><span class="toc-page">9</span></div>
+  <div class="toc-row sub"><span class="toc-title">4.1 Ratio d'accès au secondaire et classement régional</span><span class="toc-dots"></span><span class="toc-page">9</span></div>
+  <div class="toc-row sub"><span class="toc-title">4.2 Optimisation des plans d'exécution Catalyst</span><span class="toc-dots"></span><span class="toc-page">9</span></div>
+  <div class="toc-row main"><span class="toc-title">5. Modélisation Prédictive et Segmentation Territoriale</span><span class="toc-dots"></span><span class="toc-page">11</span></div>
+  <div class="toc-row sub"><span class="toc-title">5.1 Classification supervisée du cycle (Forêt Aléatoire)</span><span class="toc-dots"></span><span class="toc-page">11</span></div>
+  <div class="toc-row sub"><span class="toc-title">5.2 Segmentation des 82 provinces par K-Means (k = 3)</span><span class="toc-dots"></span><span class="toc-page">11</span></div>
+  <div class="toc-row main"><span class="toc-title">6. Restitution Interactive et Validation Applicative</span><span class="toc-dots"></span><span class="toc-page">13</span></div>
+  <div class="toc-row sub"><span class="toc-title">6.1 Pilotage temps réel et exploration décisionnelle</span><span class="toc-dots"></span><span class="toc-page">13</span></div>
+  <div class="toc-row sub"><span class="toc-title">6.2 Simulateur prédictif en cascade et déploiement cloud</span><span class="toc-dots"></span><span class="toc-page">13</span></div>
+  <div class="toc-row main"><span class="toc-title">7. Conclusion Générale et Perspectives</span><span class="toc-dots"></span><span class="toc-page">15</span></div>
 </div>
 
 <!-- ==================== CHAPITRE 1 ==================== -->
 <div class="page-break"></div>
-<h1>Chapitre 1 — Données Officielles &amp; Préparation ETL</h1>
+<h1>1. Contexte, Problématique et Analyse des Besoins</h1>
+
+<h2>1.1 Contexte éducatif et verrous techniques</h2>
 <p>
-  Les données brutes utilisées proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail national des données ouvertes (data.gov.ma). Elles se présentent sous forme de trois classeurs distincts par cycle d'enseignement, dont les caractéristiques sont synthétisées ci-dessous.
+  La planification scolaire nationale repose sur la connaissance précise de la couverture géographique des établissements publics à travers les trois cycles d'enseignement (Primaire, Secondaire Collégial et Secondaire Qualifiant). Dans les zones rurales ou montagneuses, un déséquilibre entre le nombre d'écoles primaires et la capacité d'accueil au collège ou au lycée constitue un facteur direct d'abandon scolaire lors de la transition vers le secondaire.
+</p>
+<p>
+  Bien que le MENPS mette à disposition ces données sur le portail national des données ouvertes, trois verrous majeurs freinaient leur exploitation directe : (1) la dispersion des informations dans trois fichiers distincts aux structures hétérogènes, (2) l'absence d'indicateur explicite distinguant le milieu urbain du milieu rural, et (3) le besoin d'outils analytiques et prédictifs capables de traiter des flux évolutifs de manière fiable.
 </p>
 
-<div class="table-caption">Tableau 1 : Inventaire des sources brutes MENPS et anomalies corrigées</div>
+<h2>1.2 Objectifs du système et utilisateurs cibles</h2>
+<ul>
+  <li><strong>Unification et qualité des données :</strong> consolider les trois cycles en un référentiel unique, propre et doté d'identifiants normalisés.</li>
+  <li><strong>Ingestion temps réel tolérante aux pannes :</strong> simuler l'arrivée continue de nouveaux lots d'établissements et les intégrer sans doublon grâce à la journalisation d'avancement.</li>
+  <li><strong>Aide à la décision territoriale :</strong> quantifier le déficit d'infrastructures secondaires dans chaque province et classer les territoires au sein de chaque région.</li>
+  <li><strong>Apprentissage automatique :</strong> prédire automatiquement le cycle d'un établissement et regrouper les 82 provinces en profils homogènes d'investissement.</li>
+</ul>
+<p>
+  La solution cible trois profils : les planificateurs ministériels (priorisation des constructions de collèges et lycées), les directions régionales (suivi de leur classement provincial) et les analystes data (validation des modèles et supervision du flux).
+</p>
+
+<h2>1.3 Besoins fonctionnels, non fonctionnels et critères d'évaluation</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width: 26%;">Catégorie</th>
+      <th>Spécifications retenues dans la plateforme</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>BF1 — Consolidation ETL</strong></td><td>Fusion automatisée des 3 fichiers officiels, correction des anomalies de colonnes et harmonisation géographique (16 régions, 82 provinces).</td></tr>
+    <tr><td><strong>BF2 — Ingestion temps réel</strong></td><td>Traitement incrémental par micro-lots de 500 lignes, enrichissement automatique (joignabilité et milieu) et stockage colonnaire compressé.</td></tr>
+    <tr><td><strong>BF3 — Analyse territoriale</strong></td><td>Calcul de la répartition par cycle et milieu, ratio d'accès au secondaire par province et classement régional par fenêtre.</td></tr>
+    <tr><td><strong>BF4 — Modélisation IA</strong></td><td>Classification supervisée du cycle (Forêt Aléatoire) et segmentation non supervisée des provinces (K-Means en 3 groupes).</td></tr>
+    <tr><td><strong>BF5 — Interface &amp; Simulateur</strong></td><td>Application web interactive à 3 onglets permettant le pilotage du flux en direct et la prédiction en cascade (Région &rarr; Province &rarr; Établissement).</td></tr>
+    <tr><td><strong>Besoins non fonctionnels</strong></td><td>Traitement distribué sans goulot d'étranglement, reprise après incident garantie, portabilité multi-OS et déploiement cloud prêt à l'emploi.</td></tr>
+    <tr><td><strong>Critères d'évaluation</strong></td><td>Exactitude globale (Accuracy), F1-score pondéré, matrice de confusion, Score Silhouette, et validation des optimisations d'exécution.</td></tr>
+  </tbody>
+</table>
+
+<!-- ==================== CHAPITRE 2 ==================== -->
+<div class="page-break"></div>
+<h1>2. Base de Données, Audit et Préparation ETL</h1>
+
+<h2>2.1 Inventaire des sources officielles MENPS</h2>
+<p>
+  Les données brutes proviennent de la fiche officielle <em>« Listes des établissements scolaires publics »</em> du portail <strong>data.gov.ma</strong>. L'audit initial des trois classeurs a permis de dresser le bilan exact présenté dans le Tableau 1.
+</p>
 <table>
   <thead>
     <tr>
       <th>Cycle d'enseignement</th>
       <th>Source officielle</th>
-      <th>Effectif</th>
-      <th>Anomalie détectée et corrigée</th>
+      <th>Effectif brut</th>
+      <th>Anomalie détectée et action corrective</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>Primaire</strong></td><td>Liste des écoles primaires publiques</td><td>7 574</td><td>Colonne région mal orthographiée</td></tr>
-    <tr><td><strong>Collégial</strong></td><td>Liste des collèges publics</td><td>1 753</td><td>Espaces multiples dans les libellés</td></tr>
-    <tr><td><strong>Qualifiant</strong></td><td>Liste des lycées qualifiants publics</td><td>1 004</td><td>Variations d'espacement autour des tirets</td></tr>
+    <tr><td><strong>Primaire</strong></td><td>Référentiel des écoles primaires publiques</td><td>7 574</td><td>Colonne région mal orthographiée (alignement de structure effectué)</td></tr>
+    <tr><td><strong>Secondaire Collégial</strong></td><td>Référentiel des collèges publics</td><td>1 753</td><td>Espaces multiples dans les noms et adresses (normalisation appliquée)</td></tr>
+    <tr><td><strong>Secondaire Qualifiant</strong></td><td>Référentiel des lycées publics</td><td>1 004</td><td>Variations d'espacement autour des tirets géographiques (unification)</td></tr>
+    <tr><td><strong>Total consolidé</strong></td><td><strong>Référentiel unifié national</strong></td><td><strong>10 331</strong></td><td><strong>0 doublon, 16 régions et 82 provinces normalisées</strong></td></tr>
   </tbody>
 </table>
 
-<h2>1.1 Pipeline de nettoyage et d'harmonisation</h2>
+<h2>2.2 Harmonisation et répartition globale du réseau</h2>
 <p>
-  La phase de préparation consolide automatiquement les trois sources officielles afin de garantir une base fiable et uniforme :
+  La préparation applique une normalisation complète des caractères et accents, supprime les sauts de ligne parasites, uniformise les libellés géographiques et attribue un identifiant unique à chacun des <strong>10 331 établissements</strong>. Les proportions observées mettent en évidence une forte prédominance du cycle primaire (<strong>73,31 %</strong>) face au collégial (<strong>16,97 %</strong>) et au qualifiant (<strong>9,72 %</strong>), ainsi qu'une concentration de <strong>67,27 %</strong> des structures en milieu urbain contre <strong>32,73 %</strong> en milieu rural.
 </p>
-<ul>
-  <li><strong>Correction de structure :</strong> alignement du nom de la colonne région entre les trois fichiers pour permettre leur fusion sans perte d'information.</li>
-  <li><strong>Normalisation textuelle :</strong> uniformisation des accents et caractères spéciaux, suppression des sauts de ligne et des espaces superflus.</li>
-  <li><strong>Harmonisation géographique :</strong> standardisation des libellés de régions et de provinces (notamment autour des tirets), permettant d'obtenir exactement <strong>16 régions</strong> et <strong>82 provinces</strong> cohérentes.</li>
-  <li><strong>Enrichissement structurel :</strong> ajout du cycle d'enseignement et attribution d'un identifiant unique à chacun des <strong>10 331 établissements</strong> avant l'exportation du jeu consolidé.</li>
-</ul>
-
-<!-- ==================== CHAPITRE 2 ==================== -->
-<div class="page-break"></div>
-<h1>Chapitre 2 — Architecture Big Data &amp; Structured Streaming</h1>
-<p>
-  L'architecture technique repose sur <strong>Apache Spark</strong> configuré pour un traitement distribué optimisé en mémoire locale. L'ensemble des transformations est exécuté nativement par le moteur Spark afin de maximiser les performances et d'éviter les goulots d'étranglement liés aux transferts de données.
-</p>
-
 <div class="figure">
-  <svg width="100%" height="120" viewBox="0 0 760 120" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
-        <path d="M0,0 L0,6 L8,3 z" fill="#007A3D"/>
-      </marker>
-    </defs>
-    <rect x="8" y="22" width="122" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
-    <text x="69" y="48" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">1. Collecte &amp; ETL</text>
-    <text x="69" y="64" text-anchor="middle" font-size="8.5" fill="#374151">Fusion des 3 sources</text>
-    <text x="69" y="77" text-anchor="middle" font-size="8.5" fill="#374151">10 331 établissements</text>
-
-    <line x1="130" y1="58" x2="156" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
-
-    <rect x="160" y="22" width="132" height="72" rx="6" fill="#EFF6FF" stroke="#1E88E5" stroke-width="1.5"/>
-    <text x="226" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#1E88E5">2. Flux Simulé</text>
-    <text x="226" y="63" text-anchor="middle" font-size="8.5" fill="#374151">21 micro-lots (500 l.)</text>
-    <text x="226" y="76" text-anchor="middle" font-size="8.5" fill="#374151">Structured Streaming</text>
-
-    <line x1="292" y1="58" x2="318" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
-
-    <rect x="322" y="22" width="132" height="72" rx="6" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
-    <text x="388" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#007A3D">3. Stockage Parquet</text>
-    <text x="388" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Enrichissement temps réel</text>
-    <text x="388" y="76" text-anchor="middle" font-size="8.5" fill="#374151">Joignabilité &amp; Milieu</text>
-
-    <line x1="454" y1="58" x2="480" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
-
-    <rect x="484" y="22" width="128" height="72" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
-    <text x="548" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#B45309">4. Analyse &amp; IA</text>
-    <text x="548" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Spark SQL &amp; Catalyst</text>
-    <text x="548" y="76" text-anchor="middle" font-size="8.5" fill="#374151">Prédiction &amp; K-Means</text>
-
-    <line x1="612" y1="58" x2="638" y2="58" stroke="#007A3D" stroke-width="1.8" marker-end="url(#arrow)"/>
-
-    <rect x="642" y="22" width="110" height="72" rx="6" fill="#F3F4F6" stroke="#374151" stroke-width="1.5"/>
-    <text x="697" y="47" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111827">5. Restitution</text>
-    <text x="697" y="63" text-anchor="middle" font-size="8.5" fill="#374151">Dashboard Interactif</text>
-    <text x="697" y="76" text-anchor="middle" font-size="8.5" fill="#374151">&amp; Cloud Databricks</text>
-  </svg>
-  <div class="figure-caption">Figure 1 : Architecture globale du pipeline Big Data (de la donnée brute à l'aide à la décision).</div>
-</div>
-
-<h2>2.1 Ingestion temps réel avec Spark Structured Streaming</h2>
-<p>
-  Afin de simuler une arrivée progressive des données en temps réel, le jeu consolidé est découpé en <strong>21 micro-lots</strong> de 500 lignes déposés successivement dans un répertoire surveillé par <strong>Spark Structured Streaming</strong>, avec un schéma de données strictement défini à l'avance pour éviter toute erreur de typage.
-</p>
-<p>
-  Chaque lot est enrichi automatiquement à la volée : détection de la joignabilité téléphonique (<strong>8 628 / 10 331</strong> établissements joignables, soit <strong>83,52 %</strong>) et déduction du milieu géographique à partir de l'adresse (<strong>3 381</strong> établissements en milieu rural, soit <strong>32,73 %</strong>, contre <strong>6 950</strong> en milieu urbain, soit <strong>67,27 %</strong>). Les données traitées sont enregistrées en format colonnaire compressé avec un mécanisme de journalisation d'avancement (<em>checkpointing</em>), garantissant une ingestion incrémentale sans doublon en cas de reprise.
-</p>
-
-<div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab1_streaming.png" alt="Interface Streamlit Onglet 1 - Monitoring Streaming">
-  <div class="figure-caption">Figure 2 : Interface Streamlit (Onglet 1) — Pilotage en direct du flux Structured Streaming et indicateurs globaux.</div>
-</div>
-
-<div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig1_cycle_milieu.png" alt="Répartition globale par Cycle et Milieu" style="max-width: 90%;">
-  <div class="figure-caption">Figure 3 : Répartition statistique des 10 331 établissements par Cycle d'enseignement et par Milieu.</div>
+  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig1_cycle_milieu.png" alt="Répartition par Cycle et Milieu">
+  <div class="figure-caption">Figure 1 : Répartition nationale des 10 331 établissements par cycle d'enseignement et par milieu (Urbain vs Rural).</div>
 </div>
 
 <!-- ==================== CHAPITRE 3 ==================== -->
 <div class="page-break"></div>
-<h1>Chapitre 3 — Analyses Décisionnelles Spark SQL &amp; Catalyst</h1>
-<p>
-  Les données nettoyées sont interrogées via le moteur analytique <strong>Spark SQL</strong> afin de mesurer les déséquilibres territoriaux entre les 16 régions et 82 provinces du Royaume.
-</p>
+<h1>3. Architecture Big Data et Ingestion Temps Réel</h1>
 
-<h2>3.1 Ratio d'accès au secondaire et classement régional</h2>
+<h2>3.1 Architecture globale du pipeline décisionnel</h2>
 <p>
-  Pour identifier les provinces en déficit d'infrastructures secondaires, nous calculons le ratio d'accès au secondaire (nombre d'établissements collégiaux et qualifiants rapporté au nombre d'écoles primaires). Les provinces rurales affichent les ratios les plus faibles, révélant un goulot d'étranglement entre le primaire et le secondaire :
+  L'architecture est structurée en cinq étapes séquentielles s'appuyant sur <strong>Apache Spark</strong> pour garantir la performance et la scalabilité. Chaque étape produit des données propres et réutilisables par la couche suivante, depuis la collecte brute jusqu'à la restitution interactive dans le navigateur.
 </p>
+<div class="figure">
+  <svg width="100%" height="112" viewBox="0 0 760 112" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+        <path d="M0,0 L0,6 L8,3 z" fill="#1E3A5F"/>
+      </marker>
+    </defs>
+    <rect x="6" y="18" width="126" height="72" rx="5" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
+    <text x="69" y="44" text-anchor="middle" font-size="10.2" font-weight="bold" fill="#007A3D">1. Collecte &amp; ETL</text>
+    <text x="69" y="60" text-anchor="middle" font-size="8.3" fill="#374151">Fusion des 3 sources</text>
+    <text x="69" y="73" text-anchor="middle" font-size="8.3" fill="#374151">10 331 établissements</text>
+    <line x1="132" y1="54" x2="156" y2="54" stroke="#1E3A5F" stroke-width="1.6" marker-end="url(#arrow)"/>
 
-<div class="table-caption">Tableau 2 : Top 5 des provinces les plus déficitaires en secondaire</div>
+    <rect x="160" y="18" width="132" height="72" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.5"/>
+    <text x="226" y="44" text-anchor="middle" font-size="10.2" font-weight="bold" fill="#1E3A5F">2. Flux Simulé</text>
+    <text x="226" y="60" text-anchor="middle" font-size="8.3" fill="#374151">21 micro-lots (500 l.)</text>
+    <text x="226" y="73" text-anchor="middle" font-size="8.3" fill="#374151">Structured Streaming</text>
+    <line x1="292" y1="54" x2="316" y2="54" stroke="#1E3A5F" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+    <rect x="320" y="18" width="134" height="72" rx="5" fill="#F0FDF4" stroke="#007A3D" stroke-width="1.5"/>
+    <text x="387" y="44" text-anchor="middle" font-size="10.2" font-weight="bold" fill="#007A3D">3. Stockage Parquet</text>
+    <text x="387" y="60" text-anchor="middle" font-size="8.3" fill="#374151">Enrichissement natif</text>
+    <text x="387" y="73" text-anchor="middle" font-size="8.3" fill="#374151">Joignabilité &amp; Milieu</text>
+    <line x1="454" y1="54" x2="478" y2="54" stroke="#1E3A5F" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+    <rect x="482" y="18" width="130" height="72" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <text x="547" y="44" text-anchor="middle" font-size="10.2" font-weight="bold" fill="#B45309">4. Analyse &amp; IA</text>
+    <text x="547" y="60" text-anchor="middle" font-size="8.3" fill="#374151">Spark SQL &amp; Catalyst</text>
+    <text x="547" y="73" text-anchor="middle" font-size="8.3" fill="#374151">Prédiction &amp; K-Means</text>
+    <line x1="612" y1="54" x2="636" y2="54" stroke="#1E3A5F" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+    <rect x="640" y="18" width="114" height="72" rx="5" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.5"/>
+    <text x="697" y="44" text-anchor="middle" font-size="10.2" font-weight="bold" fill="#1E3A5F">5. Restitution</text>
+    <text x="697" y="60" text-anchor="middle" font-size="8.3" fill="#374151">Dashboard Interactif</text>
+    <text x="697" y="73" text-anchor="middle" font-size="8.3" fill="#374151">&amp; Cloud Databricks</text>
+  </svg>
+  <div class="figure-caption">Figure 2 : Architecture modulaire complète du processus décisionnel Big Data.</div>
+</div>
+
+<h2>3.2 Flux temps réel simulé, enrichissement et tolérance aux pannes</h2>
+<p>
+  Afin de reproduire un environnement de production où les données arrivent progressivement, le référentiel consolidé est découpé en <strong>21 micro-lots</strong> de 500 lignes ingérés par le moteur <strong>Spark Structured Streaming</strong>. Un schéma de structure strict est imposé dès la lecture afin de rejeter toute dérive de format.
+</p>
+<p>
+  Lors de l'ingestion, deux indicateurs métier sont calculés en temps réel directement par le moteur distribué : la <strong>joignabilité téléphonique</strong> (vérifiant la présence d'un numéro valide, atteignant <strong>83,52 %</strong> au niveau national) et le <strong>milieu géographique</strong> (identifié comme rural lorsque l'adresse mentionne un douar, une commune rurale ou un secteur scolaire rural, soit <strong>32,73 %</strong> des établissements). Le stockage s'effectue au format colonnaire compressé avec un suivi persistant de l'état d'avancement, permettant d'ajouter de nouveaux lots à tout moment sans jamais retraiter les précédents.
+</p>
+<div class="figure">
+  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab1_streaming.png" alt="Capture Onglet 1 - Monitoring Streaming" style="max-width: 86%;">
+  <div class="figure-caption">Figure 3 : Supervision du flux temps réel et des indicateurs nationaux dans l'interface web (Onglet 1).</div>
+</div>
+
+<!-- ==================== CHAPITRE 4 ==================== -->
+<div class="page-break"></div>
+<h1>4. Analyses Décisionnelles et Optimisation Catalyst</h1>
+
+<h2>4.1 Ratio d'accès au secondaire et classement régional</h2>
+<p>
+  L'exploitation analytique des données via <strong>Spark SQL</strong> permet de mesurer l'équilibre de l'offre éducative sur les 82 provinces. En particulier, le <strong>ratio d'accès au secondaire</strong> — défini comme le nombre total de collèges et de lycées divisé par le nombre d'écoles primaires — met en évidence les territoires où les infrastructures secondaires sont insuffisantes par rapport au vivier d'élèves du primaire.
+</p>
 <table>
   <thead>
     <tr>
@@ -627,136 +511,146 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td>Marrakech - Tensift - Al Haouz</td><td>Chichaoua</td><td>165</td><td>17</td><td>9</td><td><strong>0.1576</strong></td><td>76,44 %</td></tr>
-    <tr><td>2</td><td>Sous - Massa - Draa</td><td>Sidi ifni</td><td>72</td><td>7</td><td>5</td><td><strong>0.1667</strong></td><td>59,52 %</td></tr>
-    <tr><td>3</td><td>Sous - Massa - Draa</td><td>Ouarzazate</td><td>120</td><td>16</td><td>7</td><td><strong>0.1917</strong></td><td>11,89 %</td></tr>
-    <tr><td>4</td><td>Marrakech - Tensift - Al Haouz</td><td>Al Haouz</td><td>170</td><td>23</td><td>11</td><td><strong>0.2000</strong></td><td>70,59 %</td></tr>
-    <tr><td>5</td><td>Tanger - Tetouan</td><td>Fahs Anjra</td><td>30</td><td>6</td><td>0</td><td><strong>0.2000</strong></td><td>55,56 %</td></tr>
+    <tr><td>1</td><td>Marrakech - Tensift - Al Haouz</td><td>Chichaoua</td><td>165</td><td>17</td><td>9</td><td><strong>0,1576</strong></td><td>76,44 %</td></tr>
+    <tr><td>2</td><td>Sous - Massa - Draa</td><td>Sidi ifni</td><td>72</td><td>7</td><td>5</td><td><strong>0,1667</strong></td><td>59,52 %</td></tr>
+    <tr><td>3</td><td>Sous - Massa - Draa</td><td>Ouarzazate</td><td>120</td><td>16</td><td>7</td><td><strong>0,1917</strong></td><td>11,89 %</td></tr>
+    <tr><td>4</td><td>Marrakech - Tensift - Al Haouz</td><td>Al Haouz</td><td>170</td><td>23</td><td>11</td><td><strong>0,2000</strong></td><td>70,59 %</td></tr>
+    <tr><td>5</td><td>Tanger - Tetouan</td><td>Fahs Anjra</td><td>30</td><td>6</td><td>0</td><td><strong>0,2000</strong></td><td>55,56 %</td></tr>
   </tbody>
 </table>
-
 <p>
-  En parallèle, une analyse par fenêtre glissante permet de classer automatiquement les provinces au sein de chacune des 16 régions selon leur nombre total d'établissements.
+  Ces cinq provinces, majoritairement rurales (jusqu'à 76,44 % à Chichaoua), présentent les ratios les plus critiques et constituent des cibles prioritaires pour la construction de nouveaux collèges et lycées. À l'inverse, les préfectures urbaines telles qu'Aïn Chock (ratio 0,8000) ou Skhirate-Témara (0,7436) affichent une couverture secondaire nettement plus dense. Un classement complet hiérarchise également chaque province au sein de sa région.
 </p>
-
 <div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab2_sql.png" alt="Interface Streamlit Onglet 2 - Analyse Spark SQL">
-  <div class="figure-caption">Figure 4 : Interface Streamlit (Onglet 2) — Analyse décisionnelle Spark SQL, provinces déficitaires et classement régional.</div>
+  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig2_regions_deficit.png" alt="Distribution régionale et Top 12 provinces déficitaires">
+  <div class="figure-caption">Figure 4 : Répartition des établissements sur les 16 régions et Top 12 des provinces les plus déficitaires en secondaire.</div>
 </div>
 
-<div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig2_regions_deficit.png" alt="Distribution régionale et Top 12 provinces déficitaires" style="max-width: 90%;">
-  <div class="figure-caption">Figure 5 : Distribution régionale par cycle (16 régions) et Top 12 des provinces les plus déficitaires.</div>
-</div>
-
-<h2>3.2 Optimisation des requêtes par Catalyst</h2>
+<h2>4.2 Optimisation des plans d'exécution Catalyst</h2>
 <p>
-  L'analyse des plans d'exécution générés par l'optimiseur <strong>Catalyst</strong> sur le stockage colonnaire confirme la mise en œuvre de deux mécanismes essentiels d'optimisation :
+  L'examen des plans d'exécution générés par l'optimiseur <strong>Catalyst</strong> sur le stockage colonnaire confirme trois leviers de performance majeurs :
 </p>
-<div class="callout">
-  <strong>Analyse des optimisations Catalyst :</strong>
-  <ul>
-    <li><strong>Élagage de colonnes (Column Pruning) :</strong> lors d'une requête ciblée, Spark ne lit depuis le disque que les 6 colonnes strictement nécessaires à l'affichage et au filtrage, en ignorant les colonnes superflues (adresses complètes, libellés en arabe, horodatage).</li>
-    <li><strong>Descente des filtres (Predicate Pushdown) :</strong> les critères géographiques et de milieu sont appliqués directement au niveau de la lecture des fichiers afin d'écarter les blocs de données non pertinents avant leur chargement en mémoire.</li>
-    <li><strong>Répartition optimisée :</strong> les agrégations et le classement régional s'appuient sur un partitionnement réduit et équilibré, limitant les échanges réseau entre nœuds.</li>
-  </ul>
-</div>
+<ul>
+  <li><strong>Élagage des colonnes (Column Pruning) :</strong> lors d'une requête analytique ciblée, Spark ne lit depuis le disque que les 6 colonnes strictement nécessaires au calcul, ignorant les champs textuels longs et les libellés secondaires.</li>
+  <li><strong>Filtrage anticipé à la lecture (Predicate Pushdown) :</strong> les conditions sur la région et le milieu sont transmises directement au lecteur de fichiers colonnaires afin d'ignorer les blocs de données non concernés avant leur chargement en mémoire.</li>
+  <li><strong>Maîtrise des échanges réseau :</strong> le partitionnement réduit et équilibré limite la dispersion des tâches lors des regroupements et classements régionaux.</li>
+</ul>
 
-<!-- ==================== CHAPITRE 4 ==================== -->
+<!-- ==================== CHAPITRE 5 ==================== -->
 <div class="page-break"></div>
-<h1>Chapitre 4 — Modélisation Spark MLlib</h1>
+<h1>5. Modélisation Prédictive et Segmentation Territoriale</h1>
 
-<h2>4.1 Classification supervisée du cycle (Forêt Aléatoire)</h2>
+<h2>5.1 Classification supervisée du cycle (Forêt Aléatoire)</h2>
 <p>
-  Afin d'automatiser la catégorisation d'un établissement dans son cycle d'enseignement (Primaire, Collégial ou Qualifiant), une chaîne d'apprentissage supervisé a été construite avec <strong>Spark MLlib</strong>. Le modèle exploite la région, la province, le milieu, la joignabilité téléphonique ainsi que les indices lexicaux présents dans le nom de l'établissement.
+  Pour automatiser la catégorisation des établissements dans leur cycle d'enseignement (Primaire, Collégial ou Qualifiant), un modèle de classification supervisée par <strong>Forêt Aléatoire</strong> (60 arbres de décision) a été entraîné sur <strong>8 322 établissements</strong> (80 %) et évalué sur un jeu indépendant de <strong>2 009 établissements</strong> (20 %). Le modèle exploite la région, la province, le milieu, la joignabilité téléphonique et les indices lexicaux issus du nom de l'établissement.
 </p>
-<p>
-  Entraîné sur <strong>8 322 établissements</strong> (80 %) et évalué sur <strong>2 009 établissements</strong> (20 %), le modèle par forêt aléatoire (60 arbres) obtient une <strong>Accuracy de 78,20 %</strong> et un <strong>Weighted F1-score de 72,16 %</strong>, avec un rappel de <strong>100 %</strong> sur la classe Primaire (1 475 / 1 475).
-</p>
-
-<div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig4_confusion_matrix.png" alt="Matrice de confusion du modèle de classification" style="max-width: 62%;">
-  <div class="figure-caption">Figure 6 : Matrice de confusion du modèle de classification sur le jeu de test (N = 2 009).</div>
+<div class="two-cols">
+  <div class="col" style="flex: 1.05;">
+    <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig4_confusion_matrix.png" alt="Matrice de confusion Forêt Aléatoire">
+  </div>
+  <div class="col" style="flex: 0.95; text-align: left; padding-top: 8px;">
+    <p><strong>Performances mesurées sur le jeu de test :</strong></p>
+    <ul>
+      <li><strong>Exactitude globale (Accuracy) :</strong> <strong>78,20 %</strong></li>
+      <li><strong>F1-score pondéré :</strong> <strong>72,16 %</strong></li>
+      <li><strong>Rappel sur le Primaire :</strong> <strong>100 %</strong> (1 475 / 1 475 correctement identifiées).</li>
+    </ul>
+    <p>
+      Les erreurs résiduelles concernent principalement des collèges et lycées nommés d'après des personnalités sans mention explicite du type d'établissement dans leur intitulé, les rapprochant statistiquement de la classe majoritaire (Primaire).
+    </p>
+  </div>
 </div>
+<div class="figure-caption" style="text-align: center; margin-bottom: 10px;">Figure 5 : Matrice de confusion et analyse des performances du modèle de classification sur les 2 009 établissements de test.</div>
 
-<h2>4.2 Segmentation des 82 provinces par K-Means (k = 3)</h2>
+<h2>5.2 Segmentation des 82 provinces par K-Means (k = 3)</h2>
 <p>
-  Pour regrouper les territoires selon leur structure scolaire, les indicateurs provinciaux (effectifs par cycle et ratio d'accès au secondaire) sont standardisés puis segmentés par l'algorithme <strong>K-Means</strong> en 3 groupes. Le modèle obtient un <strong>Score Silhouette de 0,5121</strong> et dégage trois profils décisionnels exploitables :
+  En complément, une analyse non supervisée par l'algorithme <strong>K-Means</strong> (avec standardisation préalable des variables) regroupe les <strong>82 provinces</strong> en trois profils décisionnels distincts selon leur densité primaire, leur offre secondaire et leur ratio d'accès. Le <strong>Score Silhouette de 0,5121</strong> confirme une séparation nette et cohérente des trois groupes :
 </p>
-
-<div class="table-caption">Tableau 3 : Profils décisionnels des 82 provinces issus de K-Means (k=3)</div>
 <table>
   <thead>
     <tr>
       <th>Cluster</th>
-      <th>Profil décisionnel</th>
-      <th>Provinces</th>
+      <th>Profil décisionnel identifié</th>
+      <th>Nb provinces</th>
       <th>Moy. total étab.</th>
       <th>Moy. ratio sec.</th>
       <th>Moy. % Rural</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>0</td><td><strong>Forte densité primaire &amp; déficit secondaire</strong></td><td>31</td><td>193,52</td><td>0,3905</td><td>32,12 %</td></tr>
-    <tr><td>1</td><td><strong>Provinces intermédiaires équilibrées</strong></td><td>32</td><td>102,00</td><td>0,2916</td><td>38,40 %</td></tr>
-    <tr><td>2</td><td><strong>Pôles urbains &amp; fort accès secondaire</strong></td><td>19</td><td>56,21</td><td>0,6799</td><td>4,42 %</td></tr>
+    <tr><td><strong>0</strong></td><td><strong>Forte densité primaire &amp; déficit secondaire</strong></td><td>31</td><td>193,52</td><td>0,3905</td><td>32,12 %</td></tr>
+    <tr><td><strong>1</strong></td><td><strong>Provinces intermédiaires équilibrées</strong></td><td>32</td><td>102,00</td><td>0,2916</td><td>38,40 %</td></tr>
+    <tr><td><strong>2</strong></td><td><strong>Pôles urbains &amp; fort accès secondaire</strong></td><td>19</td><td>56,21</td><td>0,6799</td><td>4,42 %</td></tr>
   </tbody>
 </table>
-
 <div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab3_kmeans.png" alt="Interface Streamlit Onglet 3 - Clustering K-Means">
-  <div class="figure-caption">Figure 7 : Interface Streamlit (Onglet 3) — Typologie K-Means des 82 provinces selon leur profil scolaire.</div>
+  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/fig3_kmeans_clusters.png" alt="Segmentation K-Means des 82 provinces" style="max-width: 90%;">
+  <div class="figure-caption">Figure 6 : Typologie des 82 provinces issues du clustering K-Means (k = 3, Score Silhouette = 0,5121).</div>
 </div>
 
-<!-- ==================== CHAPITRE 5 ==================== -->
+<!-- ==================== CHAPITRE 6 ==================== -->
 <div class="page-break"></div>
-<h1>Chapitre 5 — Restitution Interactive &amp; Déploiement</h1>
+<h1>6. Restitution Interactive et Validation Applicative</h1>
 
-<h2>5.1 Simulateur interactif MLlib en cascade</h2>
+<h2>6.1 Pilotage temps réel et exploration décisionnelle</h2>
 <p>
-  L'application web interactive permet aux décideurs d'explorer les indicateurs territoriaux et de tester le modèle prédictif sans aucune compétence technique. Un sélecteur en cascade (<strong>Région &rarr; Province &rarr; Établissement</strong>) filtre dynamiquement le catalogue des établissements, détecte automatiquement le milieu (Urbain / Rural) et affiche le cycle prédit accompagné des probabilités par classe.
+  L'ensemble des résultats analytiques et des modèles d'intelligence artificielle est intégré au sein d'une application web interactive accessible depuis un navigateur. Le premier onglet assure le suivi et le déclenchement en direct de l'ingestion temps réel, tandis que le deuxième onglet (Figure 7) restitue les analyses territoriales, le classement régional des provinces et le palmarès des zones les plus déficitaires.
 </p>
-
 <div class="figure">
-  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab3_simulator.png" alt="Interface Streamlit Onglet 3 - Simulateur MLlib">
-  <div class="figure-caption">Figure 8 : Simulateur interactif MLlib — Sélection en cascade et prédiction en direct avec probabilités.</div>
+  <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab2_sql.png" alt="Capture Onglet 2 - Analyse Spark SQL" style="max-width: 84%;">
+  <div class="figure-caption">Figure 7 : Onglet d'analyse décisionnelle territoriale (répartition régionale, provinces déficitaires et classement).</div>
 </div>
 
-<h2>5.2 Déploiement multi-environnements &amp; Databricks</h2>
+<h2>6.2 Simulateur prédictif en cascade et déploiement cloud</h2>
 <p>
-  Le projet est structuré et configuré pour un déploiement immédiat dans plusieurs environnements :
+  Le troisième onglet associe la visualisation des clusters provinciaux (Figure 8, à gauche) à un <strong>simulateur prédictif en cascade</strong> (Figure 8, à droite). L'utilisateur sélectionne une région, puis une province appartenant à cette région, et enfin un établissement réel de la province ; le système détecte automatiquement son milieu et exécute en direct le modèle de forêt aléatoire pour afficher le cycle prédit et les probabilités par classe.
+</p>
+<div class="two-cols">
+  <div class="col">
+    <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab3_kmeans.png" alt="Capture Onglet 3 - Clustering K-Means">
+  </div>
+  <div class="col">
+    <img src="file:///Users/zouhair/Documents/processus_bigdata/rapport/captures/ui_tab3_simulator.png" alt="Capture Onglet 3 - Simulateur MLlib">
+  </div>
+</div>
+<div class="figure-caption" style="text-align: center; margin-bottom: 10px;">Figure 8 : Onglet Intelligence Artificielle — Segmentation K-Means (à gauche) et simulateur prédictif en cascade (à droite).</div>
+<p>
+  Pour garantir sa portabilité, la plateforme est versionnée en ligne, conteneurisée pour un déploiement sur serveur, compatible avec l'hébergement cloud interactif, et accompagnée d'une version unifiée prête pour un cluster cloud <strong>Databricks</strong>.
+</p>
+
+<!-- ==================== CHAPITRE 7 ==================== -->
+<div class="page-break"></div>
+<h1>7. Conclusion Générale et Perspectives</h1>
+
+<h2>7.1 Bilan des réalisations</h2>
+<p>
+  Ce projet a permis de concevoir, d'implémenter et de valider de bout en bout une chaîne décisionnelle Big Data complète appliquée au réseau scolaire public marocain. En partant de données ouvertes hétérogènes du MENPS, la solution réalisée répond à l'ensemble des objectifs fixés :
 </p>
 <ul>
-  <li><strong>Hébergement Cloud interactif :</strong> déploiement direct en ligne du tableau de bord avec gestion automatisée de l'environnement d'exécution Java et Python.</li>
-  <li><strong>Conteneurisation :</strong> empaquetage complet dans une image autonome prête à être exécutée sur n'importe quel serveur.</li>
-  <li><strong>Environnement Cloud Spark (Databricks) :</strong> mise à disposition d'une version unifiée prête à être importée et exécutée sur un cluster Databricks.</li>
+  <li><strong>Fiabilisation et ingestion temps réel :</strong> les <strong>10 331 établissements</strong> issus des trois cycles ont été unifiés sans perte ni doublon, puis ingérés par micro-lots avec un enrichissement automatique (83,52 % de joignabilité téléphonique et identification de 32,73 % d'établissements ruraux).</li>
+  <li><strong>Éclairage décisionnel territorial :</strong> les analyses par province ont objectivé les écarts d'accès au secondaire, identifiant des provinces prioritaires comme Chichaoua (ratio 0,1576) ou Sidi Ifni (ratio 0,1667) grâce à des requêtes optimisées par Catalyst.</li>
+  <li><strong>Modélisation prédictive et segmentation :</strong> la forêt aléatoire atteint <strong>78,20 %</strong> d'exactitude (100 % de rappel sur le primaire), tandis que la segmentation K-Means (<strong>Silhouette 0,5121</strong>) fournit une typologie claire des 82 provinces en trois profils opérationnels.</li>
+  <li><strong>Accessibilité et portabilité :</strong> le tableau de bord interactif à trois onglets et la version cloud Databricks rendent l'outil immédiatement exploitable par des décideurs non techniques.</li>
 </ul>
 
-<!-- ==================== CONCLUSION & WEBOGRAPHIE ==================== -->
-<div class="page-break"></div>
-<h1>Conclusion générale &amp; Perspectives</h1>
+<h2>7.2 Limites identifiées</h2>
 <p>
-  Ce projet a permis de concevoir et d'exécuter de bout en bout une chaîne décisionnelle Big Data complète sous <strong>Apache Spark</strong> appliquée au réseau scolaire public marocain. En partant de fichiers hétérogènes du MENPS, nous avons démontré l'efficacité d'une ingestion incrémentale en temps réel tolérante aux pannes, puis exploité l'analyse décisionnelle optimisée par <strong>Catalyst</strong> pour mettre en lumière les provinces déficitaires en collèges et lycées (telles que Chichaoua, Sidi Ifni ou Al Haouz).
-</p>
-<p>
-  Sur le plan prédictif, l'utilisation de <strong>Spark MLlib</strong> a abouti à un modèle de classification opérationnel (78,20 % d'exactitude) et à une segmentation pertinente des 82 provinces (Score Silhouette de 0,5121), offrant aux décideurs une base objective pour orienter les investissements éducatifs.
+  Bien que complète et fonctionnelle, la solution présente certaines limites liées aux données sources disponibles : le référentiel officiel s'appuie encore sur l'ancien découpage administratif à 16 régions, ne fournit pas les effectifs d'élèves ni la capacité d'accueil des salles de classe, et ne comporte pas de coordonnées GPS permettant de calculer les distances réelles parcourues par les élèves en milieu rural.
 </p>
 
-<h2>Limites et perspectives d'évolution</h2>
+<h2>7.3 Perspectives d'évolution</h2>
 <ul>
-  <li><strong>Actualisation du découpage administratif :</strong> intégrer une table de correspondance entre les 16 anciennes régions des fichiers MENPS et les 12 régions administratives actuelles.</li>
-  <li><strong>Données de capacité et géolocalisation :</strong> enrichir le jeu de données avec les effectifs d'élèves, le nombre de salles et les coordonnées GPS afin de calculer la surcharge réelle et l'accessibilité géographique en milieu rural.</li>
-  <li><strong>Enrichissement sémantique :</strong> exploiter des techniques avancées de traitement automatique du langage sur les noms français et arabes pour mieux distinguer les collèges et lycées portant des noms de personnalités.</li>
-  <li><strong>Industrialisation temps réel :</strong> connecter le pipeline d'ingestion à un bus de messages distribué en continu et à un lac de données transactionnel dans le cloud.</li>
+  <li><strong>Actualisation géographique et géolocalisation :</strong> intégrer une table de correspondance vers les 12 régions administratives actuelles ainsi que le géocodage des établissements pour cartographier les zones blanches en milieu rural.</li>
+  <li><strong>Enrichissement des indicateurs capacitaires :</strong> croiser les données avec les effectifs d'élèves et d'enseignants pour calculer le taux d'encombrement par province.</li>
+  <li><strong>Amélioration sémantique de la classification :</strong> appliquer des techniques avancées de traitement du langage sur les intitulés français et arabes afin de réduire les confusions sur les collèges et lycées portant des noms de personnalités.</li>
+  <li><strong>Industrialisation en production :</strong> raccorder le flux d'ingestion à un bus de messagerie distribué en continu et à un lac de données transactionnel dans le cloud.</li>
 </ul>
 
-<div class="page-break"></div>
-<h1>Webographie</h1>
+<h2 style="margin-top: 16px;">Références &amp; Sources officielles</h2>
 <ul>
-  <li><strong>Portail National des Données Ouvertes (data.gov.ma) :</strong> <em>Listes des établissements scolaires publics — MENPS</em> — <a href="https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics">https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics</a></li>
-  <li><strong>Apache Spark Documentation (v3.5.5) :</strong> <em>Structured Streaming, Spark SQL &amp; Catalyst Optimizer</em> — <a href="https://spark.apache.org/docs/3.5.5/">https://spark.apache.org/docs/3.5.5/</a></li>
-  <li><strong>Apache Spark MLlib Guide :</strong> <em>ML Pipelines, Classification &amp; Clustering</em> — <a href="https://spark.apache.org/docs/3.5.5/ml-guide.html">https://spark.apache.org/docs/3.5.5/ml-guide.html</a></li>
-  <li><strong>Streamlit Documentation :</strong> <em>Build &amp; Deploy Interactive Data Apps</em> — <a href="https://docs.streamlit.io/">https://docs.streamlit.io/</a></li>
+  <li><strong>Portail National des Données Ouvertes (data.gov.ma) :</strong> Listes des établissements scolaires publics — MENPS.</li>
+  <li><strong>Apache Spark (v3.5.5) :</strong> Documentation officielle Structured Streaming, Spark SQL, Catalyst &amp; MLlib.</li>
+  <li><strong>Streamlit &amp; Databricks :</strong> Documentation de déploiement d'applications décisionnelles et de notebooks cloud.</li>
 </ul>
 
 </body>
